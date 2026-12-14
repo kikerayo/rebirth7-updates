@@ -1,0 +1,37 @@
+﻿{
+    "updates":  [
+                    {
+                        "id":  "R7-0001",
+                        "title":  "Remove leftover Classic 7 files",
+                        "description":  "Removes the Classic 7 readmes and the \"Welcome to Classic 7!\" desktop shortcut.",
+                        "url":  "patches/R7-0001.cmd",
+                        "sha256":  "ABDE949A3D9AE82E62F24C4B530702D7F7467C87A3A769DAD8BDF024AC65B5C7",
+                        "size":  500,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-14"
+                    },
+                    {
+                        "id":  "R7-0002",
+                        "title":  "Unbranded boot screen",
+                        "description":  "Hides the Windows 10 logo and spinner while your computer starts, for a cleaner Windows 7-like boot.",
+                        "url":  "patches/R7-0002.cmd",
+                        "sha256":  "FE8EA5C060929BF00B2A691AC5353B511F19EF26AA87E38C4CC2671BFB7B3BF8",
+                        "size":  327,
+                        "category":  "patch",
+                        "restart":  true,
+                        "released":  "2026-12-14"
+                    },
+                    {
+                        "id":  "R7-0003",
+                        "title":  "Rebirth 7 system information",
+                        "description":  "Shows Rebirth 7 as the manufacturer and model in System Properties.",
+                        "url":  "patches/R7-0003.cmd",
+                        "sha256":  "0EEC11267EFBD09687D9DE531336B4E0A592A137CBAF5A54080C250E3AF2BE51",
+                        "size":  558,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-14"
+                    }
+                ]
+}
