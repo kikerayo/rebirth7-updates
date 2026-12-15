@@ -32,6 +32,17 @@
                         "category":  "patch",
                         "restart":  false,
                         "released":  "2026-12-14"
+                    },
+                    {
+                        "id":  "R7-0004",
+                        "title":  "Rebirth Update fix",
+                        "description":  "Fixes Rebirth Update offering R7-0001 to R7-0003 again even though they come already installed.",
+                        "url":  "patches/R7-0004.cmd",
+                        "sha256":  "37A64D6C238D7143C714DD37489C0DDB5C9C92CCC982AD3F9311F509D9A721F3",
+                        "size":  1280,
+                        "category":  "important",
+                        "restart":  false,
+                        "released":  "2026-12-14"
                     }
                 ]
 }
