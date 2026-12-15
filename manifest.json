@@ -43,6 +43,17 @@
                         "category":  "important",
                         "restart":  false,
                         "released":  "2026-12-14"
+                    },
+                    {
+                        "id":  "R7-0005",
+                        "title":  "Control Panel protection",
+                        "description":  "Stops Windows from installing cumulative updates by itself, which can break the Control Panel (\"Server execution failed\"). Rebirth Update now only offers safe Microsoft updates (Defender, .NET Framework).",
+                        "url":  "patches/R7-0005.cmd",
+                        "sha256":  "D9895B928CA94064425AFE27ABD0C0F1C37EC5F8F1D9186D81CF58DC11C6EF43",
+                        "size":  1203,
+                        "category":  "important",
+                        "restart":  false,
+                        "released":  "2026-12-14"
                     }
                 ]
 }
