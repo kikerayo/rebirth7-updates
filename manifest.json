@@ -21,6 +21,28 @@
                         "category":  "important",
                         "restart":  true,
                         "released":  "2026-12-15"
+                    },
+                    {
+                        "id":  "R7-0010",
+                        "title":  "Rebirth Update notices",
+                        "description":  "Rebirth Update can now show notices from the Rebirth 7 team, for example when a new Rebirth 7 ISO is out.",
+                        "url":  "patches/R7-0010.cmd",
+                        "sha256":  "120A85E4CE5018F291B150178BB1EF2F3BAEF4FD3FB53158A071095665619CD9",
+                        "size":  1137,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-15"
+                    },
+                    {
+                        "id":  "R7-0011",
+                        "title":  "Broken Edge shortcut removal",
+                        "description":  "Removes the \"Microsoft Edge\" shortcut that shows \"Class not registered\", and stops Edge setting itself up at logon (Edge is not part of Rebirth 7).",
+                        "url":  "patches/R7-0011.cmd",
+                        "sha256":  "B9FF857AE2A32F20C8366ECE5B192DE9FACFD7B6363FEB09909566074E855940",
+                        "size":  1227,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-15"
                     }
                 ]
 }
