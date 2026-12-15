@@ -65,6 +65,17 @@
                         "category":  "patch",
                         "restart":  false,
                         "released":  "2026-12-14"
+                    },
+                    {
+                        "id":  "R7-0007",
+                        "title":  "Black screen fix (Explorer Guard)",
+                        "description":  "Fixes the black screen after restarting: if two Windows Explorers fight or one gets stuck, Rebirth 7 fixes it by itself at sign-in.",
+                        "url":  "patches/R7-0007.cmd",
+                        "sha256":  "ECBDE87FE92402FE6380CEFC2A90F162DB2DB5A852406FF06C8CC9A524E27938",
+                        "size":  1284,
+                        "category":  "important",
+                        "restart":  false,
+                        "released":  "2026-12-15"
                     }
                 ]
 }
