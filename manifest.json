@@ -1,12 +1,12 @@
 ﻿{
     "updates":  [
                     {
-                        "id":  "R7-0001",
+                        "id":  "R7-0008",
                         "title":  "Black screen fix (Explorer Guard)",
                         "description":  "Fixes the black screen after signing in: Rebirth 7 now notices a stuck Windows Explorer and restarts it by itself.",
-                        "url":  "patches/R7-0001.cmd",
-                        "sha256":  "E50BB19C33D8920A3AC306C3F37E08161BCAF74F300E4B2CFBB0988912CDC91A",
-                        "size":  1791,
+                        "url":  "patches/R7-0008.cmd",
+                        "sha256":  "9E7BEF363F30C6572FD2E5B0DE3A41749FF214C8666DDBB8DD8175454058989B",
+                        "size":  1778,
                         "category":  "important",
                         "restart":  true,
                         "released":  "2026-12-15"
