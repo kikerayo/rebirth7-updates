@@ -10,6 +10,17 @@
                         "category":  "important",
                         "restart":  true,
                         "released":  "2026-12-15"
+                    },
+                    {
+                        "id":  "R7-0009",
+                        "title":  "Explorer Guard removal",
+                        "description":  "Turns off the Explorer Guard from R7-0008. It could close Windows Explorer while it was still starting and leave the screen black. Rebirth 7 now lets Windows start Explorer once, like Classic 7.",
+                        "url":  "patches/R7-0009.cmd",
+                        "sha256":  "0C4C6D23CDB61D6A71AC9B077DBF0B685F2781AA9399FD1CFFF445599284D2E5",
+                        "size":  924,
+                        "category":  "important",
+                        "restart":  true,
+                        "released":  "2026-12-15"
                     }
                 ]
 }
