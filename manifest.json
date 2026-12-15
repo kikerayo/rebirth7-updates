@@ -54,6 +54,17 @@
                         "category":  "important",
                         "restart":  false,
                         "released":  "2026-12-14"
+                    },
+                    {
+                        "id":  "R7-0006",
+                        "title":  "Rebirth Update: purple shield",
+                        "description":  "Rebirth Update shows a purple shield when only Rebirth 7 updates are available, so you can tell them apart from Microsoft updates.",
+                        "url":  "patches/R7-0006.cmd",
+                        "sha256":  "ADFDDBAE99A8343B9F1EF72F6D22FA5D9784B4BF9CD1E4E4E89FA71215A47A05",
+                        "size":  828,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-14"
                     }
                 ]
 }
