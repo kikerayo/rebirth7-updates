@@ -87,6 +87,17 @@
                         "category":  "patch",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+                    {
+                        "id":  "R7-0017",
+                        "title":  "Quick Things 2.0",
+                        "description":  "Quick Things is now an app store: 36 free apps with their icons (KatLauncher, Discord, Firefox, VLC, OBS...), 18 tweaks you can undo, search, and the Post Setup music.",
+                        "url":  "patches/R7-0017.cmd",
+                        "sha256":  "4F75CC7FFAAB8D724F211F51ED3E48FAD1921C47709DD1CDBBD302D9D3141626",
+                        "size":  1098,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
