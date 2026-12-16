@@ -1,4 +1,4 @@
-﻿{
+{
     "updates":  [
                     {
                         "id":  "R7-0008",
@@ -62,6 +62,17 @@
                         "url":  "patches/R7-0014.cmd",
                         "sha256":  "F5F6CAB9812D0D9ED89B3AAB70A6993670A56A29DF0F48054D97B977F195E62B",
                         "size":  2069,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-16"
+                    },
+                    {
+                        "id":  "R7-0015",
+                        "title":  "Aero emoji panel (Win + .)",
+                        "description":  "Win + . (or Win + ;) opens an emoji panel again. Explorer 7 does not handle that shortcut, so Rebirth 7 now brings its own Aero-style emoji panel.",
+                        "url":  "patches/R7-0015.cmd",
+                        "sha256":  "8E9A782EFAC9B0741A55CD5B1E383A5CEDFB62DD40DF5641B4CBEE57DC773A5C",
+                        "size":  1171,
                         "category":  "patch",
                         "restart":  false,
                         "released":  "2026-12-16"
