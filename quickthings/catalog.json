@@ -104,6 +104,30 @@
                      "detect":  "Chromium"
                  },
                  {
+                     "category":  "Browsers",
+                     "name":  "Vivaldi",
+                     "description":  "Browser you can change in every way: tabs, panels, mail.",
+                     "site":  "vivaldi.com",
+                     "kind":  "scrape",
+                     "page":  "https://vivaldi.com/download/",
+                     "pattern":  "https://downloads\\.vivaldi\\.com/stable/Vivaldi\\.[\\d.]+\\.x64\\.exe",
+                     "prefix":  "",
+                     "args":  "--vivaldi-silent --do-not-launch-chrome --system-level",
+                     "detect":  "Vivaldi"
+                 },
+                 {
+                     "category":  "Browsers",
+                     "name":  "Microsoft Edge",
+                     "description":  "Microsoft\u0027s browser, based on Chromium.",
+                     "site":  "microsoft.com/edge",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://go.microsoft.com/fwlink/?LinkID=2093437"
+                              ],
+                     "msi":  true,
+                     "detect":  "Microsoft Edge"
+                 },
+                 {
                      "category":  "Media",
                      "name":  "VLC media player",
                      "description":  "Plays almost any video or music file.",
@@ -228,6 +252,96 @@
                      "detect":  "Greenshot"
                  },
                  {
+                     "category":  "Media",
+                     "name":  "Upscayl",
+                     "description":  "Makes small or blurry pictures bigger and sharper with AI.",
+                     "site":  "upscayl.org",
+                     "kind":  "github",
+                     "repo":  "upscayl/upscayl",
+                     "pattern":  "upscayl-[\\d.]+-win\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Upscayl"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "Jellyfin Media Player",
+                     "description":  "Watch movies and shows from your Jellyfin server.",
+                     "site":  "jellyfin.org",
+                     "kind":  "github",
+                     "repo":  "jellyfin/jellyfin-media-player",
+                     "pattern":  "windows-x64\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Jellyfin"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "Kodi",
+                     "description":  "Media center for movies, music and TV.",
+                     "site":  "kodi.tv",
+                     "kind":  "scrape",
+                     "page":  "https://mirrors.kodi.tv/releases/windows/win64/",
+                     "prefix":  "https://mirrors.kodi.tv/releases/windows/win64/",
+                     "args":  "/S",
+                     "detect":  "Kodi",
+                     "pattern":  "kodi-[\\d.]+-[A-Za-z]+-x64\\.exe"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "Flameshot",
+                     "description":  "Screenshots you can draw on.",
+                     "site":  "flameshot.org",
+                     "kind":  "github",
+                     "repo":  "flameshot-org/flameshot",
+                     "pattern":  "win64\\.msi$",
+                     "msi":  true,
+                     "detect":  "Flameshot"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "darktable",
+                     "description":  "Edit RAW photos from your camera.",
+                     "site":  "darktable.org",
+                     "kind":  "github",
+                     "repo":  "darktable-org/darktable",
+                     "pattern":  "darktable-[\\d.]+-win64\\.exe$",
+                     "args":  "/S",
+                     "detect":  "darktable"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "OpenShot",
+                     "description":  "Simple video editor for beginners.",
+                     "site":  "openshot.org",
+                     "kind":  "github",
+                     "repo":  "OpenShot/openshot-qt",
+                     "pattern":  "OpenShot-v[\\d.]+-x86_64\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "OpenShot"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "MuseScore Studio",
+                     "description":  "Write and play sheet music.",
+                     "site":  "musescore.org",
+                     "kind":  "github",
+                     "repo":  "musescore/MuseScore",
+                     "pattern":  "x86_64\\.msi$",
+                     "msi":  true,
+                     "detect":  "MuseScore"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "Krita",
+                     "description":  "Digital painting for artists.",
+                     "site":  "krita.org",
+                     "kind":  "scrape",
+                     "page":  "https://krita.org/en/download/",
+                     "pattern":  "https://download\\.kde\\.org/stable/krita/[\\d.]+/krita-x64-[\\d.]+-setup\\.exe",
+                     "prefix":  "",
+                     "args":  "/S",
+                     "detect":  "Krita"
+                 },
+                 {
                      "category":  "Games",
                      "name":  "KatLauncher",
                      "description":  "Minecraft launcher by Kat Studios: mods, versions and a beautiful interface.",
@@ -296,6 +410,41 @@
                               ],
                      "args":  "/S",
                      "detect":  "Ubisoft Connect"
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "Prism Launcher",
+                     "description":  "Open Minecraft launcher with many instances.",
+                     "site":  "prismlauncher.org",
+                     "kind":  "github",
+                     "repo":  "PrismLauncher/PrismLauncher",
+                     "pattern":  "Windows-MSVC-Setup-[\\d.]+\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Prism Launcher"
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "EA app",
+                     "description":  "EA\u0027s game store and launcher.",
+                     "site":  "ea.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://origin-a.akamaihd.net/EA-Desktop-Client-Download/installer-releases/EAappInstaller.exe"
+                              ],
+                     "args":  "/quiet",
+                     "detect":  "EA app"
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "PPSSPP",
+                     "description":  "Play PSP games on your PC.",
+                     "site":  "ppsspp.org",
+                     "kind":  "scrape",
+                     "page":  "https://www.ppsspp.org/download/",
+                     "pattern":  "/files/[\\d_]+/PPSSPPSetup\\.exe",
+                     "prefix":  "https://www.ppsspp.org",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "PPSSPP"
                  },
                  {
                      "category":  "Communication",
@@ -392,6 +541,52 @@
                      "msi":  true
                  },
                  {
+                     "category":  "Communication",
+                     "name":  "Signal",
+                     "description":  "Private messages and calls.",
+                     "site":  "signal.org",
+                     "kind":  "scrape",
+                     "page":  "https://updates.signal.org/desktop/latest.yml",
+                     "pattern":  "signal-desktop-win-[\\d.]+\\.exe",
+                     "prefix":  "https://updates.signal.org/desktop/",
+                     "args":  "/S",
+                     "detect":  "Signal"
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "TeamViewer",
+                     "description":  "Help a friend with their PC from far away.",
+                     "site":  "teamviewer.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe"
+                              ],
+                     "args":  "/S",
+                     "detect":  "TeamViewer"
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Mumble",
+                     "description":  "Clear voice chat for gaming.",
+                     "site":  "mumble.info",
+                     "kind":  "github",
+                     "repo":  "mumble-voip/mumble",
+                     "detect":  "Mumble",
+                     "args":  "/quiet /norestart",
+                     "pattern":  "mumble_client-[\\d.]+\\.x64\\.(exe|msi)$"
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Ferdium",
+                     "description":  "All your chat apps in one window.",
+                     "site":  "ferdium.org",
+                     "kind":  "github",
+                     "repo":  "ferdium/ferdium-app",
+                     "args":  "/S /allusers",
+                     "detect":  "Ferdium",
+                     "pattern":  "Ferdium-win-AutoSetup-[\\d.]+-x64\\.exe$"
+                 },
+                 {
                      "category":  "Office",
                      "name":  "LibreOffice",
                      "description":  "Free office suite: documents, spreadsheets and presentations (about 350 MB).",
@@ -477,6 +672,62 @@
                      "pattern":  "/(bit-)?Bitwarden-Installer-[\\d.]+\\.exe$",
                      "args":  "/S /allusers",
                      "detect":  "Bitwarden"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Zotero",
+                     "description":  "Collect and cite your sources for school.",
+                     "site":  "zotero.org",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://www.zotero.org/download/client/dl?channel=release\u0026platform=win-x64"
+                              ],
+                     "args":  "/S",
+                     "detect":  "Zotero"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Anki",
+                     "description":  "Flashcards that help you remember anything.",
+                     "site":  "apps.ankiweb.net",
+                     "kind":  "github",
+                     "repo":  "ankitects/anki",
+                     "detect":  "Anki",
+                     "pattern":  "anki-[\\d.]+-win-x64\\.msi$",
+                     "msi":  true
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Xournal++",
+                     "description":  "Handwritten notes and PDF drawing.",
+                     "site":  "xournalpp.github.io",
+                     "kind":  "github",
+                     "repo":  "xournalpp/xournalpp",
+                     "args":  "/S",
+                     "detect":  "Xournal++",
+                     "pattern":  "windows-setup-AMD64\\.exe$"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "NAPS2",
+                     "description":  "Scan papers to PDF.",
+                     "site":  "naps2.com",
+                     "kind":  "github",
+                     "repo":  "cyanfish/naps2",
+                     "pattern":  "win-x64\\.msi$",
+                     "msi":  true,
+                     "detect":  "NAPS2"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Standard Notes",
+                     "description":  "Encrypted notes that sync.",
+                     "site":  "standardnotes.com",
+                     "kind":  "githubany",
+                     "repo":  "standardnotes/app",
+                     "pattern":  "standard-notes-[\\d.]+-win\\.exe$",
+                     "args":  "/S /allusers",
+                     "detect":  "Standard Notes"
                  },
                  {
                      "category":  "Utilities",
@@ -590,6 +841,152 @@
                      "detect":  "WinMerge"
                  },
                  {
+                     "category":  "Utilities",
+                     "name":  "Espanso",
+                     "description":  "Type a short word and get a full text.",
+                     "site":  "espanso.org",
+                     "kind":  "github",
+                     "repo":  "espanso/espanso",
+                     "pattern":  "Espanso-Win-Installer-x86_64\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "Espanso"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Ditto",
+                     "description":  "Remembers everything you copy.",
+                     "site":  "ditto-cp.sourceforge.io",
+                     "kind":  "github",
+                     "repo":  "sabrogden/Ditto",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "Ditto",
+                     "pattern":  "DittoSetup_(64bit_)?[\\d_]+\\.exe$"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Twinkle Tray",
+                     "description":  "Change the brightness of every monitor.",
+                     "site":  "twinkletray.com",
+                     "kind":  "github",
+                     "repo":  "xanderfrangos/twinkle-tray",
+                     "pattern":  "Twinkle\\.Tray\\.v[\\d.]+\\.exe$",
+                     "args":  "/S /allusers",
+                     "detect":  "Twinkle Tray"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "TreeSize Free",
+                     "description":  "See which folders take up your disk.",
+                     "site":  "jam-software.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://downloads.jam-software.de/treesize_free/TreeSizeFreeSetup.exe"
+                              ],
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "TreeSize"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "WizTree",
+                     "description":  "Super fast disk space viewer.",
+                     "site":  "diskanalyzer.com",
+                     "kind":  "scrape",
+                     "page":  "https://diskanalyzer.com/download",
+                     "pattern":  "files/wiztree_[\\d_]+_setup\\.exe",
+                     "prefix":  "https://diskanalyzer.com/",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "WizTree"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "SyncTrayzor",
+                     "description":  "Sync folders between your PCs.",
+                     "site":  "github.com/canton7/SyncTrayzor",
+                     "kind":  "github",
+                     "repo":  "canton7/SyncTrayzor",
+                     "pattern":  "SyncTrayzorSetup-x64\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "SyncTrayzor"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Cryptomator",
+                     "description":  "Lock your cloud files with a password.",
+                     "site":  "cryptomator.org",
+                     "kind":  "github",
+                     "repo":  "cryptomator/cryptomator",
+                     "pattern":  "Cryptomator-[\\d.]+-x64\\.msi$",
+                     "msi":  true,
+                     "detect":  "Cryptomator"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "VeraCrypt",
+                     "description":  "Encrypt drives and folders.",
+                     "site":  "veracrypt.fr",
+                     "msi":  true,
+                     "detect":  "VeraCrypt",
+                     "pattern":  "VeraCrypt_Setup_x64_[\\d.]+\\.msi$",
+                     "repo":  "veracrypt/VeraCrypt",
+                     "kind":  "github"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Free Download Manager",
+                     "description":  "Faster downloads you can pause.",
+                     "site":  "freedownloadmanager.org",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://files2.freedownloadmanager.org/6/latest/fdm_x64_setup.exe"
+                              ],
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "Free Download Manager"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Motrix",
+                     "description":  "Simple download manager.",
+                     "site":  "motrix.app",
+                     "kind":  "github",
+                     "repo":  "agalwood/Motrix",
+                     "pattern":  "Motrix-Setup-[\\d.]+\\.exe$",
+                     "args":  "/S /allusers",
+                     "detect":  "Motrix"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Sandboxie-Plus",
+                     "description":  "Run programs in a safe box.",
+                     "site":  "sandboxie-plus.com",
+                     "kind":  "github",
+                     "repo":  "sandboxie-plus/Sandboxie",
+                     "pattern":  "Sandboxie-Plus-x64-v[\\d.]+\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "Sandboxie"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Lively Wallpaper",
+                     "description":  "Animated and video wallpapers.",
+                     "site":  "rocksdanister.com/lively",
+                     "kind":  "github",
+                     "repo":  "rocksdanister/lively",
+                     "pattern":  "lively_setup_x86_full_v\\d+\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "Lively"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "CopyQ",
+                     "description":  "Clipboard manager with history.",
+                     "site":  "hluk.github.io/CopyQ",
+                     "kind":  "github",
+                     "repo":  "hluk/CopyQ",
+                     "pattern":  "copyq-[\\d.]+-setup\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "CopyQ"
+                 },
+                 {
                      "category":  "Development",
                      "name":  "Visual Studio Code",
                      "description":  "Microsoft\u0027s code editor.",
@@ -672,6 +1069,97 @@
                      "msi":  true
                  },
                  {
+                     "category":  "Development",
+                     "name":  "Wireshark",
+                     "description":  "See the network traffic of your PC.",
+                     "site":  "wireshark.org",
+                     "kind":  "scrape",
+                     "page":  "https://www.wireshark.org/download/win64/",
+                     "pattern":  "Wireshark-[\\d.]+-x64\\.exe",
+                     "prefix":  "https://www.wireshark.org/download/win64/",
+                     "args":  "/S",
+                     "detect":  "Wireshark"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "GitHub Desktop",
+                     "description":  "Use Git and GitHub with buttons.",
+                     "site":  "desktop.github.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://central.github.com/deployments/desktop/desktop/latest/win32?format=msi"
+                              ],
+                     "msi":  true,
+                     "detect":  "GitHub Desktop"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "DBeaver",
+                     "description":  "Tool for every kind of database.",
+                     "site":  "dbeaver.io",
+                     "kind":  "github",
+                     "repo":  "dbeaver/dbeaver",
+                     "args":  "/S /allusers",
+                     "detect":  "DBeaver",
+                     "pattern":  "dbeaver-ce-[\\d.]+-(windows-)?x86_64(-setup)?\\.exe$"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "CMake",
+                     "description":  "Builds C and C++ projects.",
+                     "site":  "cmake.org",
+                     "kind":  "github",
+                     "repo":  "Kitware/CMake",
+                     "pattern":  "cmake-[\\d.]+-windows-x86_64\\.msi$",
+                     "msi":  true,
+                     "detect":  "CMake"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "VSCodium",
+                     "description":  "VS Code without Microsoft\u0027s tracking.",
+                     "site":  "vscodium.com",
+                     "kind":  "github",
+                     "repo":  "VSCodium/vscodium",
+                     "pattern":  "VSCodiumSetup-x64-[\\d.]+\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART /MERGETASKS=!runcode",
+                     "detect":  "VSCodium"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Unity Hub",
+                     "description":  "Make games with Unity.",
+                     "site":  "unity.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe"
+                              ],
+                     "args":  "/S",
+                     "detect":  "Unity Hub"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Arduino IDE",
+                     "description":  "Program Arduino boards.",
+                     "site":  "arduino.cc",
+                     "kind":  "github",
+                     "repo":  "arduino/arduino-ide",
+                     "pattern":  "Windows_64bit\\.msi$",
+                     "msi":  true,
+                     "detect":  "Arduino IDE"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Ruby",
+                     "description":  "The Ruby programming language.",
+                     "site":  "rubyinstaller.org",
+                     "kind":  "github",
+                     "repo":  "oneclick/rubyinstaller2",
+                     "pattern":  "rubyinstaller-devkit-[\\d.\\-]+-x64\\.exe$",
+                     "args":  "/verysilent /allusers",
+                     "detect":  "Ruby"
+                 },
+                 {
                      "category":  "Runtimes",
                      "name":  "Visual C++ Redistributables",
                      "description":  "Needed by many games and programs (x64 and x86).",
@@ -730,6 +1218,40 @@
                      "pattern":  "OpenJDK21U-jdk_x64_windows_hotspot_[\\w.]+\\.msi$",
                      "detect":  "Temurin",
                      "msi":  true
+                 },
+                 {
+                     "category":  "Runtimes",
+                     "name":  "Java 8 (Temurin)",
+                     "description":  "Older Java, for older Minecraft and programs.",
+                     "site":  "adoptium.net",
+                     "kind":  "github",
+                     "repo":  "adoptium/temurin8-binaries",
+                     "pattern":  "OpenJDK8U-jre_x64_windows_hotspot_[\\w.]+\\.msi$",
+                     "msi":  true,
+                     "detect":  "Temurin JRE"
+                 },
+                 {
+                     "category":  "Runtimes",
+                     "name":  "Java 17 (Temurin)",
+                     "description":  "Java 17, for Minecraft 1.18 to 1.20.4.",
+                     "site":  "adoptium.net",
+                     "kind":  "github",
+                     "repo":  "adoptium/temurin17-binaries",
+                     "pattern":  "OpenJDK17U-jdk_x64_windows_hotspot_[\\w.]+\\.msi$",
+                     "msi":  true,
+                     "detect":  "Temurin JDK with Hotspot 17"
+                 },
+                 {
+                     "category":  "Runtimes",
+                     "name":  "WebView2 Runtime",
+                     "description":  "Needed by many modern apps.",
+                     "site":  "developer.microsoft.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://go.microsoft.com/fwlink/p/?LinkId=2124703"
+                              ],
+                     "args":  "/silent /install",
+                     "detect":  "WebView2"
                  }
              ]
 }

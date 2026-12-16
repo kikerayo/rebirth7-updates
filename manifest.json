@@ -131,6 +131,17 @@
                         "category":  "patch",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+                    {
+                        "id":  "R7-0021",
+                        "title":  "Quick Things: keyboards, wallpapers and themes",
+                        "description":  "Adds three pages to Quick Things: Keyboard (add Spanish, Latin American, English and 19 more keyboards), Wallpapers (Rebirth 7 Aero wallpapers, Bing picture of the day and Wallhaven search) and Themes (a wallpaper with a matching Aero glass color).",
+                        "url":  "patches/R7-0021.cmd",
+                        "sha256":  "F22E2635EE848CB125C491D81E5D39818390D324FF797554A1CA7E540603D2E0",
+                        "size":  1055,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
