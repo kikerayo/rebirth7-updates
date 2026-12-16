@@ -1,0 +1,735 @@
+{
+    "version":  1,
+    "updated":  "2026-12-16",
+    "categories":  [
+                       "Browsers",
+                       "Media",
+                       "Games",
+                       "Communication",
+                       "Office",
+                       "Utilities",
+                       "Development",
+                       "Runtimes"
+                   ],
+    "apps":  [
+                 {
+                     "category":  "Browsers",
+                     "name":  "Mozilla Firefox",
+                     "description":  "Fast, private browser from Mozilla.",
+                     "site":  "firefox.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.mozilla.org/?product=firefox-latest-ssl\u0026os=win64\u0026lang=en-US"
+                              ],
+                     "args":  "/S",
+                     "detect":  "Firefox"
+                 },
+                 {
+                     "category":  "Browsers",
+                     "name":  "Google Chrome",
+                     "description":  "Google\u0027s web browser.",
+                     "site":  "google.com/chrome",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://dl.google.com/chrome/install/googlechromestandaloneenterprise64.msi"
+                              ],
+                     "detect":  "Google Chrome",
+                     "msi":  true
+                 },
+                 {
+                     "category":  "Browsers",
+                     "name":  "Brave",
+                     "description":  "Browser that blocks ads and trackers.",
+                     "site":  "brave.com",
+                     "kind":  "github",
+                     "repo":  "brave/brave-browser",
+                     "pattern":  "BraveBrowserStandaloneSetup\\.exe$",
+                     "args":  "/silent /install",
+                     "detect":  "Brave"
+                 },
+                 {
+                     "category":  "Browsers",
+                     "name":  "Helium",
+                     "description":  "Private, light browser based on Chromium.",
+                     "site":  "helium.computer",
+                     "kind":  "github",
+                     "repo":  "imputnet/helium-windows",
+                     "pattern":  "x64-installer\\.exe$",
+                     "args":  "--system-level --do-not-launch-chrome",
+                     "detect":  "Helium"
+                 },
+                 {
+                     "category":  "Browsers",
+                     "name":  "Opera",
+                     "description":  "Browser with a free built-in VPN and ad blocker.",
+                     "site":  "opera.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://net.geo.opera.com/opera/stable/windows"
+                              ],
+                     "args":  "/silent /allusers=1 /launchbrowser=0 /setdefaultbrowser=0",
+                     "detect":  "Opera"
+                 },
+                 {
+                     "category":  "Browsers",
+                     "name":  "Zen Browser",
+                     "description":  "Calm, beautiful browser based on Firefox.",
+                     "site":  "zen-browser.app",
+                     "kind":  "github",
+                     "repo":  "zen-browser/desktop",
+                     "pattern":  "zen\\.installer\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Zen"
+                 },
+                 {
+                     "category":  "Browsers",
+                     "name":  "Floorp",
+                     "description":  "Customizable browser based on Firefox.",
+                     "site":  "floorp.app",
+                     "kind":  "github",
+                     "repo":  "Floorp-Projects/Floorp",
+                     "pattern":  "floorp-(win64|windows-x86_64)\\.installer\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Floorp"
+                 },
+                 {
+                     "category":  "Browsers",
+                     "name":  "Ungoogled Chromium",
+                     "description":  "Chromium without any Google services.",
+                     "site":  "github.com/ungoogled-software",
+                     "kind":  "github",
+                     "repo":  "ungoogled-software/ungoogled-chromium-windows",
+                     "pattern":  "installer_x64\\.exe$",
+                     "args":  "",
+                     "detect":  "Chromium"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "VLC media player",
+                     "description":  "Plays almost any video or music file.",
+                     "site":  "videolan.org",
+                     "kind":  "scrape",
+                     "page":  "https://download.videolan.org/pub/videolan/vlc/last/win64/",
+                     "pattern":  "vlc-[\\d.]+-win64\\.exe",
+                     "prefix":  "https://download.videolan.org/pub/videolan/vlc/last/win64/",
+                     "args":  "/L=1033 /S",
+                     "detect":  "VLC"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "MPC-HC",
+                     "description":  "Light, classic video player.",
+                     "site":  "github.com/clsid2/mpc-hc",
+                     "kind":  "github",
+                     "repo":  "clsid2/mpc-hc",
+                     "pattern":  "\\.x64\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "MPC-HC"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "Audacity",
+                     "description":  "Record and edit audio.",
+                     "site":  "audacityteam.org",
+                     "kind":  "github",
+                     "repo":  "audacity/audacity",
+                     "pattern":  "win-[\\d.]+-x86_64\\.msi$",
+                     "detect":  "Audacity",
+                     "msi":  true
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "OBS Studio",
+                     "description":  "Record your screen or stream your games.",
+                     "site":  "obsproject.com",
+                     "kind":  "github",
+                     "repo":  "obsproject/obs-studio",
+                     "pattern":  "Windows-x64-Installer\\.exe$",
+                     "args":  "/S",
+                     "detect":  "OBS Studio"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "HandBrake",
+                     "description":  "Convert and shrink videos.",
+                     "site":  "handbrake.fr",
+                     "kind":  "github",
+                     "repo":  "HandBrake/HandBrake",
+                     "pattern":  "x86_64-Win_GUI\\.exe$",
+                     "args":  "/S",
+                     "detect":  "HandBrake"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "ShareX",
+                     "description":  "Screenshots and screen recording with lots of tools.",
+                     "site":  "getsharex.com",
+                     "kind":  "github",
+                     "repo":  "ShareX/ShareX",
+                     "pattern":  "-setup(-x64)?\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "ShareX"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "ImageGlass",
+                     "description":  "Fast photo viewer.",
+                     "site":  "imageglass.org",
+                     "kind":  "github",
+                     "repo":  "d2phap/ImageGlass",
+                     "pattern":  "_(win-)?x64\\.msi$",
+                     "detect":  "ImageGlass",
+                     "msi":  true
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "PotPlayer",
+                     "description":  "Powerful video player with lots of options.",
+                     "site":  "potplayer.daum.net",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetup64.exe"
+                              ],
+                     "args":  "/S",
+                     "detect":  "PotPlayer"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "Shotcut",
+                     "description":  "Free, easy video editor.",
+                     "site":  "shotcut.org",
+                     "kind":  "github",
+                     "repo":  "mltframework/shotcut",
+                     "pattern":  "shotcut-win64-[\\d.]+\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Shotcut"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "GIMP",
+                     "description":  "Edit photos and draw, like a free Photoshop.",
+                     "site":  "gimp.org",
+                     "kind":  "scrape",
+                     "page":  "https://www.gimp.org/downloads/",
+                     "pattern":  "//download\\.gimp\\.org/gimp/v[\\d.]+/windows/gimp-[\\d.]+(-\\d)?-setup(-\\d)?\\.exe",
+                     "prefix":  "https:",
+                     "args":  "/VERYSILENT /NORESTART /ALLUSERS",
+                     "detect":  "GIMP"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "Greenshot",
+                     "description":  "Quick screenshots with arrows and notes.",
+                     "site":  "getgreenshot.org",
+                     "kind":  "github",
+                     "repo":  "greenshot/greenshot",
+                     "pattern":  "Greenshot-INSTALLER-[\\d.]+-RELEASE\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "Greenshot"
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "KatLauncher",
+                     "description":  "Minecraft launcher by Kat Studios: mods, versions and a beautiful interface.",
+                     "site":  "ferct-oct.github.io",
+                     "kind":  "githubany",
+                     "repo":  "FerCT-oct/losctstudios-katstudios",
+                     "pattern":  "KatLauncher-Setup-[\\d.]+\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART /SUPPRESSMSGBOXES",
+                     "detect":  "KatLauncher",
+                     "icon":  "https://ferct-oct.github.io/losctstudios-katstudios/assets/kat-launcher-logo.png"
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "Steam",
+                     "description":  "Valve\u0027s game store and launcher.",
+                     "site":  "store.steampowered.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe"
+                              ],
+                     "args":  "/S",
+                     "detect":  "Steam"
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "Epic Games Launcher",
+                     "description":  "Epic\u0027s store, with free games every week.",
+                     "site":  "epicgames.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.msi"
+                              ],
+                     "detect":  "Epic Games Launcher",
+                     "msi":  true
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "Heroic Games Launcher",
+                     "description":  "Open launcher for Epic, GOG and Amazon games.",
+                     "site":  "heroicgameslauncher.com",
+                     "kind":  "github",
+                     "repo":  "Heroic-Games-Launcher/HeroicGamesLauncher",
+                     "pattern":  "Setup-x64\\.exe$|Setup\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Heroic"
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "Playnite",
+                     "description":  "All your game libraries (Steam, Epic, GOG...) in one place.",
+                     "site":  "playnite.link",
+                     "kind":  "github",
+                     "repo":  "JosefNemec/Playnite",
+                     "pattern":  "Playnite\\d+\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "Playnite"
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "Ubisoft Connect",
+                     "description":  "Ubisoft\u0027s game store and launcher.",
+                     "site":  "ubisoft.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://ubi.li/4vxt9"
+                              ],
+                     "args":  "/S",
+                     "detect":  "Ubisoft Connect"
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Discord",
+                     "description":  "Chat, voice and video for friends and communities.",
+                     "site":  "discord.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable\u0026platform=win\u0026arch=x64"
+                              ],
+                     "args":  "-s",
+                     "detect":  "Discord",
+                     "after":  "discord"
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Telegram",
+                     "description":  "Fast messaging app.",
+                     "site":  "telegram.org",
+                     "kind":  "github",
+                     "repo":  "telegramdesktop/tdesktop",
+                     "pattern":  "(tsetup-x64\\.|td-setup-win-x64-)[\\d.]+\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "Telegram"
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Mozilla Thunderbird",
+                     "description":  "Email app from Mozilla.",
+                     "site":  "thunderbird.net",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.mozilla.org/?product=thunderbird-latest-ssl\u0026os=win64\u0026lang=en-US"
+                              ],
+                     "args":  "/S",
+                     "detect":  "Thunderbird"
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Zoom",
+                     "description":  "Video calls and meetings.",
+                     "site":  "zoom.us",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://zoom.us/client/latest/ZoomInstallerFull.msi?archType=x64"
+                              ],
+                     "detect":  "Zoom",
+                     "msi":  true
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Slack",
+                     "description":  "Chat for teams and communities.",
+                     "site":  "slack.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://slack.com/ssb/download-win64-msi"
+                              ],
+                     "detect":  "Slack",
+                     "msi":  true
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "LocalSend",
+                     "description":  "Send files to nearby phones and PCs, no internet needed.",
+                     "site":  "localsend.org",
+                     "kind":  "github",
+                     "repo":  "localsend/localsend",
+                     "pattern":  "LocalSend-[\\d.]+-windows-x86-64\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "LocalSend"
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "AnyDesk",
+                     "description":  "Control another PC remotely.",
+                     "site":  "anydesk.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.anydesk.com/AnyDesk.exe"
+                              ],
+                     "args":  "--install \"C:\\Program Files (x86)\\AnyDesk\" --start-with-win --create-shortcuts --create-desktop-icon --silent",
+                     "detect":  "AnyDesk"
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "RustDesk",
+                     "description":  "Open remote desktop app.",
+                     "site":  "rustdesk.com",
+                     "kind":  "github",
+                     "repo":  "rustdesk/rustdesk",
+                     "pattern":  "rustdesk-[\\d.]+-x86_64\\.msi$",
+                     "detect":  "RustDesk",
+                     "msi":  true
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "LibreOffice",
+                     "description":  "Free office suite: documents, spreadsheets and presentations (about 350 MB).",
+                     "site":  "libreoffice.org",
+                     "kind":  "libreoffice",
+                     "msi":  true,
+                     "detect":  "LibreOffice"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "SumatraPDF",
+                     "description":  "Small, fast PDF and e-book reader.",
+                     "site":  "sumatrapdfreader.org",
+                     "kind":  "scrape",
+                     "page":  "https://www.sumatrapdfreader.org/download-free-pdf-viewer",
+                     "pattern":  "/dl/rel/[\\d.]+/SumatraPDF-[\\d.]+-64-install\\.exe",
+                     "prefix":  "https://www.sumatrapdfreader.org",
+                     "args":  "-s -all-users",
+                     "detect":  "SumatraPDF"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Obsidian",
+                     "description":  "Notes app that keeps everything in plain files.",
+                     "site":  "obsidian.md",
+                     "kind":  "github",
+                     "repo":  "obsidianmd/obsidian-releases",
+                     "pattern":  "Obsidian-[\\d.]+\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Obsidian"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "KeePassXC",
+                     "description":  "Password manager that stays on your PC.",
+                     "site":  "keepassxc.org",
+                     "kind":  "github",
+                     "repo":  "keepassxreboot/keepassxc",
+                     "pattern":  "(Win64|x64)\\.msi$",
+                     "detect":  "KeePassXC",
+                     "msi":  true
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "ONLYOFFICE",
+                     "description":  "Office suite that looks like Microsoft Office.",
+                     "site":  "onlyoffice.com",
+                     "kind":  "github",
+                     "repo":  "ONLYOFFICE/DesktopEditors",
+                     "pattern":  "DesktopEditors_x64\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "ONLYOFFICE"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Calibre",
+                     "description":  "Organize and read e-books.",
+                     "site":  "calibre-ebook.com",
+                     "kind":  "github",
+                     "repo":  "kovidgoyal/calibre",
+                     "pattern":  "calibre-64bit-[\\d.]+\\.msi$",
+                     "detect":  "calibre",
+                     "msi":  true
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Joplin",
+                     "description":  "Notes and to-do lists that sync.",
+                     "site":  "joplinapp.org",
+                     "kind":  "github",
+                     "repo":  "laurent22/joplin",
+                     "pattern":  "Joplin-Setup-[\\d.]+\\.exe$",
+                     "args":  "/S /ALLUSERS=1",
+                     "detect":  "Joplin"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Bitwarden",
+                     "description":  "Free password manager that syncs everywhere.",
+                     "site":  "bitwarden.com",
+                     "kind":  "githubany",
+                     "repo":  "bitwarden/clients",
+                     "pattern":  "/(bit-)?Bitwarden-Installer-[\\d.]+\\.exe$",
+                     "args":  "/S /allusers",
+                     "detect":  "Bitwarden"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "7-Zip",
+                     "description":  "Opens .zip, .7z and .rar files.",
+                     "site":  "7-zip.org",
+                     "kind":  "github",
+                     "repo":  "ip7z/7zip",
+                     "pattern":  "/7z\\d+-x64\\.exe$",
+                     "args":  "/S",
+                     "detect":  "7-Zip"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Notepad++",
+                     "description":  "A better Notepad, for code and text files.",
+                     "site":  "notepad-plus-plus.org",
+                     "kind":  "github",
+                     "repo":  "notepad-plus-plus/notepad-plus-plus",
+                     "pattern":  "\\.Installer\\.x64\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Notepad++"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Everything",
+                     "description":  "Finds any file on your PC instantly.",
+                     "site":  "voidtools.com",
+                     "kind":  "scrape",
+                     "page":  "https://www.voidtools.com/downloads/",
+                     "pattern":  "/Everything-[\\d.]+\\.x64-Setup\\.exe",
+                     "prefix":  "https://www.voidtools.com",
+                     "args":  "/S",
+                     "detect":  "Everything"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "PowerToys",
+                     "description":  "Microsoft\u0027s extra tools: color picker, FancyZones and more.",
+                     "site":  "learn.microsoft.com/windows/powertoys",
+                     "kind":  "github",
+                     "repo":  "microsoft/PowerToys",
+                     "pattern":  "PowerToysSetup-[\\d.]+-x64\\.exe$",
+                     "args":  "/quiet /norestart",
+                     "detect":  "PowerToys"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "WinDirStat",
+                     "description":  "Shows what is filling up your disk.",
+                     "site":  "windirstat.net",
+                     "kind":  "github",
+                     "repo":  "windirstat/windirstat",
+                     "pattern":  "x64\\.msi$",
+                     "detect":  "WinDirStat",
+                     "msi":  true
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "qBittorrent",
+                     "description":  "Simple torrent client without ads.",
+                     "site":  "qbittorrent.org",
+                     "kind":  "github",
+                     "repo":  "qbittorrent/qBittorrent",
+                     "pattern":  "x64_setup\\.exe$",
+                     "args":  "/S",
+                     "detect":  "qBittorrent"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "PeaZip",
+                     "description":  "Opens and makes zip, 7z, rar and more.",
+                     "site":  "peazip.github.io",
+                     "kind":  "github",
+                     "repo":  "peazip/PeaZip",
+                     "pattern":  "WIN64\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "PeaZip"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "AutoHotkey",
+                     "description":  "Make your own keyboard shortcuts and macros.",
+                     "site":  "autohotkey.com",
+                     "kind":  "github",
+                     "repo":  "AutoHotkey/AutoHotkey",
+                     "pattern":  "AutoHotkey_[\\d.]+_setup\\.exe$",
+                     "args":  "/silent",
+                     "detect":  "AutoHotkey"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Bulk Crap Uninstaller",
+                     "description":  "Removes many programs at once, leftovers included.",
+                     "site":  "bcuninstaller.com",
+                     "kind":  "github",
+                     "repo":  "Klocman/Bulk-Crap-Uninstaller",
+                     "pattern":  "_setup\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "BCUninstaller"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "WinMerge",
+                     "description":  "Compare two files or folders side by side.",
+                     "site":  "winmerge.org",
+                     "kind":  "github",
+                     "repo":  "WinMerge/winmerge",
+                     "pattern":  "x64-Setup\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "WinMerge"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Visual Studio Code",
+                     "description":  "Microsoft\u0027s code editor.",
+                     "site":  "code.visualstudio.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://code.visualstudio.com/sha/download?build=stable\u0026os=win32-x64"
+                              ],
+                     "args":  "/VERYSILENT /NORESTART /MERGETASKS=!runcode",
+                     "detect":  "Visual Studio Code"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Git",
+                     "description":  "Version control for your code.",
+                     "site":  "git-scm.com",
+                     "kind":  "github",
+                     "repo":  "git-for-windows/git",
+                     "pattern":  "Git-[\\d.]+-64-bit\\.exe$",
+                     "args":  "/VERYSILENT /NORESTART",
+                     "detect":  "Git"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Python",
+                     "description":  "The Python programming language.",
+                     "site":  "python.org",
+                     "kind":  "scrape",
+                     "page":  "https://www.python.org/downloads/windows/",
+                     "pattern":  "https://www\\.python\\.org/ftp/python/[\\d.]+/python-[\\d.]+-amd64\\.exe",
+                     "prefix":  "",
+                     "args":  "/quiet InstallAllUsers=1 PrependPath=1",
+                     "detect":  "Python"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Node.js",
+                     "description":  "Run JavaScript outside the browser.",
+                     "site":  "nodejs.org",
+                     "kind":  "scrape",
+                     "page":  "https://nodejs.org/dist/latest/",
+                     "pattern":  "node-v[\\d.]+-x64\\.msi",
+                     "prefix":  "https://nodejs.org/dist/latest/",
+                     "detect":  "Node.js",
+                     "msi":  true
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Go",
+                     "description":  "Google\u0027s programming language.",
+                     "site":  "go.dev",
+                     "kind":  "scrape",
+                     "page":  "https://go.dev/dl/?mode=json",
+                     "pattern":  "go[\\d.]+\\.windows-amd64\\.msi",
+                     "prefix":  "https://go.dev/dl/",
+                     "detect":  "Go Programming Language",
+                     "msi":  true
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "PuTTY",
+                     "description":  "SSH and Telnet client.",
+                     "site":  "putty.org",
+                     "kind":  "scrape",
+                     "page":  "https://the.earth.li/~sgtatham/putty/latest/w64/",
+                     "pattern":  "putty-64bit-[\\d.]+-installer\\.msi",
+                     "prefix":  "https://the.earth.li/~sgtatham/putty/latest/w64/",
+                     "detect":  "PuTTY",
+                     "msi":  true
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Neovim",
+                     "description":  "Fast text editor for the keyboard.",
+                     "site":  "neovim.io",
+                     "kind":  "github",
+                     "repo":  "neovim/neovim",
+                     "pattern":  "nvim-win64\\.msi$",
+                     "detect":  "Neovim",
+                     "msi":  true
+                 },
+                 {
+                     "category":  "Runtimes",
+                     "name":  "Visual C++ Redistributables",
+                     "description":  "Needed by many games and programs (x64 and x86).",
+                     "site":  "visualstudio.microsoft.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+                                  "https://aka.ms/vs/17/release/vc_redist.x86.exe"
+                              ],
+                     "args":  "/install /quiet /norestart",
+                     "detect":  "Visual C++ 2015-2022"
+                 },
+                 {
+                     "category":  "Runtimes",
+                     "name":  "DirectX End-User Runtime",
+                     "description":  "Older DirectX files that many older games still need.",
+                     "site":  "microsoft.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.microsoft.com/download/1/7/1/1718CCC4-6315-4D8E-9543-8E28A4E18C4C/dxwebsetup.exe"
+                              ],
+                     "args":  "/Q",
+                     "detect":  "DirectX"
+                 },
+                 {
+                     "category":  "Runtimes",
+                     "name":  ".NET Desktop Runtime 8",
+                     "description":  "Needed by many newer Windows programs.",
+                     "site":  "dotnet.microsoft.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://aka.ms/dotnet/8.0/windowsdesktop-runtime-win-x64.exe"
+                              ],
+                     "args":  "/install /quiet /norestart",
+                     "detect":  "Desktop Runtime - 8"
+                 },
+                 {
+                     "category":  "Runtimes",
+                     "name":  ".NET Desktop Runtime 9",
+                     "description":  "Needed by the newest Windows programs.",
+                     "site":  "dotnet.microsoft.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://aka.ms/dotnet/9.0/windowsdesktop-runtime-win-x64.exe"
+                              ],
+                     "args":  "/install /quiet /norestart",
+                     "detect":  "Desktop Runtime - 9"
+                 },
+                 {
+                     "category":  "Runtimes",
+                     "name":  "Java 21 (Temurin)",
+                     "description":  "Java for Minecraft and other Java programs.",
+                     "site":  "adoptium.net",
+                     "kind":  "github",
+                     "repo":  "adoptium/temurin21-binaries",
+                     "pattern":  "OpenJDK21U-jdk_x64_windows_hotspot_[\\w.]+\\.msi$",
+                     "detect":  "Temurin",
+                     "msi":  true
+                 }
+             ]
+}
