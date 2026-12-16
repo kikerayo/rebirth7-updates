@@ -76,6 +76,17 @@
                         "category":  "patch",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+                    {
+                        "id":  "R7-0016",
+                        "title":  "Quick Things: emoji panel and Store apps",
+                        "description":  "Quick Things has a new Extras section: turn on the Aero emoji panel (Win + .) and Store apps (UWP) with one click.",
+                        "url":  "patches/R7-0016.cmd",
+                        "sha256":  "5F349A23C4A888CF529FA158278D355DED35F042F41BDFC0A0620A3D948BDD1D",
+                        "size":  1086,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
