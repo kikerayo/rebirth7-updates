@@ -142,6 +142,17 @@
                         "category":  "patch",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+                    {
+                        "id":  "R7-0022",
+                        "title":  "Rebirth 7 Settings",
+                        "description":  "Adds Rebirth 7 Settings to the Control Panel and the Start menu: one place for language (English, Spanish and Alien), look, updates, keyboards, apps and credits. There may be a little friend hiding in a corner.",
+                        "url":  "patches/R7-0022.cmd",
+                        "sha256":  "2D88621FD4F4337AC306728BFBA44D936A4F8DD494F1327B7C79532414E55305",
+                        "size":  2162,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
