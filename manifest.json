@@ -109,6 +109,17 @@
                         "category":  "patch",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+                    {
+                        "id":  "R7-0019",
+                        "title":  "Quick Things: Discord fix",
+                        "description":  "After Quick Things installs Discord, Discord now opens as you instead of as administrator, so it no longer shows the \"InconsistentInstallerState\" error. It also gets its desktop and Start menu shortcuts.",
+                        "url":  "patches/R7-0019.cmd",
+                        "sha256":  "54FA195010CDA35A517477A1F38D26080F728ADCBF9E4D54C3D37AC9B3E0AFBB",
+                        "size":  1086,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
