@@ -98,6 +98,17 @@
                         "category":  "patch",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+                    {
+                        "id":  "R7-0018",
+                        "title":  "Internet ReExplorer downloads",
+                        "description":  "Internet ReExplorer can now download files, the Internet Explorer 8 way: the File Download box (Open, Save or Save as) and View Downloads (Ctrl+J) with progress.",
+                        "url":  "patches/R7-0018.cmd",
+                        "sha256":  "88DBE9A34EF425529DE34CCC179BC21A244F7933EC6642047F2E06DA68BA8B37",
+                        "size":  1170,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
