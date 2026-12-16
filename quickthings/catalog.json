@@ -22,7 +22,8 @@
                                   "https://download.mozilla.org/?product=firefox-latest-ssl\u0026os=win64\u0026lang=en-US"
                               ],
                      "args":  "/S",
-                     "detect":  "Firefox"
+                     "detect":  "Firefox",
+                     "description_es":  "Navegador rápido y privado de Mozilla."
                  },
                  {
                      "category":  "Browsers",
@@ -34,7 +35,8 @@
                                   "https://dl.google.com/chrome/install/googlechromestandaloneenterprise64.msi"
                               ],
                      "detect":  "Google Chrome",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "El navegador web de Google."
                  },
                  {
                      "category":  "Browsers",
@@ -45,7 +47,8 @@
                      "repo":  "brave/brave-browser",
                      "pattern":  "BraveBrowserStandaloneSetup\\.exe$",
                      "args":  "/silent /install",
-                     "detect":  "Brave"
+                     "detect":  "Brave",
+                     "description_es":  "Navegador que bloquea anuncios y rastreadores."
                  },
                  {
                      "category":  "Browsers",
@@ -56,7 +59,8 @@
                      "repo":  "imputnet/helium-windows",
                      "pattern":  "x64-installer\\.exe$",
                      "args":  "--system-level --do-not-launch-chrome",
-                     "detect":  "Helium"
+                     "detect":  "Helium",
+                     "description_es":  "Navegador privado y ligero basado en Chromium."
                  },
                  {
                      "category":  "Browsers",
@@ -68,7 +72,8 @@
                                   "https://net.geo.opera.com/opera/stable/windows"
                               ],
                      "args":  "/silent /allusers=1 /launchbrowser=0 /setdefaultbrowser=0",
-                     "detect":  "Opera"
+                     "detect":  "Opera",
+                     "description_es":  "Navegador con VPN y bloqueador de anuncios gratis incluidos."
                  },
                  {
                      "category":  "Browsers",
@@ -79,7 +84,8 @@
                      "repo":  "zen-browser/desktop",
                      "pattern":  "zen\\.installer\\.exe$",
                      "args":  "/S",
-                     "detect":  "Zen"
+                     "detect":  "Zen",
+                     "description_es":  "Navegador tranquilo y bonito basado en Firefox."
                  },
                  {
                      "category":  "Browsers",
@@ -90,7 +96,8 @@
                      "repo":  "Floorp-Projects/Floorp",
                      "pattern":  "floorp-(win64|windows-x86_64)\\.installer\\.exe$",
                      "args":  "/S",
-                     "detect":  "Floorp"
+                     "detect":  "Floorp",
+                     "description_es":  "Navegador personalizable basado en Firefox."
                  },
                  {
                      "category":  "Browsers",
@@ -101,7 +108,8 @@
                      "repo":  "ungoogled-software/ungoogled-chromium-windows",
                      "pattern":  "installer_x64\\.exe$",
                      "args":  "",
-                     "detect":  "Chromium"
+                     "detect":  "Chromium",
+                     "description_es":  "Chromium sin ningún servicio de Google."
                  },
                  {
                      "category":  "Browsers",
@@ -113,7 +121,8 @@
                      "pattern":  "https://downloads\\.vivaldi\\.com/stable/Vivaldi\\.[\\d.]+\\.x64\\.exe",
                      "prefix":  "",
                      "args":  "--vivaldi-silent --do-not-launch-chrome --system-level",
-                     "detect":  "Vivaldi"
+                     "detect":  "Vivaldi",
+                     "description_es":  "Navegador que puedes cambiar a tu gusto: pestañas, paneles, correo."
                  },
                  {
                      "category":  "Browsers",
@@ -125,7 +134,8 @@
                                   "https://go.microsoft.com/fwlink/?LinkID=2093437"
                               ],
                      "msi":  true,
-                     "detect":  "Microsoft Edge"
+                     "detect":  "Microsoft Edge",
+                     "description_es":  "El navegador de Microsoft, basado en Chromium."
                  },
                  {
                      "category":  "Media",
@@ -137,7 +147,8 @@
                      "pattern":  "vlc-[\\d.]+-win64\\.exe",
                      "prefix":  "https://download.videolan.org/pub/videolan/vlc/last/win64/",
                      "args":  "/L=1033 /S",
-                     "detect":  "VLC"
+                     "detect":  "VLC",
+                     "description_es":  "Reproduce casi cualquier video o música."
                  },
                  {
                      "category":  "Media",
@@ -148,7 +159,8 @@
                      "repo":  "clsid2/mpc-hc",
                      "pattern":  "\\.x64\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "MPC-HC"
+                     "detect":  "MPC-HC",
+                     "description_es":  "Reproductor de video ligero y clásico."
                  },
                  {
                      "category":  "Media",
@@ -159,7 +171,8 @@
                      "repo":  "audacity/audacity",
                      "pattern":  "win-[\\d.]+-x86_64\\.msi$",
                      "detect":  "Audacity",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "Graba y edita audio."
                  },
                  {
                      "category":  "Media",
@@ -170,7 +183,8 @@
                      "repo":  "obsproject/obs-studio",
                      "pattern":  "Windows-x64-Installer\\.exe$",
                      "args":  "/S",
-                     "detect":  "OBS Studio"
+                     "detect":  "OBS Studio",
+                     "description_es":  "Graba tu pantalla o transmite tus juegos."
                  },
                  {
                      "category":  "Media",
@@ -181,7 +195,8 @@
                      "repo":  "HandBrake/HandBrake",
                      "pattern":  "x86_64-Win_GUI\\.exe$",
                      "args":  "/S",
-                     "detect":  "HandBrake"
+                     "detect":  "HandBrake",
+                     "description_es":  "Convierte y reduce videos."
                  },
                  {
                      "category":  "Media",
@@ -192,7 +207,8 @@
                      "repo":  "ShareX/ShareX",
                      "pattern":  "-setup(-x64)?\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "ShareX"
+                     "detect":  "ShareX",
+                     "description_es":  "Capturas y grabación de pantalla con muchas herramientas."
                  },
                  {
                      "category":  "Media",
@@ -203,7 +219,8 @@
                      "repo":  "d2phap/ImageGlass",
                      "pattern":  "_(win-)?x64\\.msi$",
                      "detect":  "ImageGlass",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "Visor de fotos rápido."
                  },
                  {
                      "category":  "Media",
@@ -215,7 +232,8 @@
                                   "https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetup64.exe"
                               ],
                      "args":  "/S",
-                     "detect":  "PotPlayer"
+                     "detect":  "PotPlayer",
+                     "description_es":  "Reproductor de video potente con muchas opciones."
                  },
                  {
                      "category":  "Media",
@@ -226,7 +244,8 @@
                      "repo":  "mltframework/shotcut",
                      "pattern":  "shotcut-win64-[\\d.]+\\.exe$",
                      "args":  "/S",
-                     "detect":  "Shotcut"
+                     "detect":  "Shotcut",
+                     "description_es":  "Editor de video gratis y fácil."
                  },
                  {
                      "category":  "Media",
@@ -238,7 +257,8 @@
                      "pattern":  "//download\\.gimp\\.org/gimp/v[\\d.]+/windows/gimp-[\\d.]+(-\\d)?-setup(-\\d)?\\.exe",
                      "prefix":  "https:",
                      "args":  "/VERYSILENT /NORESTART /ALLUSERS",
-                     "detect":  "GIMP"
+                     "detect":  "GIMP",
+                     "description_es":  "Edita fotos y dibuja, como un Photoshop gratis."
                  },
                  {
                      "category":  "Media",
@@ -249,7 +269,8 @@
                      "repo":  "greenshot/greenshot",
                      "pattern":  "Greenshot-INSTALLER-[\\d.]+-RELEASE\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "Greenshot"
+                     "detect":  "Greenshot",
+                     "description_es":  "Capturas rápidas con flechas y notas."
                  },
                  {
                      "category":  "Media",
@@ -260,7 +281,8 @@
                      "repo":  "upscayl/upscayl",
                      "pattern":  "upscayl-[\\d.]+-win\\.exe$",
                      "args":  "/S",
-                     "detect":  "Upscayl"
+                     "detect":  "Upscayl",
+                     "description_es":  "Agranda y mejora fotos pequeñas o borrosas con IA."
                  },
                  {
                      "category":  "Media",
@@ -271,7 +293,8 @@
                      "repo":  "jellyfin/jellyfin-media-player",
                      "pattern":  "windows-x64\\.exe$",
                      "args":  "/S",
-                     "detect":  "Jellyfin"
+                     "detect":  "Jellyfin",
+                     "description_es":  "Mira películas y series desde tu servidor Jellyfin."
                  },
                  {
                      "category":  "Media",
@@ -283,7 +306,8 @@
                      "prefix":  "https://mirrors.kodi.tv/releases/windows/win64/",
                      "args":  "/S",
                      "detect":  "Kodi",
-                     "pattern":  "kodi-[\\d.]+-[A-Za-z]+-x64\\.exe"
+                     "pattern":  "kodi-[\\d.]+-[A-Za-z]+-x64\\.exe",
+                     "description_es":  "Centro multimedia para películas, música y TV."
                  },
                  {
                      "category":  "Media",
@@ -294,7 +318,8 @@
                      "repo":  "flameshot-org/flameshot",
                      "pattern":  "win64\\.msi$",
                      "msi":  true,
-                     "detect":  "Flameshot"
+                     "detect":  "Flameshot",
+                     "description_es":  "Capturas de pantalla en las que puedes dibujar."
                  },
                  {
                      "category":  "Media",
@@ -305,7 +330,8 @@
                      "repo":  "darktable-org/darktable",
                      "pattern":  "darktable-[\\d.]+-win64\\.exe$",
                      "args":  "/S",
-                     "detect":  "darktable"
+                     "detect":  "darktable",
+                     "description_es":  "Edita las fotos RAW de tu cámara."
                  },
                  {
                      "category":  "Media",
@@ -316,7 +342,8 @@
                      "repo":  "OpenShot/openshot-qt",
                      "pattern":  "OpenShot-v[\\d.]+-x86_64\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "OpenShot"
+                     "detect":  "OpenShot",
+                     "description_es":  "Editor de video sencillo para principiantes."
                  },
                  {
                      "category":  "Media",
@@ -327,7 +354,8 @@
                      "repo":  "musescore/MuseScore",
                      "pattern":  "x86_64\\.msi$",
                      "msi":  true,
-                     "detect":  "MuseScore"
+                     "detect":  "MuseScore",
+                     "description_es":  "Escribe y reproduce partituras."
                  },
                  {
                      "category":  "Media",
@@ -339,7 +367,8 @@
                      "pattern":  "https://download\\.kde\\.org/stable/krita/[\\d.]+/krita-x64-[\\d.]+-setup\\.exe",
                      "prefix":  "",
                      "args":  "/S",
-                     "detect":  "Krita"
+                     "detect":  "Krita",
+                     "description_es":  "Pintura digital para artistas."
                  },
                  {
                      "category":  "Games",
@@ -351,7 +380,8 @@
                      "pattern":  "KatLauncher-Setup-[\\d.]+\\.exe$",
                      "args":  "/VERYSILENT /NORESTART /SUPPRESSMSGBOXES",
                      "detect":  "KatLauncher",
-                     "icon":  "https://ferct-oct.github.io/losctstudios-katstudios/assets/kat-launcher-logo.png"
+                     "icon":  "https://ferct-oct.github.io/losctstudios-katstudios/assets/kat-launcher-logo.png",
+                     "description_es":  "Launcher de Minecraft de Kat Studios: mods, versiones y una interfaz preciosa."
                  },
                  {
                      "category":  "Games",
@@ -363,7 +393,8 @@
                                   "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe"
                               ],
                      "args":  "/S",
-                     "detect":  "Steam"
+                     "detect":  "Steam",
+                     "description_es":  "La tienda y launcher de juegos de Valve."
                  },
                  {
                      "category":  "Games",
@@ -375,7 +406,8 @@
                                   "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.msi"
                               ],
                      "detect":  "Epic Games Launcher",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "La tienda de Epic, con juegos gratis cada semana."
                  },
                  {
                      "category":  "Games",
@@ -386,7 +418,8 @@
                      "repo":  "Heroic-Games-Launcher/HeroicGamesLauncher",
                      "pattern":  "Setup-x64\\.exe$|Setup\\.exe$",
                      "args":  "/S",
-                     "detect":  "Heroic"
+                     "detect":  "Heroic",
+                     "description_es":  "Launcher libre para juegos de Epic, GOG y Amazon."
                  },
                  {
                      "category":  "Games",
@@ -397,7 +430,8 @@
                      "repo":  "JosefNemec/Playnite",
                      "pattern":  "Playnite\\d+\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "Playnite"
+                     "detect":  "Playnite",
+                     "description_es":  "Todas tus bibliotecas de juegos (Steam, Epic, GOG...) en un solo lugar."
                  },
                  {
                      "category":  "Games",
@@ -409,7 +443,8 @@
                                   "https://ubi.li/4vxt9"
                               ],
                      "args":  "/S",
-                     "detect":  "Ubisoft Connect"
+                     "detect":  "Ubisoft Connect",
+                     "description_es":  "La tienda y launcher de juegos de Ubisoft."
                  },
                  {
                      "category":  "Games",
@@ -420,7 +455,8 @@
                      "repo":  "PrismLauncher/PrismLauncher",
                      "pattern":  "Windows-MSVC-Setup-[\\d.]+\\.exe$",
                      "args":  "/S",
-                     "detect":  "Prism Launcher"
+                     "detect":  "Prism Launcher",
+                     "description_es":  "Launcher libre de Minecraft con muchas instancias."
                  },
                  {
                      "category":  "Games",
@@ -432,7 +468,8 @@
                                   "https://origin-a.akamaihd.net/EA-Desktop-Client-Download/installer-releases/EAappInstaller.exe"
                               ],
                      "args":  "/quiet",
-                     "detect":  "EA app"
+                     "detect":  "EA app",
+                     "description_es":  "La tienda y launcher de juegos de EA."
                  },
                  {
                      "category":  "Games",
@@ -444,7 +481,8 @@
                      "pattern":  "/files/[\\d_]+/PPSSPPSetup\\.exe",
                      "prefix":  "https://www.ppsspp.org",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "PPSSPP"
+                     "detect":  "PPSSPP",
+                     "description_es":  "Juega juegos de PSP en tu PC."
                  },
                  {
                      "category":  "Communication",
@@ -457,7 +495,8 @@
                               ],
                      "args":  "-s",
                      "detect":  "Discord",
-                     "after":  "discord"
+                     "after":  "discord",
+                     "description_es":  "Chat, voz y video para amigos y comunidades."
                  },
                  {
                      "category":  "Communication",
@@ -468,7 +507,8 @@
                      "repo":  "telegramdesktop/tdesktop",
                      "pattern":  "(tsetup-x64\\.|td-setup-win-x64-)[\\d.]+\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "Telegram"
+                     "detect":  "Telegram",
+                     "description_es":  "App de mensajería rápida."
                  },
                  {
                      "category":  "Communication",
@@ -480,7 +520,8 @@
                                   "https://download.mozilla.org/?product=thunderbird-latest-ssl\u0026os=win64\u0026lang=en-US"
                               ],
                      "args":  "/S",
-                     "detect":  "Thunderbird"
+                     "detect":  "Thunderbird",
+                     "description_es":  "App de correo de Mozilla."
                  },
                  {
                      "category":  "Communication",
@@ -492,7 +533,8 @@
                                   "https://zoom.us/client/latest/ZoomInstallerFull.msi?archType=x64"
                               ],
                      "detect":  "Zoom",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "Videollamadas y reuniones."
                  },
                  {
                      "category":  "Communication",
@@ -504,7 +546,8 @@
                                   "https://slack.com/ssb/download-win64-msi"
                               ],
                      "detect":  "Slack",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "Chat para equipos y comunidades."
                  },
                  {
                      "category":  "Communication",
@@ -515,7 +558,8 @@
                      "repo":  "localsend/localsend",
                      "pattern":  "LocalSend-[\\d.]+-windows-x86-64\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "LocalSend"
+                     "detect":  "LocalSend",
+                     "description_es":  "Envía archivos a teléfonos y PCs cercanos, sin internet."
                  },
                  {
                      "category":  "Communication",
@@ -527,7 +571,8 @@
                                   "https://download.anydesk.com/AnyDesk.exe"
                               ],
                      "args":  "--install \"C:\\Program Files (x86)\\AnyDesk\" --start-with-win --create-shortcuts --create-desktop-icon --silent",
-                     "detect":  "AnyDesk"
+                     "detect":  "AnyDesk",
+                     "description_es":  "Controla otro PC a distancia."
                  },
                  {
                      "category":  "Communication",
@@ -538,7 +583,8 @@
                      "repo":  "rustdesk/rustdesk",
                      "pattern":  "rustdesk-[\\d.]+-x86_64\\.msi$",
                      "detect":  "RustDesk",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "App libre de escritorio remoto."
                  },
                  {
                      "category":  "Communication",
@@ -550,7 +596,8 @@
                      "pattern":  "signal-desktop-win-[\\d.]+\\.exe",
                      "prefix":  "https://updates.signal.org/desktop/",
                      "args":  "/S",
-                     "detect":  "Signal"
+                     "detect":  "Signal",
+                     "description_es":  "Mensajes y llamadas privadas."
                  },
                  {
                      "category":  "Communication",
@@ -562,7 +609,8 @@
                                   "https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe"
                               ],
                      "args":  "/S",
-                     "detect":  "TeamViewer"
+                     "detect":  "TeamViewer",
+                     "description_es":  "Ayuda a un amigo con su PC desde lejos."
                  },
                  {
                      "category":  "Communication",
@@ -573,7 +621,8 @@
                      "repo":  "mumble-voip/mumble",
                      "detect":  "Mumble",
                      "args":  "/quiet /norestart",
-                     "pattern":  "mumble_client-[\\d.]+\\.x64\\.(exe|msi)$"
+                     "pattern":  "mumble_client-[\\d.]+\\.x64\\.(exe|msi)$",
+                     "description_es":  "Chat de voz claro para jugar."
                  },
                  {
                      "category":  "Communication",
@@ -584,7 +633,8 @@
                      "repo":  "ferdium/ferdium-app",
                      "args":  "/S /allusers",
                      "detect":  "Ferdium",
-                     "pattern":  "Ferdium-win-AutoSetup-[\\d.]+-x64\\.exe$"
+                     "pattern":  "Ferdium-win-AutoSetup-[\\d.]+-x64\\.exe$",
+                     "description_es":  "Todas tus apps de chat en una ventana."
                  },
                  {
                      "category":  "Office",
@@ -593,7 +643,8 @@
                      "site":  "libreoffice.org",
                      "kind":  "libreoffice",
                      "msi":  true,
-                     "detect":  "LibreOffice"
+                     "detect":  "LibreOffice",
+                     "description_es":  "Suite de oficina gratis: documentos, hojas de cálculo y presentaciones (unos 350 MB)."
                  },
                  {
                      "category":  "Office",
@@ -605,7 +656,8 @@
                      "pattern":  "/dl/rel/[\\d.]+/SumatraPDF-[\\d.]+-64-install\\.exe",
                      "prefix":  "https://www.sumatrapdfreader.org",
                      "args":  "-s -all-users",
-                     "detect":  "SumatraPDF"
+                     "detect":  "SumatraPDF",
+                     "description_es":  "Lector de PDF y libros electrónicos pequeño y rápido."
                  },
                  {
                      "category":  "Office",
@@ -616,7 +668,8 @@
                      "repo":  "obsidianmd/obsidian-releases",
                      "pattern":  "Obsidian-[\\d.]+\\.exe$",
                      "args":  "/S",
-                     "detect":  "Obsidian"
+                     "detect":  "Obsidian",
+                     "description_es":  "App de notas que guarda todo en archivos de texto."
                  },
                  {
                      "category":  "Office",
@@ -627,7 +680,8 @@
                      "repo":  "keepassxreboot/keepassxc",
                      "pattern":  "(Win64|x64)\\.msi$",
                      "detect":  "KeePassXC",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "Gestor de contraseñas que se queda en tu PC."
                  },
                  {
                      "category":  "Office",
@@ -638,7 +692,8 @@
                      "repo":  "ONLYOFFICE/DesktopEditors",
                      "pattern":  "DesktopEditors_x64\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "ONLYOFFICE"
+                     "detect":  "ONLYOFFICE",
+                     "description_es":  "Suite de oficina que se parece a Microsoft Office."
                  },
                  {
                      "category":  "Office",
@@ -649,7 +704,8 @@
                      "repo":  "kovidgoyal/calibre",
                      "pattern":  "calibre-64bit-[\\d.]+\\.msi$",
                      "detect":  "calibre",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "Organiza y lee libros electrónicos."
                  },
                  {
                      "category":  "Office",
@@ -660,7 +716,8 @@
                      "repo":  "laurent22/joplin",
                      "pattern":  "Joplin-Setup-[\\d.]+\\.exe$",
                      "args":  "/S /ALLUSERS=1",
-                     "detect":  "Joplin"
+                     "detect":  "Joplin",
+                     "description_es":  "Notas y listas de tareas que se sincronizan."
                  },
                  {
                      "category":  "Office",
@@ -671,7 +728,8 @@
                      "repo":  "bitwarden/clients",
                      "pattern":  "/(bit-)?Bitwarden-Installer-[\\d.]+\\.exe$",
                      "args":  "/S /allusers",
-                     "detect":  "Bitwarden"
+                     "detect":  "Bitwarden",
+                     "description_es":  "Gestor de contraseñas gratis que se sincroniza en todas partes."
                  },
                  {
                      "category":  "Office",
@@ -683,7 +741,8 @@
                                   "https://www.zotero.org/download/client/dl?channel=release\u0026platform=win-x64"
                               ],
                      "args":  "/S",
-                     "detect":  "Zotero"
+                     "detect":  "Zotero",
+                     "description_es":  "Reúne y cita tus fuentes para la escuela."
                  },
                  {
                      "category":  "Office",
@@ -694,7 +753,8 @@
                      "repo":  "ankitects/anki",
                      "detect":  "Anki",
                      "pattern":  "anki-[\\d.]+-win-x64\\.msi$",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "Tarjetas de estudio que te ayudan a recordar lo que sea."
                  },
                  {
                      "category":  "Office",
@@ -705,7 +765,8 @@
                      "repo":  "xournalpp/xournalpp",
                      "args":  "/S",
                      "detect":  "Xournal++",
-                     "pattern":  "windows-setup-AMD64\\.exe$"
+                     "pattern":  "windows-setup-AMD64\\.exe$",
+                     "description_es":  "Notas a mano y dibujo sobre PDF."
                  },
                  {
                      "category":  "Office",
@@ -716,7 +777,8 @@
                      "repo":  "cyanfish/naps2",
                      "pattern":  "win-x64\\.msi$",
                      "msi":  true,
-                     "detect":  "NAPS2"
+                     "detect":  "NAPS2",
+                     "description_es":  "Escanea papeles a PDF."
                  },
                  {
                      "category":  "Office",
@@ -727,7 +789,8 @@
                      "repo":  "standardnotes/app",
                      "pattern":  "standard-notes-[\\d.]+-win\\.exe$",
                      "args":  "/S /allusers",
-                     "detect":  "Standard Notes"
+                     "detect":  "Standard Notes",
+                     "description_es":  "Notas cifradas que se sincronizan."
                  },
                  {
                      "category":  "Utilities",
@@ -738,7 +801,8 @@
                      "repo":  "ip7z/7zip",
                      "pattern":  "/7z\\d+-x64\\.exe$",
                      "args":  "/S",
-                     "detect":  "7-Zip"
+                     "detect":  "7-Zip",
+                     "description_es":  "Abre archivos .zip, .7z y .rar."
                  },
                  {
                      "category":  "Utilities",
@@ -749,7 +813,8 @@
                      "repo":  "notepad-plus-plus/notepad-plus-plus",
                      "pattern":  "\\.Installer\\.x64\\.exe$",
                      "args":  "/S",
-                     "detect":  "Notepad++"
+                     "detect":  "Notepad++",
+                     "description_es":  "Un Bloc de notas mejor, para código y texto."
                  },
                  {
                      "category":  "Utilities",
@@ -761,7 +826,8 @@
                      "pattern":  "/Everything-[\\d.]+\\.x64-Setup\\.exe",
                      "prefix":  "https://www.voidtools.com",
                      "args":  "/S",
-                     "detect":  "Everything"
+                     "detect":  "Everything",
+                     "description_es":  "Encuentra cualquier archivo de tu PC al instante."
                  },
                  {
                      "category":  "Utilities",
@@ -772,7 +838,8 @@
                      "repo":  "microsoft/PowerToys",
                      "pattern":  "PowerToysSetup-[\\d.]+-x64\\.exe$",
                      "args":  "/quiet /norestart",
-                     "detect":  "PowerToys"
+                     "detect":  "PowerToys",
+                     "description_es":  "Herramientas extra de Microsoft: selector de color, FancyZones y más."
                  },
                  {
                      "category":  "Utilities",
@@ -783,7 +850,8 @@
                      "repo":  "windirstat/windirstat",
                      "pattern":  "x64\\.msi$",
                      "detect":  "WinDirStat",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "Muestra qué está llenando tu disco."
                  },
                  {
                      "category":  "Utilities",
@@ -794,7 +862,8 @@
                      "repo":  "qbittorrent/qBittorrent",
                      "pattern":  "x64_setup\\.exe$",
                      "args":  "/S",
-                     "detect":  "qBittorrent"
+                     "detect":  "qBittorrent",
+                     "description_es":  "Cliente de torrents sencillo y sin anuncios."
                  },
                  {
                      "category":  "Utilities",
@@ -805,7 +874,8 @@
                      "repo":  "peazip/PeaZip",
                      "pattern":  "WIN64\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "PeaZip"
+                     "detect":  "PeaZip",
+                     "description_es":  "Abre y crea zip, 7z, rar y más."
                  },
                  {
                      "category":  "Utilities",
@@ -816,7 +886,8 @@
                      "repo":  "AutoHotkey/AutoHotkey",
                      "pattern":  "AutoHotkey_[\\d.]+_setup\\.exe$",
                      "args":  "/silent",
-                     "detect":  "AutoHotkey"
+                     "detect":  "AutoHotkey",
+                     "description_es":  "Crea tus propios atajos de teclado y macros."
                  },
                  {
                      "category":  "Utilities",
@@ -827,7 +898,8 @@
                      "repo":  "Klocman/Bulk-Crap-Uninstaller",
                      "pattern":  "_setup\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "BCUninstaller"
+                     "detect":  "BCUninstaller",
+                     "description_es":  "Quita muchos programas a la vez, restos incluidos."
                  },
                  {
                      "category":  "Utilities",
@@ -838,7 +910,8 @@
                      "repo":  "WinMerge/winmerge",
                      "pattern":  "x64-Setup\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "WinMerge"
+                     "detect":  "WinMerge",
+                     "description_es":  "Compara dos archivos o carpetas lado a lado."
                  },
                  {
                      "category":  "Utilities",
@@ -849,7 +922,8 @@
                      "repo":  "espanso/espanso",
                      "pattern":  "Espanso-Win-Installer-x86_64\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "Espanso"
+                     "detect":  "Espanso",
+                     "description_es":  "Escribe una palabra corta y obtén un texto completo."
                  },
                  {
                      "category":  "Utilities",
@@ -860,7 +934,8 @@
                      "repo":  "sabrogden/Ditto",
                      "args":  "/VERYSILENT /NORESTART",
                      "detect":  "Ditto",
-                     "pattern":  "DittoSetup_(64bit_)?[\\d_]+\\.exe$"
+                     "pattern":  "DittoSetup_(64bit_)?[\\d_]+\\.exe$",
+                     "description_es":  "Recuerda todo lo que copias."
                  },
                  {
                      "category":  "Utilities",
@@ -871,7 +946,8 @@
                      "repo":  "xanderfrangos/twinkle-tray",
                      "pattern":  "Twinkle\\.Tray\\.v[\\d.]+\\.exe$",
                      "args":  "/S /allusers",
-                     "detect":  "Twinkle Tray"
+                     "detect":  "Twinkle Tray",
+                     "description_es":  "Cambia el brillo de cada monitor."
                  },
                  {
                      "category":  "Utilities",
@@ -883,7 +959,8 @@
                                   "https://downloads.jam-software.de/treesize_free/TreeSizeFreeSetup.exe"
                               ],
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "TreeSize"
+                     "detect":  "TreeSize",
+                     "description_es":  "Mira qué carpetas ocupan tu disco."
                  },
                  {
                      "category":  "Utilities",
@@ -895,7 +972,8 @@
                      "pattern":  "files/wiztree_[\\d_]+_setup\\.exe",
                      "prefix":  "https://diskanalyzer.com/",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "WizTree"
+                     "detect":  "WizTree",
+                     "description_es":  "Visor de espacio en disco súper rápido."
                  },
                  {
                      "category":  "Utilities",
@@ -906,7 +984,8 @@
                      "repo":  "canton7/SyncTrayzor",
                      "pattern":  "SyncTrayzorSetup-x64\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "SyncTrayzor"
+                     "detect":  "SyncTrayzor",
+                     "description_es":  "Sincroniza carpetas entre tus PCs."
                  },
                  {
                      "category":  "Utilities",
@@ -917,7 +996,8 @@
                      "repo":  "cryptomator/cryptomator",
                      "pattern":  "Cryptomator-[\\d.]+-x64\\.msi$",
                      "msi":  true,
-                     "detect":  "Cryptomator"
+                     "detect":  "Cryptomator",
+                     "description_es":  "Protege tus archivos en la nube con contraseña."
                  },
                  {
                      "category":  "Utilities",
@@ -928,7 +1008,8 @@
                      "detect":  "VeraCrypt",
                      "pattern":  "VeraCrypt_Setup_x64_[\\d.]+\\.msi$",
                      "repo":  "veracrypt/VeraCrypt",
-                     "kind":  "github"
+                     "kind":  "github",
+                     "description_es":  "Cifra discos y carpetas."
                  },
                  {
                      "category":  "Utilities",
@@ -940,7 +1021,8 @@
                                   "https://files2.freedownloadmanager.org/6/latest/fdm_x64_setup.exe"
                               ],
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "Free Download Manager"
+                     "detect":  "Free Download Manager",
+                     "description_es":  "Descargas más rápidas que puedes pausar."
                  },
                  {
                      "category":  "Utilities",
@@ -951,7 +1033,8 @@
                      "repo":  "agalwood/Motrix",
                      "pattern":  "Motrix-Setup-[\\d.]+\\.exe$",
                      "args":  "/S /allusers",
-                     "detect":  "Motrix"
+                     "detect":  "Motrix",
+                     "description_es":  "Gestor de descargas sencillo."
                  },
                  {
                      "category":  "Utilities",
@@ -962,7 +1045,8 @@
                      "repo":  "sandboxie-plus/Sandboxie",
                      "pattern":  "Sandboxie-Plus-x64-v[\\d.]+\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "Sandboxie"
+                     "detect":  "Sandboxie",
+                     "description_es":  "Ejecuta programas en una caja segura."
                  },
                  {
                      "category":  "Utilities",
@@ -973,7 +1057,8 @@
                      "repo":  "rocksdanister/lively",
                      "pattern":  "lively_setup_x86_full_v\\d+\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "Lively"
+                     "detect":  "Lively",
+                     "description_es":  "Fondos de pantalla animados y de video."
                  },
                  {
                      "category":  "Utilities",
@@ -984,7 +1069,8 @@
                      "repo":  "hluk/CopyQ",
                      "pattern":  "copyq-[\\d.]+-setup\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "CopyQ"
+                     "detect":  "CopyQ",
+                     "description_es":  "Gestor del portapapeles con historial."
                  },
                  {
                      "category":  "Development",
@@ -996,7 +1082,8 @@
                                   "https://code.visualstudio.com/sha/download?build=stable\u0026os=win32-x64"
                               ],
                      "args":  "/VERYSILENT /NORESTART /MERGETASKS=!runcode",
-                     "detect":  "Visual Studio Code"
+                     "detect":  "Visual Studio Code",
+                     "description_es":  "El editor de código de Microsoft."
                  },
                  {
                      "category":  "Development",
@@ -1007,7 +1094,8 @@
                      "repo":  "git-for-windows/git",
                      "pattern":  "Git-[\\d.]+-64-bit\\.exe$",
                      "args":  "/VERYSILENT /NORESTART",
-                     "detect":  "Git"
+                     "detect":  "Git",
+                     "description_es":  "Control de versiones para tu código."
                  },
                  {
                      "category":  "Development",
@@ -1019,7 +1107,8 @@
                      "pattern":  "https://www\\.python\\.org/ftp/python/[\\d.]+/python-[\\d.]+-amd64\\.exe",
                      "prefix":  "",
                      "args":  "/quiet InstallAllUsers=1 PrependPath=1",
-                     "detect":  "Python"
+                     "detect":  "Python",
+                     "description_es":  "El lenguaje de programación Python."
                  },
                  {
                      "category":  "Development",
@@ -1031,7 +1120,8 @@
                      "pattern":  "node-v[\\d.]+-x64\\.msi",
                      "prefix":  "https://nodejs.org/dist/latest/",
                      "detect":  "Node.js",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "Ejecuta JavaScript fuera del navegador."
                  },
                  {
                      "category":  "Development",
@@ -1043,7 +1133,8 @@
                      "pattern":  "go[\\d.]+\\.windows-amd64\\.msi",
                      "prefix":  "https://go.dev/dl/",
                      "detect":  "Go Programming Language",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "El lenguaje de programación de Google."
                  },
                  {
                      "category":  "Development",
@@ -1055,7 +1146,8 @@
                      "pattern":  "putty-64bit-[\\d.]+-installer\\.msi",
                      "prefix":  "https://the.earth.li/~sgtatham/putty/latest/w64/",
                      "detect":  "PuTTY",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "Cliente SSH y Telnet."
                  },
                  {
                      "category":  "Development",
@@ -1066,7 +1158,8 @@
                      "repo":  "neovim/neovim",
                      "pattern":  "nvim-win64\\.msi$",
                      "detect":  "Neovim",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "Editor de texto rápido para el teclado."
                  },
                  {
                      "category":  "Development",
@@ -1078,7 +1171,8 @@
                      "pattern":  "Wireshark-[\\d.]+-x64\\.exe",
                      "prefix":  "https://www.wireshark.org/download/win64/",
                      "args":  "/S",
-                     "detect":  "Wireshark"
+                     "detect":  "Wireshark",
+                     "description_es":  "Mira el tráfico de red de tu PC."
                  },
                  {
                      "category":  "Development",
@@ -1090,7 +1184,8 @@
                                   "https://central.github.com/deployments/desktop/desktop/latest/win32?format=msi"
                               ],
                      "msi":  true,
-                     "detect":  "GitHub Desktop"
+                     "detect":  "GitHub Desktop",
+                     "description_es":  "Usa Git y GitHub con botones."
                  },
                  {
                      "category":  "Development",
@@ -1101,7 +1196,8 @@
                      "repo":  "dbeaver/dbeaver",
                      "args":  "/S /allusers",
                      "detect":  "DBeaver",
-                     "pattern":  "dbeaver-ce-[\\d.]+-(windows-)?x86_64(-setup)?\\.exe$"
+                     "pattern":  "dbeaver-ce-[\\d.]+-(windows-)?x86_64(-setup)?\\.exe$",
+                     "description_es":  "Herramienta para todo tipo de bases de datos."
                  },
                  {
                      "category":  "Development",
@@ -1112,7 +1208,8 @@
                      "repo":  "Kitware/CMake",
                      "pattern":  "cmake-[\\d.]+-windows-x86_64\\.msi$",
                      "msi":  true,
-                     "detect":  "CMake"
+                     "detect":  "CMake",
+                     "description_es":  "Compila proyectos de C y C++."
                  },
                  {
                      "category":  "Development",
@@ -1123,7 +1220,8 @@
                      "repo":  "VSCodium/vscodium",
                      "pattern":  "VSCodiumSetup-x64-[\\d.]+\\.exe$",
                      "args":  "/VERYSILENT /NORESTART /MERGETASKS=!runcode",
-                     "detect":  "VSCodium"
+                     "detect":  "VSCodium",
+                     "description_es":  "VS Code sin el rastreo de Microsoft."
                  },
                  {
                      "category":  "Development",
@@ -1135,7 +1233,8 @@
                                   "https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe"
                               ],
                      "args":  "/S",
-                     "detect":  "Unity Hub"
+                     "detect":  "Unity Hub",
+                     "description_es":  "Crea juegos con Unity."
                  },
                  {
                      "category":  "Development",
@@ -1146,7 +1245,8 @@
                      "repo":  "arduino/arduino-ide",
                      "pattern":  "Windows_64bit\\.msi$",
                      "msi":  true,
-                     "detect":  "Arduino IDE"
+                     "detect":  "Arduino IDE",
+                     "description_es":  "Programa placas Arduino."
                  },
                  {
                      "category":  "Development",
@@ -1157,7 +1257,8 @@
                      "repo":  "oneclick/rubyinstaller2",
                      "pattern":  "rubyinstaller-devkit-[\\d.\\-]+-x64\\.exe$",
                      "args":  "/verysilent /allusers",
-                     "detect":  "Ruby"
+                     "detect":  "Ruby",
+                     "description_es":  "El lenguaje de programación Ruby."
                  },
                  {
                      "category":  "Runtimes",
@@ -1170,7 +1271,8 @@
                                   "https://aka.ms/vs/17/release/vc_redist.x86.exe"
                               ],
                      "args":  "/install /quiet /norestart",
-                     "detect":  "Visual C++ 2015-2022"
+                     "detect":  "Visual C++ 2015-2022",
+                     "description_es":  "Lo necesitan muchos juegos y programas (x64 y x86)."
                  },
                  {
                      "category":  "Runtimes",
@@ -1182,7 +1284,8 @@
                                   "https://download.microsoft.com/download/1/7/1/1718CCC4-6315-4D8E-9543-8E28A4E18C4C/dxwebsetup.exe"
                               ],
                      "args":  "/Q",
-                     "detect":  "DirectX"
+                     "detect":  "DirectX",
+                     "description_es":  "Archivos de DirectX antiguos que muchos juegos viejos todavía necesitan."
                  },
                  {
                      "category":  "Runtimes",
@@ -1194,7 +1297,8 @@
                                   "https://aka.ms/dotnet/8.0/windowsdesktop-runtime-win-x64.exe"
                               ],
                      "args":  "/install /quiet /norestart",
-                     "detect":  "Desktop Runtime - 8"
+                     "detect":  "Desktop Runtime - 8",
+                     "description_es":  "Lo necesitan muchos programas nuevos de Windows."
                  },
                  {
                      "category":  "Runtimes",
@@ -1206,7 +1310,8 @@
                                   "https://aka.ms/dotnet/9.0/windowsdesktop-runtime-win-x64.exe"
                               ],
                      "args":  "/install /quiet /norestart",
-                     "detect":  "Desktop Runtime - 9"
+                     "detect":  "Desktop Runtime - 9",
+                     "description_es":  "Lo necesitan los programas más nuevos de Windows."
                  },
                  {
                      "category":  "Runtimes",
@@ -1217,7 +1322,8 @@
                      "repo":  "adoptium/temurin21-binaries",
                      "pattern":  "OpenJDK21U-jdk_x64_windows_hotspot_[\\w.]+\\.msi$",
                      "detect":  "Temurin",
-                     "msi":  true
+                     "msi":  true,
+                     "description_es":  "Java para Minecraft y otros programas Java."
                  },
                  {
                      "category":  "Runtimes",
@@ -1228,7 +1334,8 @@
                      "repo":  "adoptium/temurin8-binaries",
                      "pattern":  "OpenJDK8U-jre_x64_windows_hotspot_[\\w.]+\\.msi$",
                      "msi":  true,
-                     "detect":  "Temurin JRE"
+                     "detect":  "Temurin JRE",
+                     "description_es":  "Java antiguo, para Minecraft y programas viejos."
                  },
                  {
                      "category":  "Runtimes",
@@ -1239,7 +1346,8 @@
                      "repo":  "adoptium/temurin17-binaries",
                      "pattern":  "OpenJDK17U-jdk_x64_windows_hotspot_[\\w.]+\\.msi$",
                      "msi":  true,
-                     "detect":  "Temurin JDK with Hotspot 17"
+                     "detect":  "Temurin JDK with Hotspot 17",
+                     "description_es":  "Java 17, para Minecraft 1.18 a 1.20.4."
                  },
                  {
                      "category":  "Runtimes",
@@ -1251,7 +1359,8 @@
                                   "https://go.microsoft.com/fwlink/p/?LinkId=2124703"
                               ],
                      "args":  "/silent /install",
-                     "detect":  "WebView2"
+                     "detect":  "WebView2",
+                     "description_es":  "Lo necesitan muchas apps modernas."
                  }
              ]
 }

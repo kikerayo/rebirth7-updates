@@ -153,6 +153,17 @@
                         "category":  "patch",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+                    {
+                        "id":  "R7-0023",
+                        "title":  "Rebirth 7 languages for every program (R7-0023)",
+                        "description":  "Quick Things, Rebirth Update, Internet ReExplorer and the emoji panel now follow the language you choose in Rebirth 7 Settings: English, Spanish or Alien.",
+                        "url":  "https://raw.githubusercontent.com/kikerayo/rebirth7-updates/main/patches/R7-0023.cmd",
+                        "sha256":  "F1C7BE6E764F8DB63085778F5DA906F3FA1E919BA8F2A816CAB969BC5BA68020",
+                        "size":  2498,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }

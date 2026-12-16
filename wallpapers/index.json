@@ -59,7 +59,8 @@
                        "color":  "6B1E90FF",
                        "names":  {
                                      "es":  "Rebirth Aurora"
-                                 }
+                                 },
+                       "description_es":  "Luz azul sobre un cielo profundo."
                    },
                    {
                        "name":  "Rebirth Purple",
@@ -69,7 +70,8 @@
                        "color":  "6B9B4DFF",
                        "names":  {
                                      "es":  "Rebirth Púrpura"
-                                 }
+                                 },
+                       "description_es":  "El morado de Rebirth 7."
                    },
                    {
                        "name":  "Rebirth Harmony",
@@ -79,7 +81,8 @@
                        "color":  "6B1FB59A",
                        "names":  {
                                      "es":  "Rebirth Armonía"
-                                 }
+                                 },
+                       "description_es":  "Cristal verde y turquesa tranquilo."
                    },
                    {
                        "name":  "Rebirth Night",
@@ -89,7 +92,8 @@
                        "color":  "6B2A3F9E",
                        "names":  {
                                      "es":  "Rebirth Noche"
-                                 }
+                                 },
+                       "description_es":  "Azul noche con luces suaves."
                    },
                    {
                        "name":  "Rebirth Crystal",
@@ -99,7 +103,8 @@
                        "color":  "5574C8F5",
                        "names":  {
                                      "es":  "Rebirth Cristal"
-                                 }
+                                 },
+                       "description_es":  "Burbujas de cristal ligeras."
                    },
                    {
                        "name":  "Rebirth Sunset",
@@ -109,7 +114,8 @@
                        "color":  "6BF0703A",
                        "names":  {
                                      "es":  "Rebirth Atardecer"
-                                 }
+                                 },
+                       "description_es":  "Colores cálidos de atardecer."
                    },
                    {
                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/1_lake_louise_pano_2019.jpg/3840px-1_lake_louise_pano_2019.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
@@ -120,7 +126,8 @@
                        "name":  "Turquoise Lake",
                        "names":  {
                                      "es":  "Lago turquesa"
-                                 }
+                                 },
+                       "description_es":  "Foto: Chensiyuan (CC BY-SA 4.0)"
                    },
                    {
                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2017-04_Circumpolar_trails_sunset_at_La_Hague_lighthouse.jpg/3840px-2017-04_Circumpolar_trails_sunset_at_La_Hague_lighthouse.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
@@ -131,7 +138,8 @@
                        "name":  "Star Trails",
                        "names":  {
                                      "es":  "Estrellas"
-                                 }
+                                 },
+                       "description_es":  "Foto: Antoine Lamielle (CC BY-SA 4.0)"
                    },
                    {
                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Aurora_amaz%C3%B4nica_no_Lago_do_Cuni%C3%A3.jpg/3840px-Aurora_amaz%C3%B4nica_no_Lago_do_Cuni%C3%A3.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
@@ -142,7 +150,8 @@
                        "name":  "Lake at Sunset",
                        "names":  {
                                      "es":  "Atardecer en el lago"
-                                 }
+                                 },
+                       "description_es":  "Foto: RodrigoErse (CC BY-SA 4.0)"
                    },
                    {
                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Eilean_Donan_Castle%2C_Scotland_-_Jan_2011.jpg/3840px-Eilean_Donan_Castle%2C_Scotland_-_Jan_2011.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
@@ -153,7 +162,8 @@
                        "name":  "Castle",
                        "names":  {
                                      "es":  "Castillo"
-                                 }
+                                 },
+                       "description_es":  "Foto: Diliff (CC BY-SA 3.0)"
                    },
                    {
                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Iceland_-_2017-02-22_-_Gullfoss_-_3684.jpg/3840px-Iceland_-_2017-02-22_-_Gullfoss_-_3684.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
@@ -164,7 +174,8 @@
                        "name":  "Frozen Waterfall",
                        "names":  {
                                      "es":  "Cascada helada"
-                                 }
+                                 },
+                       "description_es":  "Foto: Pierre-Selim Huard (CC BY 4.0)"
                    },
                    {
                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Nosy_Iranja%2C_Madagascar%2C_2025-09-17%2C_DD_21.jpg/3840px-Nosy_Iranja%2C_Madagascar%2C_2025-09-17%2C_DD_21.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
@@ -175,7 +186,8 @@
                        "name":  "Tropical Beach",
                        "names":  {
                                      "es":  "Playa tropical"
-                                 }
+                                 },
+                       "description_es":  "Foto: Diego Delso (CC BY-SA 4.0)"
                    },
                    {
                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%28edit%29.jpg/3840px-Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%28edit%29.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
@@ -186,7 +198,8 @@
                        "name":  "Green Hills",
                        "names":  {
                                      "es":  "Colinas verdes"
-                                 }
+                                 },
+                       "description_es":  "Foto: Samudra Bikash Hazarika (CC BY-SA 4.0)"
                    },
                    {
                        "name":  "Mountain Lake",
@@ -197,7 +210,8 @@
                        "credit":  "Michal Klajban, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:A_small_loch_in_the_saddle_between_Beinn_an_Dothaidh_and_Beinn_Dorain,_Scotland_01.jpg",
                        "names":  {
                                      "es":  "Lago en las montañas"
-                                 }
+                                 },
+                       "description_es":  "Foto: Michal Klajban (CC BY-SA 4.0)"
                    }
                ]
 }
