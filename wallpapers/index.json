@@ -4,32 +4,50 @@
                        {
                            "name":  "Aurora",
                            "file":  "rebirth-aurora.jpg",
-                           "thumb":  "rebirth-aurora-thumb.jpg"
+                           "thumb":  "rebirth-aurora-thumb.jpg",
+                           "names":  {
+                                         "es":  "Aurora"
+                                     }
                        },
                        {
-                           "name":  "Purpura",
+                           "name":  "Purple",
                            "file":  "rebirth-purpura.jpg",
-                           "thumb":  "rebirth-purpura-thumb.jpg"
+                           "thumb":  "rebirth-purpura-thumb.jpg",
+                           "names":  {
+                                         "es":  "Púrpura"
+                                     }
                        },
                        {
-                           "name":  "Armonia",
+                           "name":  "Harmony",
                            "file":  "rebirth-armonia.jpg",
-                           "thumb":  "rebirth-armonia-thumb.jpg"
+                           "thumb":  "rebirth-armonia-thumb.jpg",
+                           "names":  {
+                                         "es":  "Armonía"
+                                     }
                        },
                        {
-                           "name":  "Noche",
+                           "name":  "Night",
                            "file":  "rebirth-noche.jpg",
-                           "thumb":  "rebirth-noche-thumb.jpg"
+                           "thumb":  "rebirth-noche-thumb.jpg",
+                           "names":  {
+                                         "es":  "Noche"
+                                     }
                        },
                        {
-                           "name":  "Cristal",
+                           "name":  "Crystal",
                            "file":  "rebirth-cristal.jpg",
-                           "thumb":  "rebirth-cristal-thumb.jpg"
+                           "thumb":  "rebirth-cristal-thumb.jpg",
+                           "names":  {
+                                         "es":  "Cristal"
+                                     }
                        },
                        {
-                           "name":  "Atardecer",
+                           "name":  "Sunset",
                            "file":  "rebirth-atardecer.jpg",
-                           "thumb":  "rebirth-atardecer-thumb.jpg"
+                           "thumb":  "rebirth-atardecer-thumb.jpg",
+                           "names":  {
+                                         "es":  "Atardecer"
+                                     }
                        }
                    ],
     "themes":  [
@@ -38,42 +56,60 @@
                        "description":  "Blue light over a deep sky.",
                        "wallpaper":  "rebirth-aurora.jpg",
                        "thumb":  "rebirth-aurora-thumb.jpg",
-                       "color":  "6B1E90FF"
+                       "color":  "6B1E90FF",
+                       "names":  {
+                                     "es":  "Rebirth Aurora"
+                                 }
                    },
                    {
-                       "name":  "Rebirth Purpura",
+                       "name":  "Rebirth Purple",
                        "description":  "The Rebirth 7 purple.",
                        "wallpaper":  "rebirth-purpura.jpg",
                        "thumb":  "rebirth-purpura-thumb.jpg",
-                       "color":  "6B9B4DFF"
+                       "color":  "6B9B4DFF",
+                       "names":  {
+                                     "es":  "Rebirth Púrpura"
+                                 }
                    },
                    {
-                       "name":  "Rebirth Armonia",
+                       "name":  "Rebirth Harmony",
                        "description":  "Calm green and teal glass.",
                        "wallpaper":  "rebirth-armonia.jpg",
                        "thumb":  "rebirth-armonia-thumb.jpg",
-                       "color":  "6B1FB59A"
+                       "color":  "6B1FB59A",
+                       "names":  {
+                                     "es":  "Rebirth Armonía"
+                                 }
                    },
                    {
-                       "name":  "Rebirth Noche",
+                       "name":  "Rebirth Night",
                        "description":  "Night blue with soft lights.",
                        "wallpaper":  "rebirth-noche.jpg",
                        "thumb":  "rebirth-noche-thumb.jpg",
-                       "color":  "6B2A3F9E"
+                       "color":  "6B2A3F9E",
+                       "names":  {
+                                     "es":  "Rebirth Noche"
+                                 }
                    },
                    {
-                       "name":  "Rebirth Cristal",
+                       "name":  "Rebirth Crystal",
                        "description":  "Light, airy glass bubbles.",
                        "wallpaper":  "rebirth-cristal.jpg",
                        "thumb":  "rebirth-cristal-thumb.jpg",
-                       "color":  "5574C8F5"
+                       "color":  "5574C8F5",
+                       "names":  {
+                                     "es":  "Rebirth Cristal"
+                                 }
                    },
                    {
-                       "name":  "Rebirth Atardecer",
+                       "name":  "Rebirth Sunset",
                        "description":  "Warm sunset colors.",
                        "wallpaper":  "rebirth-atardecer.jpg",
                        "thumb":  "rebirth-atardecer-thumb.jpg",
-                       "color":  "6BF0703A"
+                       "color":  "6BF0703A",
+                       "names":  {
+                                     "es":  "Rebirth Atardecer"
+                                 }
                    },
                    {
                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/1_lake_louise_pano_2019.jpg/3840px-1_lake_louise_pano_2019.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
@@ -81,7 +117,10 @@
                        "credit":  "Chensiyuan, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:1_lake_louise_pano_2019.jpg",
                        "color":  "6B2FA8B8",
                        "wallpaper":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/1_lake_louise_pano_2019.jpg/3840px-1_lake_louise_pano_2019.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
-                       "name":  "Lago turquesa"
+                       "name":  "Turquoise Lake",
+                       "names":  {
+                                     "es":  "Lago turquesa"
+                                 }
                    },
                    {
                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2017-04_Circumpolar_trails_sunset_at_La_Hague_lighthouse.jpg/3840px-2017-04_Circumpolar_trails_sunset_at_La_Hague_lighthouse.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
@@ -89,7 +128,10 @@
                        "credit":  "Antoine Lamielle, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:2017-04_Circumpolar_trails_sunset_at_La_Hague_lighthouse.jpg",
                        "color":  "6B1A2E6B",
                        "wallpaper":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2017-04_Circumpolar_trails_sunset_at_La_Hague_lighthouse.jpg/3840px-2017-04_Circumpolar_trails_sunset_at_La_Hague_lighthouse.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
-                       "name":  "Estrellas"
+                       "name":  "Star Trails",
+                       "names":  {
+                                     "es":  "Estrellas"
+                                 }
                    },
                    {
                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Aurora_amaz%C3%B4nica_no_Lago_do_Cuni%C3%A3.jpg/3840px-Aurora_amaz%C3%B4nica_no_Lago_do_Cuni%C3%A3.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
@@ -97,7 +139,10 @@
                        "credit":  "RodrigoErse, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Aurora_amaz%C3%B4nica_no_Lago_do_Cuni%C3%A3.jpg",
                        "color":  "6BE0781E",
                        "wallpaper":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Aurora_amaz%C3%B4nica_no_Lago_do_Cuni%C3%A3.jpg/3840px-Aurora_amaz%C3%B4nica_no_Lago_do_Cuni%C3%A3.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
-                       "name":  "Atardecer en el lago"
+                       "name":  "Lake at Sunset",
+                       "names":  {
+                                     "es":  "Atardecer en el lago"
+                                 }
                    },
                    {
                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Eilean_Donan_Castle%2C_Scotland_-_Jan_2011.jpg/3840px-Eilean_Donan_Castle%2C_Scotland_-_Jan_2011.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
@@ -105,7 +150,10 @@
                        "credit":  "Diliff, CC BY-SA 3.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Eilean_Donan_Castle,_Scotland_-_Jan_2011.jpg",
                        "color":  "6B4A78A8",
                        "wallpaper":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Eilean_Donan_Castle%2C_Scotland_-_Jan_2011.jpg/3840px-Eilean_Donan_Castle%2C_Scotland_-_Jan_2011.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
-                       "name":  "Castillo"
+                       "name":  "Castle",
+                       "names":  {
+                                     "es":  "Castillo"
+                                 }
                    },
                    {
                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Iceland_-_2017-02-22_-_Gullfoss_-_3684.jpg/3840px-Iceland_-_2017-02-22_-_Gullfoss_-_3684.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
@@ -113,7 +161,10 @@
                        "credit":  "Pierre-Selim Huard, CC BY 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Iceland_-_2017-02-22_-_Gullfoss_-_3684.jpg",
                        "color":  "6B6FA8C8",
                        "wallpaper":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Iceland_-_2017-02-22_-_Gullfoss_-_3684.jpg/3840px-Iceland_-_2017-02-22_-_Gullfoss_-_3684.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
-                       "name":  "Cascada helada"
+                       "name":  "Frozen Waterfall",
+                       "names":  {
+                                     "es":  "Cascada helada"
+                                 }
                    },
                    {
                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Nosy_Iranja%2C_Madagascar%2C_2025-09-17%2C_DD_21.jpg/3840px-Nosy_Iranja%2C_Madagascar%2C_2025-09-17%2C_DD_21.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
@@ -121,7 +172,10 @@
                        "credit":  "Diego Delso, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nosy_Iranja,_Madagascar,_2025-09-17,_DD_21.jpg",
                        "color":  "6B18A8D8",
                        "wallpaper":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Nosy_Iranja%2C_Madagascar%2C_2025-09-17%2C_DD_21.jpg/3840px-Nosy_Iranja%2C_Madagascar%2C_2025-09-17%2C_DD_21.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
-                       "name":  "Playa tropical"
+                       "name":  "Tropical Beach",
+                       "names":  {
+                                     "es":  "Playa tropical"
+                                 }
                    },
                    {
                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%28edit%29.jpg/3840px-Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%28edit%29.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
@@ -129,15 +183,21 @@
                        "credit":  "Samudra Bikash Hazarika, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_(edit).jpg",
                        "color":  "6B4E9A3A",
                        "wallpaper":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%28edit%29.jpg/3840px-Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%28edit%29.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
-                       "name":  "Colinas verdes"
+                       "name":  "Green Hills",
+                       "names":  {
+                                     "es":  "Colinas verdes"
+                                 }
                    },
                    {
-                       "name":  "Lago en las montañas",
+                       "name":  "Mountain Lake",
                        "description":  "Photo: Michal Klajban (CC BY-SA 4.0)",
                        "wallpaper":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/A_small_loch_in_the_saddle_between_Beinn_an_Dothaidh_and_Beinn_Dorain%2C_Scotland_01.jpg/3840px-A_small_loch_in_the_saddle_between_Beinn_an_Dothaidh_and_Beinn_Dorain%2C_Scotland_01.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/A_small_loch_in_the_saddle_between_Beinn_an_Dothaidh_and_Beinn_Dorain%2C_Scotland_01.jpg/3840px-A_small_loch_in_the_saddle_between_Beinn_an_Dothaidh_and_Beinn_Dorain%2C_Scotland_01.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
                        "color":  "6B8A6A9A",
-                       "credit":  "Michal Klajban, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:A_small_loch_in_the_saddle_between_Beinn_an_Dothaidh_and_Beinn_Dorain,_Scotland_01.jpg"
+                       "credit":  "Michal Klajban, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:A_small_loch_in_the_saddle_between_Beinn_an_Dothaidh_and_Beinn_Dorain,_Scotland_01.jpg",
+                       "names":  {
+                                     "es":  "Lago en las montañas"
+                                 }
                    }
                ]
 }
