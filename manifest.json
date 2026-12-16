@@ -43,6 +43,17 @@
                         "category":  "patch",
                         "restart":  false,
                         "released":  "2026-12-15"
+                    },
+                    {
+                        "id":  "R7-0013",
+                        "title":  "Rebirth 7 update packages (.rup)",
+                        "description":  "Rebirth Update can now install .rup update packages, the Rebirth 7 version of Windows .msu files. Double-click a .rup file to install it, even without an internet connection.",
+                        "url":  "patches/R7-0013.cmd",
+                        "sha256":  "81570AE4242C6047E0A63BBDF1047A78A0E5ABC033A8E3EC0A0F32BC2E174FDE",
+                        "size":  1662,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-15"
                     }
                 ]
 }
