@@ -54,6 +54,17 @@
                         "category":  "patch",
                         "restart":  false,
                         "released":  "2026-12-15"
+                    },
+                    {
+                        "id":  "R7-0014",
+                        "title":  "Rebirth 7 update bundles (.ruup)",
+                        "description":  "Rebirth Update can now install .ruup update bundles: one file with up to 50 updates inside, installed in order. Updates you already have are skipped.",
+                        "url":  "patches/R7-0014.cmd",
+                        "sha256":  "F5F6CAB9812D0D9ED89B3AAB70A6993670A56A29DF0F48054D97B977F195E62B",
+                        "size":  2069,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
