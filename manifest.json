@@ -175,6 +175,17 @@
                         "category":  "patch",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+                    {
+                        "id":  "R7-0025",
+                        "title":  "Quick Things: app updates",
+                        "description":  "Quick Things gets an Updates page: it finds which of your apps have a newer version, lists them under Pending and updates them one by one or all at once.",
+                        "url":  "patches/R7-0025.cmd",
+                        "sha256":  "51066412D0BC789A1C45C2D9976A4664E9739EE420715BF7A102ABA80522DB2E",
+                        "size":  1076,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
