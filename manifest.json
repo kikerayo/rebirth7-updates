@@ -208,6 +208,17 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+                    {
+                        "id":  "R7-0028",
+                        "title":  "Quick Things app details + Rebirth Update and Quick Things gadgets",
+                        "description":  "Click any app in Quick Things to see everything about it: what it is, where it comes from and how it installs. New pages: Recent, Popular and Most used (counted by Windows on your PC; nothing is sent). Two new gadgets: Rebirth Update tells you when there are new updates, and Quick Things shows an app of the day.",
+                        "url":  "patches/R7-0028.cmd",
+                        "sha256":  "5424002E6D3CF3FDE51A162DE83F2C88FF94C037713FC034029849E15A9B804B",
+                        "size":  1768,
+                        "category":  "important",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
