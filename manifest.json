@@ -329,6 +329,17 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+    {
+                        "id":  "R7-0039",
+                        "title":  "Rebirth Settings: Windows 7 Beta mode",
+                        "description":  "New option in Rebirth Settings > Look and feel: Windows 7 Beta mode puts the betta fish wallpaper with the Beta watermark (Windows 7, For testing purposes only. Build 7000). It is just a wallpaper, and turning it off brings yours back.",
+                        "url":  "patches/R7-0039.cmd",
+                        "sha256":  "BCD9AD715270EEBEABC562E38033E1AE4B08087055E5353C550C161A9F00563D",
+                        "size":  1450,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
