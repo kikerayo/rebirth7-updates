@@ -318,6 +318,17 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+    {
+                        "id":  "R7-0038",
+                        "title":  "Quick Things: title bars, screen savers and gadgets",
+                        "description":  "Title Bar Changer (Windows 7 Basic or Classic title bar for one open program, with a red warning), Rebirthed screen savers (remakes of 3D Text, Mystify, Ribbons, Bubbles, 3D Pipes, Starfield and Aurora that work without 3D acceleration) and a catalog of 94 checked community gadgets.",
+                        "url":  "patches/R7-0038.cmd",
+                        "sha256":  "242ED2F50097CA14B46A9F5BECD587447A757743F553FD0E7D4E4031B9097279",
+                        "size":  2080,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }

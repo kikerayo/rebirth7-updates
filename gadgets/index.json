@@ -1,0 +1,894 @@
+{
+    "source":  "win7gadgets.com",
+    "note":  "Community gadgets, linked from the site that hosts them (not rehosted). Each one was checked: real gadget, no programs inside, ClamAV clean.",
+    "categories":  [
+                       {
+                           "id":  "clock",
+                           "name":  "Clocks",
+                           "name_es":  "Relojes"
+                       },
+                       {
+                           "id":  "weather",
+                           "name":  "Weather",
+                           "name_es":  "Tiempo"
+                       },
+                       {
+                           "id":  "pc-system",
+                           "name":  "PC \u0026 system",
+                           "name_es":  "PC y sistema"
+                       },
+                       {
+                           "id":  "tools-utillities",
+                           "name":  "Tools",
+                           "name_es":  "Herramientas"
+                       },
+                       {
+                           "id":  "calendar",
+                           "name":  "Calendar",
+                           "name_es":  "Calendario"
+                       },
+                       {
+                           "id":  "music-tv",
+                           "name":  "Music \u0026 TV",
+                           "name_es":  "Música y TV"
+                       },
+                       {
+                           "id":  "fun-games",
+                           "name":  "Fun \u0026 games",
+                           "name_es":  "Juegos"
+                       },
+                       {
+                           "id":  "news-rss",
+                           "name":  "News \u0026 RSS",
+                           "name_es":  "Noticias y RSS"
+                       }
+                   ],
+    "gadgets":  [
+                    {
+                        "name":  "Undisputed VS 2 Clock",
+                        "description":  "There is a big chance that you are searching for a gadget that you know will be highly beneficial for ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/undisputed-vs-2-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1421/undisputed-vs-2-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1421/t_undisputed-vs-2-clock.png",
+                        "sha256":  "799499BAB2991CD39E675459BFF5E714924D5B446314C9E2611E4ED0FF2E39CF"
+                    },
+                    {
+                        "name":  "Deviantdon clocks",
+                        "description":  "Are you searching for a clock gadget that may be unlike any other clock gadgets that you have seen in ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/deviantdon-clocks.html",
+                        "download":  "http://win7gadgets.com/media/g/g1440/deviantdon-clocks.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1440/t_deviantdon-clocks.png",
+                        "sha256":  "C9723D8E4EB209E36000CC89894147841BAE3B4A38371830A624AE3E9550F18B"
+                    },
+                    {
+                        "name":  "Digital Clock Bad-G.I.Joe",
+                        "description":  "There are a lot of people who have different preferences when it comes to the type of clock that they ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/digital-clock-bad-gijoe.html",
+                        "download":  "http://win7gadgets.com/media/g/g1408/digital-clock-bad-gijoe.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1408/t_digital-clock-bad-gijoe.png",
+                        "sha256":  "2D41B2759E0094034F0E4F4AAB41DADA185E82BB66460B9A632045FB7FF2FAFC"
+                    },
+                    {
+                        "name":  "Blade Digital Clock",
+                        "description":  "There are always numerous clock gadgets that you can choose from. There is even a chance that you will be ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/blade-digital-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1414/blade-digital-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1414/t_blade-digital-clock.png",
+                        "sha256":  "958024BF6C84473466F41F81FBA71E6F38B368BE9C41C0E6AB0F7ED35D343F2A"
+                    },
+                    {
+                        "name":  "SF Digital Clock",
+                        "description":  "Searching for the right clock gadget can always be hard not because the clock gadgets are no good but because ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/sf-digital-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1450/sf-digital-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1450/t_sf-digital-clock.png",
+                        "sha256":  "DE827480D809EB8185D13CD6980AB627A7BA51AC3D0B888832FB4D17E1A2BD36"
+                    },
+                    {
+                        "name":  "Alien Combo Clock",
+                        "description":  "Do aliens scare you? If you answer no then you have to answer, do they fascinate you? The fact that ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/alien-combo-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1402/alien-combo-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1402/t_alien-combo-clock.png",
+                        "sha256":  "FC61E35B26A2D68C2EBAC21CC7A9882E61BCA2B29B52248B1114F134CCB91EFD"
+                    },
+                    {
+                        "name":  "Red Digital Clock",
+                        "description":  "Are you sick and tired of not being able to know the time the moment that you look at your ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/red-digital-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1468/red-digital-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1468/t_red-digital-clock.png",
+                        "sha256":  "9F2C93AE800CE2AB860EB27760962F8D96B08947693B7CE1632655FA33FE1CD8"
+                    },
+                    {
+                        "name":  "Fanta Clock",
+                        "description":  "Is Fanta your favorite soda? If you just love the orange goodness of this drink, then you probably find things ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/fanta-clock-gadget.html",
+                        "download":  "http://win7gadgets.com/media/g/g1475/fanta-clock-gadget.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1475/t_fanta-clock-gadget.png",
+                        "sha256":  "F2EFE8E377EEE81FD31FB5802A38C7D76A086DA51FB765FD69ABCF6B2306794F"
+                    },
+                    {
+                        "name":  "Teapot",
+                        "description":  "You have to know that this is not one ordinary clock gadget. Instead of telling time, what you can expect ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/teapot.html",
+                        "download":  "http://win7gadgets.com/media/g/g1432/teapot.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1432/t_teapot.png",
+                        "sha256":  "CE752BC334EA10C265A4966E3ACB12821A9D2532E5AAB05439F4E05B30795513"
+                    },
+                    {
+                        "name":  "White Shiny Clock",
+                        "description":  "Have you always been attracted to things that are shiny? There is a very big chance that this clock gadget ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/white-shiny-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1505/white-shiny-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1505/t_white-shiny-clock.png",
+                        "sha256":  "2AC134B608F3D0DD66DE7FFCFCEE2667BDD33741C2728236C3ED33FF34AC014A"
+                    },
+                    {
+                        "name":  "Liverpool FC Clock",
+                        "description":  "There is a possibility that you would like to have a clock that can showcase your love for certain things. ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/liverpool-fc-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1473/liverpool-fc-clocks.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1473/t_liverpool-fc-clocks.png",
+                        "sha256":  "1C79E7BE7D7D985A6AA632B082BED143A9A92B9E75A77AD22BB22F851AB6E464"
+                    },
+                    {
+                        "name":  "Hogwarts Clock",
+                        "description":  "Are you a fan of Harry Potter? If you are, then it is not surprising that this clock gadget has ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/hogwarts-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1507/hogwarts-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1507/t_hogwarts-clock.png",
+                        "sha256":  "6292858F650DCBFE89F5743075252B6F75A97E36CAAB5129B952A64E9711DECB"
+                    },
+                    {
+                        "name":  "Adobe\u0027s Clocks",
+                        "description":  "The symbol of Adobe is usually found to be unique by a lot of people but have you ever thought ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/adobes-clocks.html",
+                        "download":  "http://win7gadgets.com/media/g/g1532/adobes-clocks.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1532/t_adobes-clocks.png",
+                        "sha256":  "BDC613AA03479CDB05D317CE6BAC0100E090AFFAA15013B249C4EC09050803DB"
+                    },
+                    {
+                        "name":  "Tissot PR50",
+                        "description":  "Being a fan of Tissot might make you more attuned towards choosing a clock gadget that looks like a watch. ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/tissot-pr50.html",
+                        "download":  "http://win7gadgets.com/media/g/g1523/tissot-pr50.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1523/t_tissot-pr50.png",
+                        "sha256":  "0CE6F06DC22E6D103C62E75BECFDCBBCC3DE484208A041B002DCC07D3E0117D5"
+                    },
+                    {
+                        "name":  "Sprite Clock",
+                        "description":  "Sprite may be your favorite soda and you cannot be blamed for it because it has a unique taste that ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/sprite-clock-gadget.html",
+                        "download":  "http://win7gadgets.com/media/g/g1476/sprite-clock-gadget.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1476/t_sprite-clock-gadget.png",
+                        "sha256":  "5121D46CC440102D35814C6DAFFE0217664847A774B367BA71DE66B260AB3F16"
+                    },
+                    {
+                        "name":  "Color Sidebar Clock",
+                        "description":  "",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/color-sidebar-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1502/color-sidebar-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1502/t_color-sidebar-clock.png",
+                        "sha256":  "B26DABB6B1EE52D6C48DCB953BDC21006EA3EB9451AD8435CF77349BBD2DBDB2"
+                    },
+                    {
+                        "name":  "Gear Driver clock",
+                        "description":  "Have you always been fascinated with the overall look of gear drivers? There is a chance that you are and ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/gear-driver-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1447/gear-driver-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1447/t_gear-driver-clock.png",
+                        "sha256":  "D11A8F70365108E52E4BBC989B8E30F055F0E038153B256457E572B2E22E619C"
+                    },
+                    {
+                        "name":  "YaXxE\u0027s Clock Gadget",
+                        "description":  "A clock gadget does not need to look boring especially if it is one clock gadget that you would like ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/yaxxes-clock-gadget.html",
+                        "download":  "http://win7gadgets.com/media/g/g1477/yaxxes-clock-gadget.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1477/t_yaxxes-clock-gadget.png",
+                        "sha256":  "31EAA64C1C5012D05172024F22FE009ACB6DB582EA03F5B7370B01C9B8A2068A"
+                    },
+                    {
+                        "name":  "Azad Clock",
+                        "description":  "Would you like to have an exotic looking clock gadget placed on your very own desktop? You might just get ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/azad-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1518/azad-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1518/t_azad-clock.png",
+                        "sha256":  "5C510043010D92D7E9DEAA8476B6EC2D2BC5C608E113304411CCCA64BBDD0706"
+                    },
+                    {
+                        "name":  "Twilight Clock",
+                        "description":  "It seems that even though Twilight has been released years ago, there are still a lot of fans who have ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/twilight-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1531/twilight-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1531/t_twilight-clock.png",
+                        "sha256":  "3891C7129520B81B1D5EC5534310AF0C9C3ADCE1BB81DC680439FA7BCF78AFC9"
+                    },
+                    {
+                        "name":  "Carmex Clock",
+                        "description":  "There is a chance that you have always liked Carmex and as much as possible, you would like to incorporate ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/carmex-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1528/carmex-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1528/t_carmex-clock.png",
+                        "sha256":  "850F9C83A84BC3ED0430DB4BD0C2A81CAA0C52403E23DDB038BB69A513C0AD3A"
+                    },
+                    {
+                        "name":  "Golden Metallic Clock",
+                        "description":  "Clock gadgets are often one of the things that people download as their Windows sidebar gadget probably because of the ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/golden-metallic-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1490/golden-metallic-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1490/t_golden-metallic-clock.png",
+                        "sha256":  "2CA8DC0F7D5CBB9E05213422D5C5EDEF8A98CFE266C1DCD9D8C70A2F6C915C1A"
+                    },
+                    {
+                        "name":  "The Galaxy Squad",
+                        "description":  "There seems to be something about a cool looking clock gadget that you can easily place on your desktop. You ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/galaxy-squad.html",
+                        "download":  "http://win7gadgets.com/media/g/g1530/galaxy-squad.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1530/t_galaxy-squad.png",
+                        "sha256":  "EA4FFB87526745D2838D67A5DC71C009DE1EF4EBEC0769FF826A711EAEC3A7D4"
+                    },
+                    {
+                        "name":  "Ergo Proxy Clock",
+                        "description":  "There are a lot of clock gadgets that are available but the most important thing to remember is to make ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/ergo-proxy-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1526/ergo-proxy-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1526/t_ergo-proxy-clock.png",
+                        "sha256":  "31B74B667D2468D31299A0881806756292AA59609FBE06E60ACA4706AC7A24D4"
+                    },
+                    {
+                        "name":  "Dozenal Clock",
+                        "description":  "Searching for the right clock gadget may be something that you consider to be complicated but the moment that you ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/dozenal-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1383/DozenalClock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1383/t_dozenal-clock.png",
+                        "sha256":  "14B14B6CBD4CAF8B105C5FA654923396E6E0551884C6A8585C071F9AB31816CD"
+                    },
+                    {
+                        "name":  "Relojes Soft",
+                        "description":  "Would you like to have a clock gadget seemingly different from all the other clock gadgets that you may have ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/relojes-soft.html",
+                        "download":  "http://win7gadgets.com/media/g/g1533/relojes-soft.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1533/t_relojes-soft-2.png",
+                        "sha256":  "D63F3AAA929A475A286A6FFF957295D9768E24F87D5F9605C79112E6305A2E35"
+                    },
+                    {
+                        "name":  "St. Louis Rams Clock",
+                        "description":  "Are you a fan of St. Louis Rams? If you would like to incorporate your love for them through the ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/st-louis-rams-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1550/st-louis-rams-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1550/t_st-louis-rams-clock.png",
+                        "sha256":  "9B11FAEE8DCE9064A16BDB595466FAB0330E846B5847B2F6A4CC85EE71B80716"
+                    },
+                    {
+                        "name":  "Fractal Ice Clock",
+                        "description":  "Interested in having a cool looking clock right at your very own desktop? No need to worry about that anymore ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/fractal-ice-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1537/fractal-ice-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1537/t_fractal-ice-clock.png",
+                        "sha256":  "72666DB5C0D3576E0A0C2CC9ADBA5A26E6A72924F6500FA3B67369D48641911A"
+                    },
+                    {
+                        "name":  "AGS Digital Multi-Clock",
+                        "description":  "There is a chance that you would like to have a digital clock placed on your desktop but you do ...",
+                        "category":  "clock",
+                        "page":  "http://win7gadgets.com/clock/ags-digital-multi-clock.html",
+                        "download":  "http://win7gadgets.com/media/g/g1543/ags-digital-multi-clock.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1543/t_ags-digital-multi-clock.png",
+                        "sha256":  "06B04357A2C5C76668D3DB556D9A324FD32465C99464F7FF6B432502109D3100"
+                    },
+                    {
+                        "name":  "Sunligth World Map",
+                        "description":  "If you are curious to know which parts of the world are currently basking in sunlight and which parts of ...",
+                        "category":  "weather",
+                        "page":  "http://win7gadgets.com/weather/sunligth-world-map.html",
+                        "download":  "http://win7gadgets.com/media/g/g1362/sunligth-world-map.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1362/t_sunligth-world-map.jpg",
+                        "sha256":  "5780DD221A8F25BB1B6A71426D3F653E5F40873D74A8FB1DF1E0B2E1E25ADC69"
+                    },
+                    {
+                        "name":  "VX Astro W7 Gadget",
+                        "description":  "Would you like to have a colorful gadget that will look great on your desktop? If you answer yes to ...",
+                        "category":  "weather",
+                        "page":  "http://win7gadgets.com/weather/vx-astro-w7-gadget.html",
+                        "download":  "http://win7gadgets.com/media/g/g1544/vx-astro-w7-gadget.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1544/t_vx-astro-w7-gadget.png",
+                        "sha256":  "96D840D1E5B3EB12445090C34C39E254A0027D4DF152C8410AFB22340AA75294"
+                    },
+                    {
+                        "name":  "N.S Weather Cam",
+                        "description":  "Stay in touch with the latest weather reports from North Scotia with its weather cam. Have clear and accurate weather ...",
+                        "category":  "weather",
+                        "page":  "http://win7gadgets.com/weather/ns-weather-cam.html",
+                        "download":  "http://win7gadgets.com/media/g/g1342/ns-weather-cam.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1342/t_ns-weather-cam.jpg",
+                        "sha256":  "7D0DF5946E0E49301EB89D0A0AEA8101FEDEA748BAE2930F6B31DAC3E14F3491"
+                    },
+                    {
+                        "name":  "Virus Blue Weather",
+                        "description":  "Learn about the weather by receiving accurate weather reports, having them delivered to your desktop without you having to do ...",
+                        "category":  "weather",
+                        "page":  "http://win7gadgets.com/weather/virus-blue-weather.html",
+                        "download":  "http://win7gadgets.com/media/g/g1343/virus-blue-weather.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1343/t_virus-blue-eather.jpg",
+                        "sha256":  "953AA13AB993AB22B867175F8BC5BD4A827C32A0B7885CC3AA8C82B22012AA8A"
+                    },
+                    {
+                        "name":  "Undisputed VS Weather",
+                        "description":  "Would you like to make sure that you will have a weather gadget that you know can be very helpful ...",
+                        "category":  "weather",
+                        "page":  "http://win7gadgets.com/weather/undisputed-vs-weather.html",
+                        "download":  "http://win7gadgets.com/media/g/g1380/Undisputed%20VS%202%20Weather.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1380/t_undisputed-vs-weather.png",
+                        "sha256":  "E399D48E7BA20C20CA87039B35A15FCA4DF927635251F5BD2627C2142BF68679"
+                    },
+                    {
+                        "name":  "Gismeteo MIX",
+                        "description":  "Do you want to know what the weather currently is right now? You may want to know what the weather ...",
+                        "category":  "weather",
+                        "page":  "http://win7gadgets.com/weather/gismeteo-mix.html",
+                        "download":  "http://win7gadgets.com/media/g/g1373/gismeteo-mix.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1373/t_gismeteo-mix.jpg",
+                        "sha256":  "D72BDFC8F2F141D29E91A1CE34EC124F1DEDAFE113DA85D3CC748CD4FE5BB786"
+                    },
+                    {
+                        "name":  "Australian National Weather Radar",
+                        "description":  "Get to know all about the latest and most accurate rainfall details happening in different parts of Australia now with ...",
+                        "category":  "weather",
+                        "page":  "http://win7gadgets.com/weather/australian-national-weather-radar.html",
+                        "download":  "http://win7gadgets.com/media/g/g1376/australian-national-weather-radar.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1376/t_australian-national-weather-radar.jpg",
+                        "sha256":  "5DDC2525EE2FFE139714F7D485A098BBCA099374D7017A630CB46BC5F2D0B794"
+                    },
+                    {
+                        "name":  "Thelemic Gadget",
+                        "description":  "If you are interested in seeing the current date in Thelemic format, you will be able to do just that. ...",
+                        "category":  "weather",
+                        "page":  "http://win7gadgets.com/weather/thelemic-gadget.html",
+                        "download":  "http://win7gadgets.com/media/g/g1377/thelemic-gadget.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1377/t_thelemic-gadget.jpg",
+                        "sha256":  "AF4134DE5954F61F87D8D31BD0CC5AE5738969D7BD893FFFAB9EF08523311470"
+                    },
+                    {
+                        "name":  "Western Australia Weather Gadget",
+                        "description":  "This nice gadget is supposed to give you all of the proper information about how the weather will be in ...",
+                        "category":  "weather",
+                        "page":  "http://win7gadgets.com/weather/western-australia-weather-gadget.html",
+                        "download":  "http://win7gadgets.com/media/g/g1375/western-australia-weather-gadget.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1375/t_western-australia-weather-gadget.jpg",
+                        "sha256":  "F2C0B63C9EFC6B76520B266BB8278E526AA445145A80F089F3E963CF60682DB7"
+                    },
+                    {
+                        "name":  "Vaderradar",
+                        "description":  "Vaderradar means weather radar in English. The weather condition in Sweden is still one thing that people will take time ...",
+                        "category":  "weather",
+                        "page":  "http://win7gadgets.com/weather/vaderradar.html",
+                        "download":  "http://win7gadgets.com/media/g/g1374/vaderradar.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1374/t_vaderradar.jpg",
+                        "sha256":  "BBA2B710D2E4DDAA3DE38226D5C38C2A4E7B968341741264BA9A3CB429E26109"
+                    },
+                    {
+                        "name":  "Lucky Soft Weather Channel",
+                        "description":  "Get to know all of the latest weather information about the weather for the next five days or so in ...",
+                        "category":  "weather",
+                        "page":  "http://win7gadgets.com/weather/lucky-soft-weather-channel.html",
+                        "download":  "http://win7gadgets.com/media/g/g1372/ls-weather.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1372/t_lucky-soft-weather-channel.jpg",
+                        "sha256":  "23AB5A05AA7BC78526F0545383BD4D72E720DC3D951BDA6D8E5AAB87D1A6C722"
+                    },
+                    {
+                        "name":  "Weather7",
+                        "description":  "A weather gadget may be the thing that you need if you would like to have complete information about what ...",
+                        "category":  "weather",
+                        "page":  "http://win7gadgets.com/weather/weather7.html",
+                        "download":  "http://win7gadgets.com/media/g/g1371/Weather7.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1371/t_weather7.jpg",
+                        "sha256":  "74616231670C7E6EDA741996E01A0A4A91FAE583BF0F4808BBB23C49E5284C73"
+                    },
+                    {
+                        "name":  "DopplerGadget",
+                        "description":  "Enjoy the benefits of a good quality web based weather radar. It\u0027s a software application that\u0027s easily accessible from the ...",
+                        "category":  "weather",
+                        "page":  "http://win7gadgets.com/weather/dopplergadget.html",
+                        "download":  "http://win7gadgets.com/media/g/g1341/doppler-gadget.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1341/t_doppler-gadget.jpg",
+                        "sha256":  "4438C8B05344847E0F1809B79A9ABC3AA2E9B7B7D5ACCEB0E78233E372AFCED4"
+                    },
+                    {
+                        "name":  "Meteonova",
+                        "description":  "Meteonova is a location-based weather data provider application. It gives detailed weather forecast over Russia and Ukraine and around the ...",
+                        "category":  "weather",
+                        "page":  "http://win7gadgets.com/weather/meteonova.html",
+                        "download":  "http://win7gadgets.com/media/g/g0872/Meteonovawin7gadgets-com..gadget",
+                        "thumb":  "",
+                        "sha256":  "3A27C081F11F094408004B83FC425FF0849A619B032C32A29E0270DB4DEB275E"
+                    },
+                    {
+                        "name":  "Afterimage Resource Meter",
+                        "description":  "Most of the meters that you may see may seem similar to the CPU meter gadgets wherein there are two ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/afterimage-resource-meter.html",
+                        "download":  "http://win7gadgets.com/media/g/g1389/afterimage-resource-meter.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1389/t_afterimage-resource-meter.png",
+                        "sha256":  "00F6676CDA7E8EE16472DB59A9FC2F13D2CB8885F82BE4FE9B991B5512ADC2DC"
+                    },
+                    {
+                        "name":  "Phantom CPU meter",
+                        "description":  "Your CPU meter does not need to be boring. In fact, your CPU meter can always look great if you ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/phantom-cpu-meter.html",
+                        "download":  "http://win7gadgets.com/media/g/g1401/phantom-cpu-meter.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1401/t_phantom-cpu-meter.png",
+                        "sha256":  "A0A390D04218DFD4D575B74557E907C1D72516AD1618E1A0DF71CE2CA0139C69"
+                    },
+                    {
+                        "name":  "Computer Status v3.5",
+                        "description":  "Knowing your current computer status can be a hard task to accomplish without the proper tools. If you think that ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/computer-status-v35.html",
+                        "download":  "http://win7gadgets.com/media/g/g1403/computer-status-v35.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1403/t_computer-status-v35.png",
+                        "sha256":  "CD6C3F88FD63A2508C90E128F67491B9359D3D02359BEAACAC016049E13AEA2F"
+                    },
+                    {
+                        "name":  "Tron: Legacy CPU",
+                        "description":  "When you think about a CPU meter gadget, what do you usually think about? You may think about cars because ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/tron-legacy-cpu.html",
+                        "download":  "http://win7gadgets.com/media/g/g1407/tron-legacy-cpu.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1407/t_tron-legacy-cpu.png",
+                        "sha256":  "D4148C339AF813C190E3CDABA81A9C03EA50297B4B34284A24E9815071FCD148"
+                    },
+                    {
+                        "name":  "Blade Computer Status",
+                        "description":  "Knowing the current status of your computer is important. You have to make sure that everything is working properly and ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/blade-computer-status.html",
+                        "download":  "http://win7gadgets.com/media/g/g1413/blade-computer-status.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1413/t_blade-computer-status.png",
+                        "sha256":  "E8A950F84A83FAC2F4D73B6742B1D21D0DFB1E8E723154F8EF5EA2ECE05B7658"
+                    },
+                    {
+                        "name":  "Hard Drive Monitor-HD9-V3",
+                        "description":  "Would you like to monitor your hard drive accurately? You may think that in order to do that, you would ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/hard-drive-monitor-hd9-v3.html",
+                        "download":  "http://win7gadgets.com/media/g/g1415/hard-drive-monitor-hd9-v3.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1415/t_hard-drive-monitor-hd9-v3.png",
+                        "sha256":  "81ECFC66253130B461928E74B9A0E6B09A39DD7B6D54D6D5C6D5BDB316B7AD0F"
+                    },
+                    {
+                        "name":  "Drive Info",
+                        "description":  "Would you like to make sure that you will have a desktop gadget that will allow you to get to ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/drive-info.html",
+                        "download":  "http://win7gadgets.com/media/g/g1427/drive-info.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1427/t_drive-info.png",
+                        "sha256":  "B68DC3983FCFAC259E31CD0E558624402C2B6D4C132D28510C9DE78F1051DABF"
+                    },
+                    {
+                        "name":  "Assassins Creed Gadget",
+                        "description":  "Would you like to have a gadget that can give you all the things that you need? There is a ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/assassins-creed-gadget.html",
+                        "download":  "http://win7gadgets.com/media/g/g1454/assassins-creed-gadget.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1454/t_assassins-creed-gadget.png",
+                        "sha256":  "D6F886E2C99DE1EDD10E66212FBB98C0C4DC69EBF7E2B239ECE156818F28B4D3"
+                    },
+                    {
+                        "name":  "Extreme HDD Monitor",
+                        "description":  "",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/extreme-hdd-monitor.html",
+                        "download":  "http://win7gadgets.com/media/g/g1457/extreme-hdd-monitor.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1457/t_extreme-hdd-monitor.png",
+                        "sha256":  "198FBC2BA6365E875E46066688883004690F2F91BBEFEA5DCCED49133355C29B"
+                    },
+                    {
+                        "name":  "Fruity Apple CPU Meter",
+                        "description":  "Is apple your favorite fruit? If you answer yes to this question then you know that this is one meter ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/fruity-apple-cpu-meter.html",
+                        "download":  "http://win7gadgets.com/media/g/g1465/fruity-apple-cpu-meter.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1465/t_fruity-apple-cpu-meter.png",
+                        "sha256":  "75370D1427684988B694250E337E5236CB11510DB88E5455ADED0B6004FBD6A8"
+                    },
+                    {
+                        "name":  "Zero-G Computer Status Gadget",
+                        "description":  "Would you like to find the right computer gadget that you know will be very helpful for you? This may ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/zero-g-computer-status-gadget.html",
+                        "download":  "http://win7gadgets.com/media/g/g1439/zero-g-computer-status-gadget.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1439/t_zero-g-computer-status-gadget.png",
+                        "sha256":  "BD5CC9734A5685B5939B86F6B7FB002FA35C1DAD239770EE11C0B52E26D7B31A"
+                    },
+                    {
+                        "name":  "Undisputed VS 2 Hard Drive",
+                        "description":  "Finding a gadget that will allow you to monitor all of your hard drives may be a bit hard for ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/undisputed-vs-2-hard-drive.html",
+                        "download":  "http://win7gadgets.com/media/g/g1423/undisputed-vs-2-hard-drive.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1423/t_undisputed-vs-2-hard-drive.png",
+                        "sha256":  "45500AE35B36DF33C97FFFD6768982DDDFCCC5760F49E6192159FF8B7099646E"
+                    },
+                    {
+                        "name":  "HDD Space",
+                        "description":  "Would you like to make sure that you will have the right gadget pack that will allow you to know ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/hdd-space.html",
+                        "download":  "http://win7gadgets.com/media/g/g1428/hdd-space.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1428/t_hdd-space.png",
+                        "sha256":  "110273C54D6B936171871164214EF29D70DDDD3F81E8372951B13A7862D8400C"
+                    },
+                    {
+                        "name":  "Control Panel",
+                        "description":  "Trying to find the control panel can take a lot of time especially when you are rushing because there are ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/control-panel.html",
+                        "download":  "http://win7gadgets.com/media/g/g1453/control-panel-gadget.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1453/t_control-panel-gadget.png",
+                        "sha256":  "85E64B83A574BB0FB507DA548AFEEE96D5C3EC348AE44C50B14BA113A2B27FB3"
+                    },
+                    {
+                        "name":  "Disk Monitor Gadget",
+                        "description":  "Finding the right software that will allow you to monitor your gadget may be complicated especially if you have to ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/disk-monitor-gadget.html",
+                        "download":  "http://win7gadgets.com/media/g/g1516/disk-monitor-gadget.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1516/t_disk-monitor-gadget.png",
+                        "sha256":  "ED5CFA07800F89BDA01BF0DD8D1BBB1EE39176E73B688B8A66A6BF79D69DEC10"
+                    },
+                    {
+                        "name":  "Gallifrey CPU Meter",
+                        "description":  "There is a possibility that you are confused because there are so many CPU meters that you will see when ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/gallifrey-cpu-meter.html",
+                        "download":  "http://win7gadgets.com/media/g/g1456/gallifrey-cpu-meter.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1456/t_gallifrey-cpu-meter.png",
+                        "sha256":  "FB4526BDAC3E619765ED813CF012BAFE5E924AE2EFBF41E58761FFDBE7574ABC"
+                    },
+                    {
+                        "name":  "Recycle Bin Metalico",
+                        "description":  "Do you think that your current recycle bin looks boring? What if you can have a recycle bin that you ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/recycle-bin-metalico.html",
+                        "download":  "http://win7gadgets.com/media/g/g1519/recycle-bin-metalico.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1519/t_recycle-bin-metalico.png",
+                        "sha256":  "2A1E8C913A1507E3F45BAE765528367B933FE5CE23D3CFFAF8DB9AE6D5036135"
+                    },
+                    {
+                        "name":  "Brushed Metal CPU",
+                        "description":  "There is a chance that you would like to make sure that you will have the right CPU meter that ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/brushed-metal-cpu.html",
+                        "download":  "http://win7gadgets.com/media/g/g1462/brushed-metal-cpu.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1462/t_brushed-metal-cpu.png",
+                        "sha256":  "7CA0A833E183C28C542A61402A2805402674C0876002EBCE58BA67E5F36E289B"
+                    },
+                    {
+                        "name":  "Misuratore CPU",
+                        "description":  "There is a chance that you would like to have a CPU meter gadget that will look great with the ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/misuratore-cpu.html",
+                        "download":  "http://win7gadgets.com/media/g/g1461/misuratore-cpu.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1461/t_misuratore-cpu.png",
+                        "sha256":  "4950BA225D061AB0839D382CF46A7A335869766715B49140A0BF04789849D6F4"
+                    },
+                    {
+                        "name":  "DTU Multi RecycleBin",
+                        "description":  "Are you tired of seeing your recycle bin all over and over again? You may want to have a recycle ...",
+                        "category":  "pc-system",
+                        "page":  "http://win7gadgets.com/pc-system/dtu-multi-recyclebin.html",
+                        "download":  "http://win7gadgets.com/media/g/g1388/dtu-multi-recyclebin.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1388/t_dtu-multi-recyclebin.png",
+                        "sha256":  "AF5DD505CE7F12F53231F255A184743CE4D5E8656655482E662F3868E294D28E"
+                    },
+                    {
+                        "name":  "NIC Watcher",
+                        "description":  "",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/nic-watcher.html",
+                        "download":  "http://win7gadgets.com/media/g/g1385/NICWatcher.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1385/t_nic-watcher.png",
+                        "sha256":  "D6C7EF9AE5510C5F85676FF8EC2ACC046FF477717ECE27E13D79DD92E4DA6150"
+                    },
+                    {
+                        "name":  "Connection Watcher",
+                        "description":  "There are times when you are going to do crucial work with the items that you have to do but ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/connection-watcher.html",
+                        "download":  "http://win7gadgets.com/media/g/g1384/ConnectionWatcher.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1384/t_connection-watcher.png",
+                        "sha256":  "A7D9414C95B176A7B1D87342B95A39DC56EB0E0E131A8592808D856C548F0086"
+                    },
+                    {
+                        "name":  "Undisputed VS 2 WiFi Gadget",
+                        "description":  "Knowing the current signal strength of your Internet connection may be something that you are looking forward to but at ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/undisputed-vs-2-wifi-gadget.html",
+                        "download":  "http://win7gadgets.com/media/g/g1424/undisputed-vs-2-wifi-gadget.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1424/t_undisputed-vs-2-wifi-gadget.png",
+                        "sha256":  "4E7302A666281C1DB2C5E50FD28DA9BDB469612826E469F016A04C6D1DD8F0C4"
+                    },
+                    {
+                        "name":  "CCleaner Gadget",
+                        "description":  "The ccleaner gadget if in case you are not familiar with it yet is one very helpful gadget that you ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/ccleaner-gadget.html",
+                        "download":  "http://win7gadgets.com/media/g/g1417/ccleaner-gadget.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1417/t_ccleaner-gadget.png",
+                        "sha256":  "27A256E872A1E40338E5CEC6865AA474C9BD7F9F57FFF72C9876A11FB0663E2D"
+                    },
+                    {
+                        "name":  "WiFi Status",
+                        "description":  "What do you usually want to know about your WiFi connection? As much as possible, you would like to know ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/wifi-status.html",
+                        "download":  "http://win7gadgets.com/media/g/g1467/wifi-status.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1467/t_wifi-status.png",
+                        "sha256":  "493388EE44BE7128CB8E0C705EA810BD14900764F5AE38A5F853BB3D907A045D"
+                    },
+                    {
+                        "name":  "Tools Panel Extended",
+                        "description":  "Sometimes, searching for your control panel can be a hard task to do because you know that you have to ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/tools-panel-extended.html",
+                        "download":  "http://win7gadgets.com/media/g/g1451/tools-panel-extended.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1451/t_tools-panel-extended.png",
+                        "sha256":  "EC2BB5F2813AE4F16FA01EE6705F4D922C6E59A67C9192194FAAEBAD0FF49ACF"
+                    },
+                    {
+                        "name":  "Glass Bin",
+                        "description":  "Are you tired of seeing your recycle bin looking boring? You have to know that this is one recycle bin ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/glass-bin.html",
+                        "download":  "http://win7gadgets.com/media/g/g1511/glass-bin.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1511/t_glass-bin.png",
+                        "sha256":  "974DE5AC4F74D84D8746B3DDB60F68DF03BA7C91B051DAD64F7887DAB587ACD5"
+                    },
+                    {
+                        "name":  "PowerStatus",
+                        "description":  "There is a possibility that you would like to make sure that you still have the right amount of battery ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/powerstatus.html",
+                        "download":  "http://win7gadgets.com/media/g/g1459/powerstatus.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1459/t_powerstatus.png",
+                        "sha256":  "FB4BB0C57753C670DA3C823BF7551F3FAE33049D8806C8A8549A6FD78DFE6037"
+                    },
+                    {
+                        "name":  "Chunky Battery",
+                        "description":  "Do you like to make sure that you will have a nice looking battery as your battery gadget? You will ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/chunky-battery.html",
+                        "download":  "http://win7gadgets.com/media/g/g1458/chunky-battery.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1458/t_chunky-battery.png",
+                        "sha256":  "0DC9255048EB2618A5D170F21258BC674F985CA2F391DA90D781AC3044F32204"
+                    },
+                    {
+                        "name":  "KDE wireless",
+                        "description":  "Being connected to the right network is important especially if you would like to make sure that your internet connection ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/kde-wireless.html",
+                        "download":  "http://win7gadgets.com/media/g/g1489/kde-wireless.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1489/t_kde-wireless.png",
+                        "sha256":  "6EED71BEE9AFA61D3DA72CB9A1C65F463F2AFC4E1A5A56185EB43D8D3896C54A"
+                    },
+                    {
+                        "name":  "Marathon Recycle Bin",
+                        "description":  "What do you expect your typical recycle bin to do? Most of the time, your recycle bin will house the ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/marathon-recycle-bin.html",
+                        "download":  "http://win7gadgets.com/media/g/g1493/marathon-recycle-bin.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1493/t_marathon-recycle-bin.png",
+                        "sha256":  "B886E42BCBD1FA8EF5CB7B6998EF750E8926BC7BA22A5E06234429C1E1C23DA3"
+                    },
+                    {
+                        "name":  "Tonev\u0027s notes",
+                        "description":  "There is a chance that like all other people, you see the need to take notes from time to time. ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/tonevs-notes.html",
+                        "download":  "http://win7gadgets.com/media/g/g1534/tonevs-notes.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1534/t_tonevs-notes.png",
+                        "sha256":  "2EC44F6F941D633198750DB70371578E22F47BE9F7F612A92BA2F32DE90999D4"
+                    },
+                    {
+                        "name":  "CalcLaunch",
+                        "description":  "Are you the type of person who always needs to use the calculator whenever you are using your laptop or ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/calclaunch.html",
+                        "download":  "http://win7gadgets.com/media/g/g1556/calclaunch.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1556/t_calclaunch.png",
+                        "sha256":  "C0FCED0446B2F52888EE4429363B8FEED9E4A75EB3801A52D3B77D1EE2C521EE"
+                    },
+                    {
+                        "name":  "Temptation Bin",
+                        "description":  "The right tools and utilities gadget that you can install at your desktop do not need to be boring. You ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/temptation-bin.html",
+                        "download":  "http://win7gadgets.com/media/g/g1509/temptation-bin.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1509/t_temptation-bin.png",
+                        "sha256":  "3A445F76394FE481E28803C54947D6D92A8869EBCEEAC46FAA5E36344532340F"
+                    },
+                    {
+                        "name":  "Blue and Red Bin",
+                        "description":  "Your recycle bin need not look boring anymore especially if you can make some clear cut changes to it. Wondering ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/blue-and-red-bin.html",
+                        "download":  "http://win7gadgets.com/media/g/g1510/blue-and-red-bin.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1510/t_blue-and-red-bin.png",
+                        "sha256":  "C82983705532E31014C8CC8356D6667978D44D863DCC0C2495CBCA2F338FE374"
+                    },
+                    {
+                        "name":  "Industrial Bin",
+                        "description":  "Want to make sure that your recycle bin will have an upgraded look? No need to look for other objects ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/industrial-bin.html",
+                        "download":  "http://win7gadgets.com/media/g/g1515/industrial-bin.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1515/t_industrial-bin.png",
+                        "sha256":  "A93FC16A6F9906F41190FF46DDDEA7575C0BF09FE2FFFC10D1A041B3DE0CFC80"
+                    },
+                    {
+                        "name":  "Skull Bin",
+                        "description":  "Would you like to have a cool looking recycle bin right at your very own desktop? If you answer yes, ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/skull-bin.html",
+                        "download":  "http://win7gadgets.com/media/g/g1508/skull-bin.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1508/t_skull-bin.png",
+                        "sha256":  "9DB4801802A14B2BCAF2615C8EC00C0267B2BC43E32986CC4A2282F235F6DF19"
+                    },
+                    {
+                        "name":  "Battery Vista",
+                        "description":  "There is a chance that you usually rely on the small icon that you can see at your toolbar if ...",
+                        "category":  "tools-utillities",
+                        "page":  "http://win7gadgets.com/tools-utillities/battery-vista.html",
+                        "download":  "http://win7gadgets.com/media/g/g1557/battery-vista.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1557/t_battery-vista.png",
+                        "sha256":  "372D899C319A590577002B526CEAAB187CD3A74A8A93894360F3CBDB6341CEB0"
+                    },
+                    {
+                        "name":  "Purple Calendar",
+                        "description":  "Purple is a color that people usually want to relate to different things. Purple can be related to some characters ...",
+                        "category":  "calendar",
+                        "page":  "http://win7gadgets.com/calendar/purple-calendar.html",
+                        "download":  "http://win7gadgets.com/media/g/g1499/purple-calendar.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1499/t_purple-calendar.png",
+                        "sha256":  "DC8D694614FD776127D3B1318BB29F76873835CB082F82F4AE9F3986AE3972D3"
+                    },
+                    {
+                        "name":  "Flower Calendar",
+                        "description":  "Do you want to make sure that you have something floral? Something that can make your whole desktop look more ...",
+                        "category":  "calendar",
+                        "page":  "http://win7gadgets.com/calendar/flower-calendar.html",
+                        "download":  "http://win7gadgets.com/media/g/g1469/flower-calendar.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1469/t_flower-calendar.png",
+                        "sha256":  "A1555EFA7ED627E7B4C8776A952649FFFB4AF379FCF23ECF42FF5EC5C8BB16DA"
+                    },
+                    {
+                        "name":  "Lime Green Calendar",
+                        "description":  "What do you search for when you look for a calendar gadget that you can use? There is a very ...",
+                        "category":  "calendar",
+                        "page":  "http://win7gadgets.com/calendar/lime-green-calendar.html",
+                        "download":  "http://win7gadgets.com/media/g/g1506/lime-green-calendar.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1506/t_lime-green-calendar.png",
+                        "sha256":  "36D3BF10155D978F022F9AA00C1E13CD76BC6EE213C3D548007FF290DB76BF8B"
+                    },
+                    {
+                        "name":  "Arabic Calendar",
+                        "description":  "Would you like to have a calendar that is different from all the other calendar gadgets that you may have ...",
+                        "category":  "calendar",
+                        "page":  "http://win7gadgets.com/calendar/arabic-calendar.html",
+                        "download":  "http://win7gadgets.com/media/g/g1494/arabic-calendar.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1494/t_arabic-calendar.png",
+                        "sha256":  "E9A6752B556071485D96F2E424D95CA6A33CBF5102060C5B35549EC42647B860"
+                    },
+                    {
+                        "name":  "Radioactive Calendar",
+                        "description":  "Would you like to have a calendar gadget installed on your desktop? Searching for one will not be a problem ...",
+                        "category":  "calendar",
+                        "page":  "http://win7gadgets.com/calendar/radioactive-calendar.html",
+                        "download":  "http://win7gadgets.com/media/g/g1512/radioactive-calendar.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1512/t_radioactive-calendar.png",
+                        "sha256":  "DE8CB54011EB916C41B84897DBA18411327DC5DECB2A45F5C455E35447542F36"
+                    },
+                    {
+                        "name":  "zCalendar",
+                        "description":  "If there is one thing that you may feel is missing from your desktop, it may be the current date. ...",
+                        "category":  "calendar",
+                        "page":  "http://win7gadgets.com/calendar/zcalendar.html",
+                        "download":  "http://win7gadgets.com/media/g/g1555/zcalendar.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1555/t_zcalendar.png",
+                        "sha256":  "50EAC0D2D8364F080BA7AA11F25D4C325A16E6A385F5689960DB231879051FBE"
+                    },
+                    {
+                        "name":  "Sidebar Player",
+                        "description":  "Who does not like listening to music? All over the world, people listen to all sorts of music and it ...",
+                        "category":  "music-tv",
+                        "page":  "http://win7gadgets.com/music-tv/sidebar-player.html",
+                        "download":  "http://win7gadgets.com/media/g/g1420/sidebar-player.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1420/t_sidebar-player.png",
+                        "sha256":  "71028552CDA91ECE9D74F653681935E2B5A70E8D8C9B69C9B44ECD68E8153EEC"
+                    },
+                    {
+                        "name":  "LS Jukebox",
+                        "description":  "Love your European radio stations? Get to listen to them anytime you like straight from your own desktop. Get access ...",
+                        "category":  "music-tv",
+                        "page":  "http://win7gadgets.com/music-tv/ls-jukebox.html",
+                        "download":  "http://win7gadgets.com/media/g/g1301/ls-jukebox-win7gadgets-com.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1301/t_ls-jukebox.jpg",
+                        "sha256":  "9B6F816049A3C7CB3FA44D0A3D7B50487261CF6D7D6743B03DE60FC99824B08F"
+                    },
+                    {
+                        "name":  "Greeter",
+                        "description":  "You may not think that you need a gadget that can help greet you especially when you turn on your ...",
+                        "category":  "fun-games",
+                        "page":  "http://win7gadgets.com/fun-games/greeter.html",
+                        "download":  "http://win7gadgets.com/media/g/g1460/greeter.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1460/t_greeter.png",
+                        "sha256":  "9EEDAABCA793BFA546E180B6CA6D15960529FB930127BE667EABD90D74055D1B"
+                    },
+                    {
+                        "name":  "Ro Sham Bo",
+                        "description":  "Are you currently searching for a gadget that will allow you to play effectively with your computer? You might be ...",
+                        "category":  "fun-games",
+                        "page":  "http://win7gadgets.com/fun-games/ro-sham-bo.html",
+                        "download":  "http://win7gadgets.com/media/g/g1545/ro-sham-bo.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1545/t_ro-sham-bo.png",
+                        "sha256":  "86C5DBC7CA8FE2603F86EF54A5A7AFCC69AE714862B31AA8B6DFDED7E1E9800B"
+                    },
+                    {
+                        "name":  "Bandera de Mexico",
+                        "description":  "Let us say that you would like to have a lot of gadgets installed on your desktop. As much as ...",
+                        "category":  "fun-games",
+                        "page":  "http://win7gadgets.com/fun-games/bandera-de-mexico.html",
+                        "download":  "http://win7gadgets.com/media/g/g1503/bandera-de-mexico.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1503/t_bandera-de-mexico.png",
+                        "sha256":  "888D4047390EE2D5A0BD74C9FD5E2AD97BE9A1035483360D14497E91A880526B"
+                    },
+                    {
+                        "name":  "Stock Gadget",
+                        "description":  "Are you a trader? Do you invest in stocks? It is possible that you would like to be in the ...",
+                        "category":  "news-rss",
+                        "page":  "http://win7gadgets.com/news-rss/stock-gadget.html",
+                        "download":  "http://win7gadgets.com/media/g/g1357/Stocks.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1357/t_stock-gadget-1.jpg",
+                        "sha256":  "A9CCB340D2D39E005341A8A3F0D1BB38D4414BAFE628269D6615C1E68E41E619"
+                    },
+                    {
+                        "name":  "Market Report",
+                        "description":  "Want to be always updated with the stock market but you do not have time to check out the stats ...",
+                        "category":  "news-rss",
+                        "page":  "http://win7gadgets.com/news-rss/market-report.html",
+                        "download":  "http://win7gadgets.com/media/g/g1360/market-report.gadget",
+                        "thumb":  "http://win7gadgets.com/media/g/g1360/t_market-report.jpg",
+                        "sha256":  "72938F5543BAA1139EF2B19FB6EDDE1E6C450C5ECC2F1BD19B4160164DEB06FB"
+                    }
+                ]
+}
