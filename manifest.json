@@ -230,6 +230,17 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+    {
+                        "id":  "R7-0030",
+                        "title":  "ReDefender + game dependencies in Quick Things",
+                        "description":  "ReDefender is a light antivirus for Rebirth 7: it only scans when you ask (quick, full, custom or right-click > Scan with ReDefender), at low priority, and never runs in the background. It never touches Rebirth 7, Classic 7 or Windhawk. The first scan downloads its engine (ClamAV) and virus definitions. Quick Things can now install everything games need in one click.",
+                        "url":  "patches/R7-0030.cmd",
+                        "sha256":  "339B83482E5FB98E24F2BFB882AB2353DF6AA71766036C8B818355874FC6170B",
+                        "size":  2831,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
