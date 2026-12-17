@@ -120,12 +120,13 @@ function render() {
   $("bb").textContent = t.dl; $("bb").href = data.bundle.file; $("bb").setAttribute("download", "");
   $("foot").textContent = t.foot(data.updated);
   const q = $("q").value.trim().toLowerCase();
-  let list = data.items.filter(u => (cat == "all" || u.category == cat) && (!q || (u.id + " " + u.title + " " + u.description).toLowerCase().includes(q)));
-  list.sort((a, b) => (a[sortKey] > b[sortKey] ? 1 : a[sortKey] < b[sortKey] ? -1 : 0) * sortDir);
+  let list = data.items.filter(u => (cat == "all" || u.category == cat) && (!q || (u.id + " " + u.title + " " + u.description + " " + (u.title_es || "") + " " + (u.description_es || "")).toLowerCase().includes(q)));
+  const key = u => sortKey == "title" && lang == "es" ? (u.title_es || u.title) : u[sortKey];
+  list.sort((a, b) => (key(a) > key(b) ? 1 : key(a) < key(b) ? -1 : 0) * sortDir);
   $("count").textContent = t.count(list.length, $("q").value.trim());
   $("rows").innerHTML = list.length ? list.map(u => `<tr>
-      <td><a class="title" href="#">${esc(u.title)}</a>
-        <div class="desc">${esc(u.description)}${u.restart ? " " + t.restart : ""}<br><code>${t.sha} ${u.sha256}</code></div></td>
+      <td><a class="title" href="#">${esc(lang == "es" && u.title_es || u.title)}</a>
+        <div class="desc">${esc(lang == "es" && u.description_es || u.description)}${u.restart ? " " + t.restart : ""}<br><code>${t.sha} ${u.sha256}</code></div></td>
       <td>${u.category == "important" ? `<span class="imp">${t.imp}</span>` : t.pat}</td>
       <td class="num">${u.released}</td><td class="num">${u.id}</td><td class="num">${size(u.size)}</td>
       <td><a class="btn" href="${u.file}" download>${t.dl}</a></td></tr>`).join("")
