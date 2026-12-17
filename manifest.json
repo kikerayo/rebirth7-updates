@@ -285,6 +285,17 @@
                         "category":  "important",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+    {
+                        "id":  "R7-0035",
+                        "title":  "Rebirth Update fixes + firewall alert back on",
+                        "description":  "Rebirth Update no longer crashes when you press OK in the update history, and it shows Checking for updates instead of an empty window when opened to install. The Windows Firewall allow-access alert is turned back on (R7-0034 had turned it off).",
+                        "url":  "patches/R7-0035.cmd",
+                        "sha256":  "728FE9BFA535BDDFB387C60B223B75050D161A6CCC25F008F0B9A638E6A48057",
+                        "size":  1318,
+                        "category":  "important",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
