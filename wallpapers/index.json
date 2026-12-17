@@ -51,6 +51,19 @@
                        }
                    ],
     "themes":  [
+        {
+            "name":  "Nanami Madobe",
+            "description":  "Nanami Madobe, the Windows 7 mascot from Japan, with her black cat. Picture from Wallhaven.",
+            "wallpaper":  "https://w.wallhaven.cc/full/73/wallhaven-73ee1e.png",
+            "thumb":  "https://th.wallhaven.cc/lg/73/73ee1e.jpg",
+            "color":  "6B2A7FD4",
+            "credit":  "Wallhaven",
+            "names":  {
+                          "es":  "Nanami Madobe"
+                      },
+            "description_es":  "Nanami Madobe, la mascota de Windows 7 en Japón, con su gatito negro. Imagen de Wallhaven."
+        },
+
                    {
                        "name":  "Rebirth Aurora",
                        "description":  "Blue light over a deep sky.",
