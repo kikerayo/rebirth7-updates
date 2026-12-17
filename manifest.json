@@ -351,6 +351,17 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+    {
+                        "id":  "R7-0041",
+                        "title":  "Quick Things: Gadgets page fix",
+                        "description":  "Fixes the Gadgets page in Quick Things: the rows were narrow and the Install button covered the gadget.",
+                        "url":  "patches/R7-0041.cmd",
+                        "sha256":  "FF780A11A1190676CFB8C9273E68D77C2E744CBD3796FD5E4D3F969DFC2DF129",
+                        "size":  1101,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
