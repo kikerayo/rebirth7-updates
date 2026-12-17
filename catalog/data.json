@@ -1,0 +1,187 @@
+{
+    "updated":  "2026-12-16",
+    "bundle":  {
+                   "file":  "rups/Rebirth7-all-updates.ruup",
+                   "size":  3831319,
+                   "sha256":  "12C1E47D1AABCA56F96F7C47CB12B8131C09B76AA793A7ACAF37BF681A96AE0E",
+                   "count":  16
+               },
+    "items":  [
+                  {
+                      "id":  "R7-0008",
+                      "title":  "Black screen fix (Explorer Guard)",
+                      "description":  "Fixes the black screen after signing in: Rebirth 7 now notices a stuck Windows Explorer and restarts it by itself.",
+                      "category":  "important",
+                      "restart":  true,
+                      "released":  "2026-12-15",
+                      "file":  "rups/R7-0008.rup",
+                      "size":  2560,
+                      "sha256":  "1339AC075DBC0405974BF49339A97C342F620B68BBF8BB37F07F0DF809DD46B4"
+                  },
+                  {
+                      "id":  "R7-0009",
+                      "title":  "Explorer Guard removal",
+                      "description":  "Turns off the Explorer Guard from R7-0008. It could close Windows Explorer while it was still starting and leave the screen black. Rebirth 7 now lets Windows start Explorer once, like Classic 7.",
+                      "category":  "important",
+                      "restart":  true,
+                      "released":  "2026-12-15",
+                      "file":  "rups/R7-0009.rup",
+                      "size":  1041,
+                      "sha256":  "22D02338EB194100891BEC88D54C68D0A695A887AE2F1375306916DAB328580B"
+                  },
+                  {
+                      "id":  "R7-0010",
+                      "title":  "Rebirth Update notices",
+                      "description":  "Rebirth Update can now show notices from the Rebirth 7 team, for example when a new Rebirth 7 ISO is out.",
+                      "category":  "patch",
+                      "restart":  false,
+                      "released":  "2026-12-15",
+                      "file":  "rups/R7-0010.rup",
+                      "size":  67591,
+                      "sha256":  "7C3D6D8B096B9B00043C2FB14FAB8C1E3808A9BB484417980B55086FE7799DCA"
+                  },
+                  {
+                      "id":  "R7-0011",
+                      "title":  "Broken Edge shortcut removal",
+                      "description":  "Removes the \"Microsoft Edge\" shortcut that shows \"Class not registered\", and stops Edge setting itself up at logon (Edge is not part of Rebirth 7).",
+                      "category":  "patch",
+                      "restart":  false,
+                      "released":  "2026-12-15",
+                      "file":  "rups/R7-0011.rup",
+                      "size":  1038,
+                      "sha256":  "188BE85BA8B48E601491EAB3E5FF4DF9E0B9B4567FA395B4A84F563675A5C78A"
+                  },
+                  {
+                      "id":  "R7-0013",
+                      "title":  "Rebirth 7 update packages (.rup)",
+                      "description":  "Rebirth Update can now install .rup update packages, the Rebirth 7 version of Windows .msu files. Double-click a .rup file to install it, even without an internet connection.",
+                      "category":  "patch",
+                      "restart":  false,
+                      "released":  "2026-12-15",
+                      "file":  "rups/R7-0013.rup",
+                      "size":  70699,
+                      "sha256":  "2F37A7DAA5C10BB2EE131F233D5EC0D24BDB448CE82096CDE5CB6CAC273FB5D4"
+                  },
+                  {
+                      "id":  "R7-0014",
+                      "title":  "Rebirth 7 update bundles (.ruup)",
+                      "description":  "Rebirth Update can now install .ruup update bundles: one file with up to 50 updates inside, installed in order. Updates you already have are skipped.",
+                      "category":  "patch",
+                      "restart":  false,
+                      "released":  "2026-12-16",
+                      "file":  "rups/R7-0014.rup",
+                      "size":  72844,
+                      "sha256":  "20067B65F05FA55C81BC835CC1900EF075E65B48BBF17C6211A4A65706BC443B"
+                  },
+                  {
+                      "id":  "R7-0015",
+                      "title":  "Aero emoji panel (Win + .)",
+                      "description":  "Win + . (or Win + ;) opens an emoji panel again. Explorer 7 does not handle that shortcut, so Rebirth 7 now brings its own Aero-style emoji panel.",
+                      "category":  "patch",
+                      "restart":  false,
+                      "released":  "2026-12-16",
+                      "file":  "rups/R7-0015.rup",
+                      "size":  1243519,
+                      "sha256":  "A5FED13FE877EE83878DCEC1372C77B643D5ADCD37D9E824E1BF9EF89518FF7E"
+                  },
+                  {
+                      "id":  "R7-0016",
+                      "title":  "Quick Things: emoji panel and Store apps",
+                      "description":  "Quick Things has a new Extras section: turn on the Aero emoji panel (Win + .) and Store apps (UWP) with one click.",
+                      "category":  "patch",
+                      "restart":  false,
+                      "released":  "2026-12-16",
+                      "file":  "rups/R7-0016.rup",
+                      "size":  56283,
+                      "sha256":  "A324C67E8FB4A675EACDCB47FAD61108C6FBFAD0BF0286173972F7F06D95A202"
+                  },
+                  {
+                      "id":  "R7-0017",
+                      "title":  "Quick Things 2.0",
+                      "description":  "Quick Things is now an app store: 36 free apps with their icons (KatLauncher, Discord, Firefox, VLC, OBS...), 18 tweaks you can undo, search, and the Post Setup music.",
+                      "category":  "patch",
+                      "restart":  false,
+                      "released":  "2026-12-16",
+                      "file":  "rups/R7-0017.rup",
+                      "size":  72746,
+                      "sha256":  "DC77DB2E0784C2061A31A9FC9C8B8D8F037A94DC7808512060B069A685AD85AB"
+                  },
+                  {
+                      "id":  "R7-0018",
+                      "title":  "Internet ReExplorer downloads",
+                      "description":  "Internet ReExplorer can now download files, the Internet Explorer 8 way: the File Download box (Open, Save or Save as) and View Downloads (Ctrl+J) with progress.",
+                      "category":  "patch",
+                      "restart":  false,
+                      "released":  "2026-12-16",
+                      "file":  "rups/R7-0018.rup",
+                      "size":  247478,
+                      "sha256":  "7A54720102BF24CDB1C4A4F30B95D69F237DADBF53DBEE77415EB6BDD583C5D9"
+                  },
+                  {
+                      "id":  "R7-0019",
+                      "title":  "Quick Things: Discord fix",
+                      "description":  "After Quick Things installs Discord, Discord now opens as you instead of as administrator, so it no longer shows the \"InconsistentInstallerState\" error. It also gets its desktop and Start menu shortcuts.",
+                      "category":  "patch",
+                      "restart":  false,
+                      "released":  "2026-12-16",
+                      "file":  "rups/R7-0019.rup",
+                      "size":  72900,
+                      "sha256":  "8A728CF3FCAD9FADEF7EFB1FBC5D5FB84600C1D5FC5C3A66BDBF2214035EC37B"
+                  },
+                  {
+                      "id":  "R7-0020",
+                      "title":  "Quick Things: 63 apps and online catalog",
+                      "description":  "Quick Things now has 63 apps (Opera, Zen, GIMP, Shotcut, Zoom, Bitwarden, Java 21 and more). Its app list now comes from the internet, so new apps and fixed download links arrive without updates.",
+                      "category":  "patch",
+                      "restart":  false,
+                      "released":  "2026-12-16",
+                      "file":  "rups/R7-0020.rup",
+                      "size":  77869,
+                      "sha256":  "515EBC7E76FD981C7D363AD9373AD8836977364B098BC87A3C37F35020201D7B"
+                  },
+                  {
+                      "id":  "R7-0021",
+                      "title":  "Quick Things: keyboards, wallpapers and themes",
+                      "description":  "Adds three pages to Quick Things: Keyboard (add Spanish, Latin American, English and 19 more keyboards), Wallpapers (Rebirth 7 Aero wallpapers, Bing picture of the day and Wallhaven search) and Themes (a wallpaper with a matching Aero glass color).",
+                      "category":  "patch",
+                      "restart":  false,
+                      "released":  "2026-12-16",
+                      "file":  "rups/R7-0021.rup",
+                      "size":  88324,
+                      "sha256":  "AA5084DF5E2D66DB5C628A1DBADCDC5C656B7B73CECAC61D6DEE04D95565724B"
+                  },
+                  {
+                      "id":  "R7-0022",
+                      "title":  "Rebirth 7 Settings",
+                      "description":  "Adds Rebirth 7 Settings to the Control Panel and the Start menu: one place for language (English, Spanish and Alien), look, updates, keyboards, apps and credits. There may be a little friend hiding in a corner.",
+                      "category":  "patch",
+                      "restart":  false,
+                      "released":  "2026-12-16",
+                      "file":  "rups/R7-0022.rup",
+                      "size":  18602,
+                      "sha256":  "3B4E64A423246BAF3FCEBCCE50B6A851991E7BCBFA8E2DE3CFE387FFB1F9E205"
+                  },
+                  {
+                      "id":  "R7-0023",
+                      "title":  "Rebirth 7 languages for every program (R7-0023)",
+                      "description":  "Quick Things, Rebirth Update, Internet ReExplorer and the emoji panel now follow the language you choose in Rebirth 7 Settings: English, Spanish or Alien.",
+                      "category":  "patch",
+                      "restart":  false,
+                      "released":  "2026-12-16",
+                      "file":  "rups/R7-0023.rup",
+                      "size":  1658439,
+                      "sha256":  "13E0F7AB7C61CA5690A84895DF3586694FCA7B4A89F96455CFE33D883269507B"
+                  },
+                  {
+                      "id":  "R7-0024",
+                      "title":  "Rebirth Update opens .ruup bundles again (R7-0024)",
+                      "description":  "R7-0023 left out the support for .ruup update bundles by mistake. This brings it back, now in your language too.",
+                      "category":  "patch",
+                      "restart":  false,
+                      "released":  "2026-12-16",
+                      "file":  "rups/R7-0024.rup",
+                      "size":  76488,
+                      "sha256":  "F145A3AF47B7523F50FD0B1062E026764E57D5699C254FC9765C607B92CFAF74"
+                  }
+              ]
+}

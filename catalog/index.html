@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rebirth Update Catalog</title>
+<style>
+  :root { --purple:#5b2a86; --purple2:#7d45b0; --link:#1e3a8a; --line:#d6d9df; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:13px "Segoe UI", Tahoma, Arial, sans-serif; color:#1a1a1a; background:#fff; }
+  header { background:linear-gradient(#7d45b0,#4b1f73); color:#fff; padding:14px 24px 0; }
+  .top { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+  .orb { width:38px; height:38px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#fff 0 8%,#c9a6ee 22%,#7d45b0 55%,#3a145c 100%); box-shadow:0 0 10px rgba(255,255,255,.5),inset 0 -3px 6px rgba(0,0,0,.4); }
+  h1 { font-weight:normal; font-size:24px; margin:0; letter-spacing:.3px; }
+  h1 b { font-weight:600; }
+  .lang { margin-left:auto; color:#e9dcf7; font-size:12px; }
+  .lang a { color:#fff; cursor:pointer; text-decoration:underline; margin-left:6px; }
+  .searchbar { display:flex; gap:6px; padding:16px 0 14px; }
+  .searchbar input { flex:1; max-width:520px; padding:5px 8px; border:1px solid #3a145c; font:inherit; }
+  .searchbar button, .btn { background:linear-gradient(#fdfdfd,#e3e3e3); border:1px solid #8a8a8a; border-radius:3px; padding:4px 14px; font:inherit; cursor:pointer; color:#000; text-decoration:none; display:inline-block; }
+  .searchbar button:hover, .btn:hover { background:linear-gradient(#f3eafb,#ddc9f0); border-color:var(--purple2); }
+  .tabs { display:flex; gap:2px; }
+  .tabs span { padding:6px 14px; background:rgba(255,255,255,.15); border-radius:4px 4px 0 0; cursor:pointer; }
+  .tabs span.on { background:#fff; color:var(--purple); font-weight:600; }
+  main { padding:18px 24px 40px; }
+  .bundle { border:1px solid #c9b2e3; background:linear-gradient(#faf6fe,#f0e7fa); padding:12px 16px; display:flex; align-items:center; gap:16px; margin-bottom:18px; flex-wrap:wrap; }
+  .bundle .t { font-size:15px; color:var(--purple); }
+  .bundle .d { color:#555; margin-top:2px; }
+  .bundle .btn { margin-left:auto; font-weight:600; }
+  .count { color:#555; margin:0 0 8px; }
+  table { border-collapse:collapse; width:100%; }
+  th { text-align:left; font-weight:normal; color:#fff; background:#6a3598; padding:6px 8px; white-space:nowrap; cursor:pointer; user-select:none; }
+  th:hover { background:#7d45b0; }
+  td { padding:7px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  tr:nth-child(even) td { background:#f7f5fa; }
+  td a.title { color:var(--link); text-decoration:none; }
+  td a.title:hover { text-decoration:underline; }
+  .desc { display:none; color:#444; margin-top:6px; line-height:1.45; }
+  .desc code { font-size:11px; color:#666; word-break:break-all; }
+  tr.open .desc { display:block; }
+  .imp { color:#b45309; font-weight:600; }
+  .num { white-space:nowrap; }
+  .help { margin-top:28px; padding-top:14px; border-top:1px solid var(--line); color:#444; line-height:1.6; max-width:820px; }
+  .help h2 { font-size:15px; font-weight:normal; color:var(--purple); margin:0 0 6px; }
+  footer { color:#777; font-size:11px; padding:0 24px 24px; }
+  .empty { padding:20px 8px; color:#666; }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="orb"></div>
+    <h1><b>Rebirth</b> Update Catalog</h1>
+    <div class="lang"><span id="langLabel">Language:</span><a data-l="en">English</a><a data-l="es">Español</a></div>
+  </div>
+  <form class="searchbar" id="f">
+    <input id="q" autocomplete="off">
+    <button id="go" type="submit"></button>
+  </form>
+  <div class="tabs"><span class="on" data-c="all"></span><span data-c="important"></span><span data-c="patch"></span></div>
+</header>
+<main>
+  <div class="bundle">
+    <div><div class="t" id="bt"></div><div class="d" id="bd"></div></div>
+    <a class="btn" id="bb"></a>
+  </div>
+  <p class="count" id="count"></p>
+  <table>
+    <thead><tr><th data-s="title"></th><th data-s="category"></th><th data-s="released"></th><th data-s="id"></th><th data-s="size"></th><th></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <div class="help" id="help"></div>
+</main>
+<footer id="foot"></footer>
+<script>
+const T = {
+  en: { search:"Search", lang:"Language:", all:"All updates", important:"Important", patch:"Patches",
+    cols:["Title","Classification","Last updated","Update ID","Size",""], dl:"Download",
+    bundleT:n=>`All Rebirth 7 updates in one file (${n} updates)`,
+    bundleD:"A .ruup bundle: Rebirth Update installs them in order and skips the ones you already have. Works without internet.",
+    count:(n,q)=>q?`${n} result${n==1?"":"s"} for "${q}"`:`${n} update${n==1?"":"s"}`,
+    none:"No updates match your search.", imp:"Important", pat:"Patch", restart:"Needs a restart.", sha:"SHA-256:",
+    help:`<h2>How to install an update from this catalog</h2>
+      1. Click <b>Download</b> next to the update. You get a <b>.rup</b> file (one update) or a <b>.ruup</b> file (many updates).<br>
+      2. Double-click the file. Rebirth Update opens, shows what is inside and asks before installing.<br>
+      3. Every file is checked with SHA-256 before anything runs, so a damaged or changed package is refused.<br><br>
+      You can copy these files to a USB drive to update PCs without internet. To get updates automatically, use
+      <b>Control Panel &gt; Windows Update</b> on Rebirth 7.<br>
+      If double-clicking a .ruup file doesn't work, install <b>R7-0024</b> first.`,
+    foot:d=>`Rebirth 7 is a fan project. Not affiliated with Microsoft. Catalog updated ${d}.` },
+  es: { search:"Buscar", lang:"Idioma:", all:"Todas", important:"Importantes", patch:"Parches",
+    cols:["Título","Clasificación","Última actualización","ID","Tamaño",""], dl:"Descargar",
+    bundleT:n=>`Todas las actualizaciones de Rebirth 7 en un archivo (${n})`,
+    bundleD:"Un paquete .ruup: Rebirth Update las instala en orden y se salta las que ya tienes. Funciona sin internet.",
+    count:(n,q)=>q?`${n} resultado${n==1?"":"s"} para "${q}"`:`${n} actualizaci${n==1?"ón":"ones"}`,
+    none:"Ninguna actualización coincide con tu búsqueda.", imp:"Importante", pat:"Parche", restart:"Hay que reiniciar.", sha:"SHA-256:",
+    help:`<h2>Cómo instalar una actualización de este catálogo</h2>
+      1. Haz clic en <b>Descargar</b> junto a la actualización. Te baja un archivo <b>.rup</b> (una actualización) o <b>.ruup</b> (varias).<br>
+      2. Haz doble clic en el archivo. Se abre Rebirth Update, te enseña lo que trae y pregunta antes de instalar.<br>
+      3. Cada archivo se comprueba con SHA-256 antes de ejecutar nada, así que un paquete dañado o cambiado se rechaza.<br><br>
+      Puedes copiar estos archivos a una USB para actualizar PCs sin internet. Para recibir actualizaciones solas, usa
+      <b>Panel de control &gt; Windows Update</b> en Rebirth 7.<br>
+      Si el doble clic en un .ruup no funciona, instala primero el <b>R7-0024</b>.`,
+    foot:d=>`Rebirth 7 es un proyecto de fans. No está afiliado a Microsoft. Catálogo actualizado el ${d}.` }
+};
+let lang = localStorage.getItem("lang") || ((navigator.language || "en").startsWith("es") ? "es" : "en");
+let data = null, cat = "all", sortKey = "id", sortDir = -1;
+const $ = id => document.getElementById(id);
+const size = b => b < 1024*1024 ? Math.max(1, Math.round(b/1024)) + " KB" : (b/1048576).toFixed(1) + " MB";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function render() {
+  const t = T[lang]; document.documentElement.lang = lang;
+  $("go").textContent = t.search; $("q").placeholder = t.search; $("langLabel").textContent = t.lang;
+  document.querySelectorAll(".tabs span").forEach(s => { s.textContent = t[s.dataset.c]; s.classList.toggle("on", s.dataset.c == cat); });
+  document.querySelectorAll("th").forEach((th, i) => th.textContent = t.cols[i] + (th.dataset.s == sortKey ? (sortDir > 0 ? " ▲" : " ▼") : ""));
+  $("help").innerHTML = t.help;
+  if (!data) return;
+  $("bt").textContent = t.bundleT(data.bundle.count); $("bd").textContent = t.bundleD + "  (" + size(data.bundle.size) + ")";
+  $("bb").textContent = t.dl; $("bb").href = data.bundle.file; $("bb").setAttribute("download", "");
+  $("foot").textContent = t.foot(data.updated);
+  const q = $("q").value.trim().toLowerCase();
+  let list = data.items.filter(u => (cat == "all" || u.category == cat) && (!q || (u.id + " " + u.title + " " + u.description).toLowerCase().includes(q)));
+  list.sort((a, b) => (a[sortKey] > b[sortKey] ? 1 : a[sortKey] < b[sortKey] ? -1 : 0) * sortDir);
+  $("count").textContent = t.count(list.length, $("q").value.trim());
+  $("rows").innerHTML = list.length ? list.map(u => `<tr>
+      <td><a class="title" href="#">${esc(u.title)}</a>
+        <div class="desc">${esc(u.description)}${u.restart ? " " + t.restart : ""}<br><code>${t.sha} ${u.sha256}</code></div></td>
+      <td>${u.category == "important" ? `<span class="imp">${t.imp}</span>` : t.pat}</td>
+      <td class="num">${u.released}</td><td class="num">${u.id}</td><td class="num">${size(u.size)}</td>
+      <td><a class="btn" href="${u.file}" download>${t.dl}</a></td></tr>`).join("")
+    : `<tr><td colspan="6" class="empty">${t.none}</td></tr>`;
+}
+$("rows").addEventListener("click", e => { const a = e.target.closest("a.title"); if (a) { e.preventDefault(); a.closest("tr").classList.toggle("open"); } });
+$("f").addEventListener("submit", e => { e.preventDefault(); render(); });
+$("q").addEventListener("input", render);
+document.querySelectorAll(".tabs span").forEach(s => s.onclick = () => { cat = s.dataset.c; render(); });
+document.querySelectorAll("th[data-s]").forEach(th => th.onclick = () => { if (sortKey == th.dataset.s) sortDir = -sortDir; else { sortKey = th.dataset.s; sortDir = 1; } render(); });
+document.querySelectorAll(".lang a").forEach(a => a.onclick = () => { lang = a.dataset.l; localStorage.setItem("lang", lang); render(); });
+render();
+fetch("data.json").then(r => r.json()).then(d => { data = d; render(); });
+</script>
+</body>
+</html>
