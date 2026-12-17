@@ -340,6 +340,17 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+    {
+                        "id":  "R7-0040",
+                        "title":  "Quick Things: big previews",
+                        "description":  "Click a thumbnail in Quick Things (wallpapers, themes, gadgets, Store apps) to see it big. Click again or press Esc to close.",
+                        "url":  "patches/R7-0040.cmd",
+                        "sha256":  "C503A192BF0EDD32AEC60874353CF2326CC2A07C09035F67BC8AF9062C27C1C6",
+                        "size":  1095,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
