@@ -274,6 +274,17 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+    {
+                        "id":  "R7-0034",
+                        "title":  "ReExplorer pop-ups + no more frozen firewall alert",
+                        "description":  "Internet ReExplorer opens real pop-up windows when you click (sign in with Google or Microsoft, payments, chats); pop-ups a page opens by itself stay blocked. The Windows Firewall alert that froze on Rebirth 7 no longer appears: new programs stay blocked for incoming connections, and you allow them in Control Panel > Windows Firewall > Allow a program.",
+                        "url":  "patches/R7-0034.cmd",
+                        "sha256":  "A1F5BFC73F4B7304DA8C12CBCB6DD1896F3F6812A35F72C2CE7894D0BCB2F59C",
+                        "size":  1551,
+                        "category":  "important",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
