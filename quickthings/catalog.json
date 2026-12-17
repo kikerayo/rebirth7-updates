@@ -138,6 +138,17 @@
                      "description_es":  "El navegador de Microsoft, basado en Chromium."
                  },
                  {
+                     "category":  "Browsers",
+                     "name":  "Supermium",
+                     "description":  "Modern Chromium browser with the classic Windows look.",
+                     "description_es":  "Navegador Chromium moderno con el aspecto clásico de Windows.",
+                     "site":  "github.com/win32ss/supermium",
+                     "kind":  "github",
+                     "repo":  "win32ss/supermium",
+                     "pattern":  "supermium_\\d+_64_setup\\.exe$",
+                     "detect":  "Supermium"
+                 },
+                 {
                      "category":  "Media",
                      "name":  "VLC media player",
                      "description":  "Plays almost any video or music file.",
@@ -371,6 +382,78 @@
                      "description_es":  "Pintura digital para artistas."
                  },
                  {
+                     "category":  "Media",
+                     "name":  "mpv.net",
+                     "description":  "Simple, powerful video player based on mpv.",
+                     "description_es":  "Reproductor de video simple y potente basado en mpv.",
+                     "site":  "github.com/mpvnet-player/mpv.net",
+                     "kind":  "github",
+                     "repo":  "mpvnet-player/mpv.net",
+                     "pattern":  "mpv\\.net-v[\\d.]+-setup-x64\\.exe$",
+                     "args":  "/VERYSILENT",
+                     "detect":  "mpv.net"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "LMMS",
+                     "description":  "Make music: beats, melodies and full songs.",
+                     "description_es":  "Haz música: ritmos, melodías y canciones completas.",
+                     "site":  "lmms.io",
+                     "kind":  "github",
+                     "repo":  "LMMS/lmms",
+                     "pattern":  "lmms-[\\d.]+-win64\\.exe$",
+                     "args":  "/S",
+                     "detect":  "LMMS"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "ScreenToGif",
+                     "description":  "Record your screen as a GIF or video.",
+                     "description_es":  "Graba tu pantalla como GIF o video.",
+                     "site":  "screentogif.com",
+                     "kind":  "github",
+                     "repo":  "NickeManarin/ScreenToGif",
+                     "pattern":  "ScreenToGif\\.[\\d.]+\\.Setup\\.x64\\.msi$",
+                     "msi":  true,
+                     "detect":  "ScreenToGif"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "Pinta",
+                     "description":  "Easy image editor, like Paint.NET.",
+                     "description_es":  "Editor de imágenes fácil, como Paint.NET.",
+                     "site":  "pinta-project.com",
+                     "kind":  "github",
+                     "repo":  "PintaProject/Pinta",
+                     "pattern":  "Pinta-x86_64\\.exe$",
+                     "args":  "/VERYSILENT",
+                     "detect":  "Pinta"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "OpenToonz",
+                     "description":  "2D animation used by real studios.",
+                     "description_es":  "Animación 2D usada por estudios de verdad.",
+                     "site":  "opentoonz.github.io",
+                     "kind":  "github",
+                     "repo":  "opentoonz/opentoonz",
+                     "pattern":  "OpenToonzSetup\\.exe$",
+                     "args":  "/VERYSILENT",
+                     "detect":  "OpenToonz"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "draw.io",
+                     "description":  "Diagrams and flowcharts.",
+                     "description_es":  "Diagramas y diagramas de flujo.",
+                     "site":  "drawio.com",
+                     "kind":  "github",
+                     "repo":  "jgraph/drawio-desktop",
+                     "pattern":  "draw\\.io-[\\d.]+-windows-installer\\.exe$",
+                     "args":  "/S",
+                     "detect":  "draw.io"
+                 },
+                 {
                      "category":  "Games",
                      "name":  "KatLauncher",
                      "description":  "Minecraft launcher by Kat Studios: mods, versions and a beautiful interface.",
@@ -483,6 +566,90 @@
                      "args":  "/VERYSILENT /NORESTART",
                      "detect":  "PPSSPP",
                      "description_es":  "Juega juegos de PSP en tu PC."
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "PCSX2",
+                     "description":  "Play PlayStation 2 games on your PC.",
+                     "description_es":  "Juega juegos de PlayStation 2 en tu PC.",
+                     "site":  "pcsx2.net",
+                     "kind":  "github",
+                     "repo":  "PCSX2/pcsx2",
+                     "pattern":  "windows-x64-installer\\.exe$",
+                     "args":  "/S",
+                     "detect":  "PCSX2"
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "ATLauncher",
+                     "description":  "Minecraft launcher with ready-made modpacks.",
+                     "description_es":  "Launcher de Minecraft con modpacks listos.",
+                     "site":  "atlauncher.com",
+                     "kind":  "github",
+                     "repo":  "ATLauncher/ATLauncher",
+                     "pattern":  "ATLauncher-[\\d.]+\\.exe$",
+                     "detect":  "ATLauncher"
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "osu!",
+                     "description":  "Rhythm game: click to the beat.",
+                     "description_es":  "Juego de ritmo: haz clic al compás.",
+                     "site":  "osu.ppy.sh",
+                     "kind":  "github",
+                     "repo":  "ppy/osu",
+                     "pattern":  "^install\\.exe$",
+                     "detect":  "osu!"
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "Minecraft Launcher",
+                     "description":  "The official Minecraft launcher.",
+                     "description_es":  "El launcher oficial de Minecraft.",
+                     "site":  "minecraft.net",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://launcher.mojang.com/download/MinecraftInstaller.msi"
+                              ],
+                     "msi":  true,
+                     "detect":  "Minecraft Launcher"
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "Moonlight",
+                     "description":  "Play your PC games on another device.",
+                     "description_es":  "Juega los juegos de tu PC en otro dispositivo.",
+                     "site":  "moonlight-stream.org",
+                     "kind":  "github",
+                     "repo":  "moonlight-stream/moonlight-qt",
+                     "pattern":  "MoonlightSetup-[\\d.]+\\.exe$",
+                     "args":  "/quiet",
+                     "detect":  "Moonlight"
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "Sunshine",
+                     "description":  "Stream your games to Moonlight.",
+                     "description_es":  "Transmite tus juegos a Moonlight.",
+                     "site":  "app.lizardbyte.dev",
+                     "kind":  "github",
+                     "repo":  "LizardByte/Sunshine",
+                     "pattern":  "Sunshine-Windows-AMD64-installer\\.msi$",
+                     "msi":  true,
+                     "detect":  "Sunshine"
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "Parsec",
+                     "description":  "Play games with friends remotely.",
+                     "description_es":  "Juega con amigos a distancia.",
+                     "site":  "parsec.app",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://builds.parsec.app/package/parsec-windows.exe"
+                              ],
+                     "args":  "/silent",
+                     "detect":  "Parsec"
                  },
                  {
                      "category":  "Communication",
@@ -635,6 +802,78 @@
                      "detect":  "Ferdium",
                      "pattern":  "Ferdium-win-AutoSetup-[\\d.]+-x64\\.exe$",
                      "description_es":  "Todas tus apps de chat en una ventana."
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Element",
+                     "description":  "Secure chat on the Matrix network.",
+                     "description_es":  "Chat seguro en la red Matrix.",
+                     "site":  "element.io",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://packages.element.io/desktop/install/win32/x64/Element%20Setup.exe"
+                              ],
+                     "detect":  "Element"
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Session",
+                     "description":  "Private messages without a phone number.",
+                     "description_es":  "Mensajes privados sin número de teléfono.",
+                     "site":  "getsession.org",
+                     "kind":  "github",
+                     "repo":  "session-foundation/session-desktop",
+                     "pattern":  "session-desktop-win-x64-[\\d.]+\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Session"
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Jitsi Meet",
+                     "description":  "Free video meetings.",
+                     "description_es":  "Videollamadas gratis.",
+                     "site":  "jitsi.org",
+                     "kind":  "github",
+                     "repo":  "jitsi/jitsi-meet-electron",
+                     "pattern":  "jitsi-meet\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Jitsi Meet"
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Zulip",
+                     "description":  "Organized team chat with topics.",
+                     "description_es":  "Chat de equipo ordenado por temas.",
+                     "site":  "zulip.com",
+                     "kind":  "github",
+                     "repo":  "zulip/zulip-desktop",
+                     "pattern":  "Zulip-Web-Setup-[\\d.]+\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Zulip"
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Rocket.Chat",
+                     "description":  "Open chat for teams.",
+                     "description_es":  "Chat libre para equipos.",
+                     "site":  "rocket.chat",
+                     "kind":  "github",
+                     "repo":  "RocketChat/Rocket.Chat.Electron",
+                     "pattern":  "win-x64\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Rocket.Chat"
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Vesktop",
+                     "description":  "Discord app with Vencord and better screen sharing.",
+                     "description_es":  "App de Discord con Vencord y mejor pantalla compartida.",
+                     "site":  "vesktop.dev",
+                     "kind":  "github",
+                     "repo":  "Vencord/Vesktop",
+                     "pattern":  "Vesktop-Setup-[\\d.]+\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Vesktop"
                  },
                  {
                      "category":  "Office",
@@ -791,6 +1030,102 @@
                      "args":  "/S /allusers",
                      "detect":  "Standard Notes",
                      "description_es":  "Notas cifradas que se sincronizan."
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Logseq",
+                     "description":  "Notes that link together, like a second brain.",
+                     "description_es":  "Notas que se enlazan entre sí, como un segundo cerebro.",
+                     "site":  "logseq.com",
+                     "kind":  "github",
+                     "repo":  "logseq/logseq",
+                     "pattern":  "Logseq-win-x64-[\\d.]+-nsis\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Logseq"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "AppFlowy",
+                     "description":  "Free, private alternative to Notion.",
+                     "description_es":  "Alternativa gratis y privada a Notion.",
+                     "site":  "appflowy.io",
+                     "kind":  "github",
+                     "repo":  "AppFlowy-IO/AppFlowy",
+                     "pattern":  "windows-x86_64\\.exe$",
+                     "args":  "/VERYSILENT",
+                     "detect":  "AppFlowy"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "MarkText",
+                     "description":  "Clean Markdown editor.",
+                     "description_es":  "Editor de Markdown limpio.",
+                     "site":  "marktext.cc",
+                     "kind":  "github",
+                     "repo":  "marktext/marktext",
+                     "pattern":  "marktext-win-x64-[\\d.]+-setup\\.exe$",
+                     "args":  "/S",
+                     "detect":  "MarkText"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Zettlr",
+                     "description":  "Markdown editor for writing and research.",
+                     "description_es":  "Editor de Markdown para escribir e investigar.",
+                     "site":  "zettlr.com",
+                     "kind":  "github",
+                     "repo":  "Zettlr/Zettlr",
+                     "pattern":  "Zettlr-[\\d.]+-x64\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Zettlr"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Super Productivity",
+                     "description":  "To-do list with a timer and time tracking.",
+                     "description_es":  "Lista de tareas con temporizador y control del tiempo.",
+                     "site":  "super-productivity.com",
+                     "kind":  "github",
+                     "repo":  "johannesjo/super-productivity",
+                     "pattern":  "Super-Productivity-Setup-x64\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Super Productivity"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "FreeCAD",
+                     "description":  "3D design for real objects.",
+                     "description_es":  "Diseño 3D para objetos reales.",
+                     "site":  "freecad.org",
+                     "kind":  "github",
+                     "repo":  "FreeCAD/FreeCAD",
+                     "pattern":  "Windows-x86_64-installer.*\\.exe$",
+                     "args":  "/S",
+                     "detect":  "FreeCAD"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "GnuCash",
+                     "description":  "Keep track of your money.",
+                     "description_es":  "Lleva el control de tu dinero.",
+                     "site":  "gnucash.org",
+                     "kind":  "github",
+                     "repo":  "Gnucash/gnucash",
+                     "pattern":  "\\.setup\\.exe$",
+                     "args":  "/VERYSILENT",
+                     "detect":  "GnuCash"
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "TeXstudio",
+                     "description":  "Editor for LaTeX documents.",
+                     "description_es":  "Editor de documentos LaTeX.",
+                     "site":  "texstudio.org",
+                     "kind":  "github",
+                     "repo":  "texstudio-org/texstudio",
+                     "pattern":  "win-qt6.*\\.exe$",
+                     "args":  "/S",
+                     "detect":  "TeXstudio"
                  },
                  {
                      "category":  "Utilities",
@@ -1073,6 +1408,125 @@
                      "description_es":  "Gestor del portapapeles con historial."
                  },
                  {
+                     "category":  "Utilities",
+                     "name":  "balenaEtcher",
+                     "description":  "Flash ISO files to USB drives and SD cards.",
+                     "description_es":  "Graba archivos ISO en USB y tarjetas SD.",
+                     "site":  "etcher.balena.io",
+                     "kind":  "github",
+                     "repo":  "balena-io/etcher",
+                     "pattern":  "Etcher-[\\d.]+\\.Setup\\.exe$",
+                     "detect":  "balenaEtcher"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Flow Launcher",
+                     "description":  "Search and open anything with a shortcut.",
+                     "description_es":  "Busca y abre lo que sea con un atajo.",
+                     "site":  "flowlauncher.com",
+                     "kind":  "github",
+                     "repo":  "Flow-Launcher/Flow.Launcher",
+                     "pattern":  "Flow-Launcher-Setup\\.exe$",
+                     "detect":  "Flow Launcher"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "dupeGuru",
+                     "description":  "Find duplicate files.",
+                     "description_es":  "Encuentra archivos duplicados.",
+                     "site":  "dupeguru.voltaicideas.net",
+                     "kind":  "github",
+                     "repo":  "arsenetar/dupeguru",
+                     "pattern":  "win64.*\\.exe$",
+                     "args":  "/S",
+                     "detect":  "dupeGuru"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Mem Reduct",
+                     "description":  "Frees up RAM with one click.",
+                     "description_es":  "Libera memoria RAM con un clic.",
+                     "site":  "henrypp.org",
+                     "kind":  "github",
+                     "repo":  "henrypp/memreduct",
+                     "pattern":  "memreduct-[\\d.]+-setup\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Mem Reduct"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "simplewall",
+                     "description":  "Simple firewall: choose which apps use the internet.",
+                     "description_es":  "Firewall sencillo: elige qué apps usan internet.",
+                     "site":  "henrypp.org",
+                     "kind":  "github",
+                     "repo":  "henrypp/simplewall",
+                     "pattern":  "simplewall-[\\d.]+-setup\\.exe$",
+                     "args":  "/S",
+                     "detect":  "simplewall"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "ImHex",
+                     "description":  "Hex editor for looking inside files.",
+                     "description_es":  "Editor hexadecimal para ver por dentro los archivos.",
+                     "site":  "imhex.werwolv.net",
+                     "kind":  "github",
+                     "repo":  "WerWolv/ImHex",
+                     "pattern":  "Windows-x86_64\\.msi$",
+                     "msi":  true,
+                     "detect":  "ImHex"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Tailscale",
+                     "description":  "Private network between your devices.",
+                     "description_es":  "Red privada entre tus dispositivos.",
+                     "site":  "tailscale.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://pkgs.tailscale.com/stable/tailscale-setup-latest.exe"
+                              ],
+                     "detect":  "Tailscale"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "WireGuard",
+                     "description":  "Fast, simple VPN.",
+                     "description_es":  "VPN rápida y sencilla.",
+                     "site":  "wireguard.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.wireguard.com/windows-client/wireguard-installer.exe"
+                              ],
+                     "detect":  "WireGuard"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Nextcloud",
+                     "description":  "Sync files with your own cloud.",
+                     "description_es":  "Sincroniza archivos con tu propia nube.",
+                     "site":  "nextcloud.com",
+                     "kind":  "github",
+                     "repo":  "nextcloud-releases/desktop",
+                     "pattern":  "Nextcloud-[\\d.]+-x64\\.msi$",
+                     "msi":  true,
+                     "detect":  "Nextcloud"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Google Drive",
+                     "description":  "Your Google Drive files in Explorer.",
+                     "description_es":  "Tus archivos de Google Drive en el Explorador.",
+                     "site":  "drive.google.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://dl.google.com/drive-file-stream/GoogleDriveSetup.exe"
+                              ],
+                     "args":  "--silent",
+                     "detect":  "Google Drive"
+                 },
+                 {
                      "category":  "Development",
                      "name":  "Visual Studio Code",
                      "description":  "Microsoft\u0027s code editor.",
@@ -1261,6 +1715,213 @@
                      "description_es":  "El lenguaje de programación Ruby."
                  },
                  {
+                     "category":  "Development",
+                     "name":  "Postman",
+                     "description":  "Test web APIs.",
+                     "description_es":  "Prueba APIs web.",
+                     "site":  "postman.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://dl.pstmn.io/download/latest/win64"
+                              ],
+                     "detect":  "Postman"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Insomnia",
+                     "description":  "Simple tool to test APIs.",
+                     "description_es":  "Herramienta sencilla para probar APIs.",
+                     "site":  "insomnia.rest",
+                     "kind":  "github",
+                     "repo":  "Kong/insomnia",
+                     "pattern":  "Insomnia\\.Core-[\\d.]+\\.exe$",
+                     "detect":  "Insomnia"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Bruno",
+                     "description":  "API client that saves to plain files.",
+                     "description_es":  "Cliente de APIs que guarda en archivos de texto.",
+                     "site":  "usebruno.com",
+                     "kind":  "github",
+                     "repo":  "usebruno/bruno",
+                     "pattern":  "_x64_win\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Bruno"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Rust",
+                     "description":  "The Rust programming language.",
+                     "description_es":  "El lenguaje de programación Rust.",
+                     "site":  "rust-lang.org",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://static.rust-lang.org/rustup/dist/x86_64-pc-windows-msvc/rustup-init.exe"
+                              ],
+                     "args":  "-y",
+                     "detect":  "Rustup"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "JetBrains Toolbox",
+                     "description":  "Install IntelliJ, PyCharm and other JetBrains IDEs.",
+                     "description_es":  "Instala IntelliJ, PyCharm y otros IDEs de JetBrains.",
+                     "site":  "jetbrains.com/toolbox-app",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://data.services.jetbrains.com/products/download?code=TBA\u0026platform=windows"
+                              ],
+                     "args":  "/headless",
+                     "detect":  "JetBrains Toolbox"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "GitKraken",
+                     "description":  "Git with a visual interface.",
+                     "description_es":  "Git con una interfaz visual.",
+                     "site":  "gitkraken.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://release.gitkraken.com/windows/GitKrakenSetup.exe"
+                              ],
+                     "detect":  "GitKraken"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "MongoDB Compass",
+                     "description":  "Explore MongoDB databases.",
+                     "description_es":  "Explora bases de datos MongoDB.",
+                     "site":  "mongodb.com/products/compass",
+                     "kind":  "github",
+                     "repo":  "mongodb-js/compass",
+                     "pattern":  "mongodb-compass-[\\d.]+-win32-x64\\.msi$",
+                     "msi":  true,
+                     "detect":  "MongoDB Compass"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Podman Desktop",
+                     "description":  "Run containers, like Docker.",
+                     "description_es":  "Ejecuta contenedores, como Docker.",
+                     "site":  "podman-desktop.io",
+                     "kind":  "github",
+                     "repo":  "podman-desktop/podman-desktop",
+                     "pattern":  "podman-desktop-[\\d.]+-setup-x64\\.exe$",
+                     "args":  "/S",
+                     "detect":  "Podman Desktop"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "GitHub CLI",
+                     "description":  "Use GitHub from the command line.",
+                     "description_es":  "Usa GitHub desde la línea de comandos.",
+                     "site":  "cli.github.com",
+                     "kind":  "github",
+                     "repo":  "cli/cli",
+                     "pattern":  "windows_amd64\\.msi$",
+                     "msi":  true,
+                     "detect":  "GitHub CLI"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Zed",
+                     "description":  "Very fast code editor.",
+                     "description_es":  "Editor de código muy rápido.",
+                     "site":  "zed.dev",
+                     "kind":  "github",
+                     "repo":  "zed-industries/zed",
+                     "pattern":  "Zed-x86_64\\.exe$",
+                     "args":  "/VERYSILENT",
+                     "detect":  "Zed"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Claude",
+                     "description":  "Claude by Anthropic, with Claude Code to write and fix code for you.",
+                     "description_es":  "Claude de Anthropic, con Claude Code para que escriba y arregle código por ti.",
+                     "site":  "claude.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://storage.googleapis.com/osprey-downloads-c02f6a0d-347c-492b-a752-3e0651722e97/nest-win-x64/Claude-Setup-x64.exe"
+                              ],
+                     "detect":  "Claude"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "TRAE",
+                     "description":  "Free AI code editor with an agent that builds whole projects.",
+                     "description_es":  "Editor de código con IA gratis y un agente que hace proyectos enteros.",
+                     "site":  "trae.ai",
+                     "kind":  "scrape",
+                     "page":  "https://api.trae.ai/icube/api/v1/native/version/trae/latest",
+                     "pattern":  "https://lf-cdn\\.trae\\.ai/obj/trae-ai-us/[^\"]+TRAE-Setup-x64\\.exe",
+                     "args":  "/VERYSILENT",
+                     "detect":  "Trae"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "OpenCode",
+                     "description":  "Open-source AI coding agent, with a desktop app.",
+                     "description_es":  "Agente de programación con IA de código abierto, con app de escritorio.",
+                     "site":  "opencode.ai",
+                     "kind":  "github",
+                     "repo":  "sst/opencode",
+                     "pattern":  "opencode-desktop-win-x64\\.exe$",
+                     "args":  "/S",
+                     "detect":  "OpenCode"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Goose",
+                     "description":  "Open-source AI agent that codes and runs tasks on your PC.",
+                     "description_es":  "Agente de IA de código abierto que programa y hace tareas en tu PC.",
+                     "site":  "block.github.io/goose",
+                     "kind":  "github",
+                     "repo":  "block/goose",
+                     "pattern":  "Goose-win32-x64-setup\\.exe$",
+                     "detect":  "Goose"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Ollama",
+                     "description":  "Run AI models on your own PC, no internet needed.",
+                     "description_es":  "Ejecuta modelos de IA en tu propio PC, sin internet.",
+                     "site":  "ollama.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://ollama.com/download/OllamaSetup.exe"
+                              ],
+                     "args":  "/VERYSILENT",
+                     "detect":  "Ollama"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "LM Studio",
+                     "description":  "Download and chat with AI models offline.",
+                     "description_es":  "Descarga modelos de IA y chatea con ellos sin conexión.",
+                     "site":  "lmstudio.ai",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://lmstudio.ai/download/latest/win32/x64"
+                              ],
+                     "args":  "/S",
+                     "detect":  "LM Studio"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Cocodrilitos",
+                     "description":  "The dancing crocodiles video. Every dev needs some fun.",
+                     "description_es":  "El video de los cocodrilitos bailando. Todo dev necesita diversión.",
+                     "site":  "github.com/kikerayo/rebirth7-updates",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://raw.githubusercontent.com/kikerayo/rebirth7-updates/main/files/Cocodrilitos.exe"
+                              ],
+                     "args":  "/S",
+                     "detect":  "Cocodrilitos"
+                 },
+                 {
                      "category":  "Runtimes",
                      "name":  "Visual C++ Redistributables",
                      "description":  "Needed by many games and programs (x64 and x86).",
@@ -1361,6 +2022,32 @@
                      "args":  "/silent /install",
                      "detect":  "WebView2",
                      "description_es":  "Lo necesitan muchas apps modernas."
+                 },
+                 {
+                     "category":  "Runtimes",
+                     "name":  ".NET Desktop Runtime 10",
+                     "description":  "Needed by programs made with .NET 10.",
+                     "description_es":  "Lo necesitan los programas hechos con .NET 10.",
+                     "site":  "dotnet.microsoft.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://aka.ms/dotnet/10.0/windowsdesktop-runtime-win-x64.exe"
+                              ],
+                     "args":  "/install /quiet /norestart",
+                     "detect":  "Windows Desktop Runtime - 10"
+                 },
+                 {
+                     "category":  "Runtimes",
+                     "name":  ".NET Framework 4.8.1",
+                     "description":  "Needed by many classic Windows programs.",
+                     "description_es":  "Lo necesitan muchos programas clásicos de Windows.",
+                     "site":  "dotnet.microsoft.com",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://go.microsoft.com/fwlink/?linkid=2203305"
+                              ],
+                     "args":  "/q /norestart",
+                     "detect":  ".NET Framework 4.8.1"
                  }
              ]
 }
