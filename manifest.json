@@ -197,6 +197,17 @@
                         "category":  "patch",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+                    {
+                        "id":  "R7-0027",
+                        "title":  "Gadgets reborn: Weather, Currency and Feed Headlines",
+                        "description":  "The Windows 7 Weather, Currency and Feed Headlines gadgets work again: Weather uses Open-Meteo, Currency uses free daily exchange rates (lempira included) and Feed Headlines lets you add, pick and remove feeds. They are built from the gadgets already on your PC and show up as \"(Rebirth)\" in the gadget gallery.",
+                        "url":  "patches/R7-0027.cmd",
+                        "sha256":  "6A9F3C3B9FE883F99A8D385E86376F72B5E375EB9F26402419D542B60329802F",
+                        "size":  1502,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }

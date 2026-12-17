@@ -1,0 +1,7 @@
+@echo off
+rem R7-0027 - Gadgets reborn: Weather (Open-Meteo), Currency (open.er-api.com, with the lempira) and Feed Headlines (add, pick and remove feeds). Built from this PC's own Windows 7 gadgets.
+if not exist "%ProgramW6432%\Windows Sidebar\Gadgets\Weather.Gadget" exit /b 1
+"%WINDIR%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -ExecutionPolicy Bypass -Command "$ErrorActionPreference='Stop'; [Net.ServicePointManager]::SecurityProtocol='Tls12'; $t=$env:TEMP+'\r7-0027'; New-Item -ItemType Directory -Force $t | Out-Null; function Get($u,$h,$n){ Invoke-WebRequest ('https://raw.githubusercontent.com/kikerayo/rebirth7-updates/main/'+$u) -OutFile ($t+'\'+$n) -UseBasicParsing; if ((Get-FileHash ($t+'\'+$n) -Algorithm SHA256).Hash -ne $h) { throw 'hash mismatch' } }; Get 'files/rebirthrates-0027.js' 'F4B61B60D3E59BFC392ABCB668F0321DD6D708534421D3B5C0405D5DCF819CB6' 'rebirthrates.js'; Get 'files/openmeteo-0027.js' '9D932A811FF5D7E9F6D89FB60995D7F82AC95BF221B894B2171A56DD698FE8E7' 'openmeteo.js'; Get 'files/rebirthfeeds-0027.js' '765FD255684C1553E3F8ED81A4BD55F9AEF51E09CAB1D9AA8255A972025BF8EB' 'rebirthfeeds.js'; Get 'files/make-gadgets-0027.ps1' '16D383C190B69BA6AD300AED41232AA5272CCA576CFFE45C56BB6401D5BC181B' 'make-gadgets.ps1'; Get 'files/rebirthfeeds-settings-0027.js' '3FD6062917BA7BC6FD91B5FA79FEA34E0E34EE60BA34D1F1C41FBAFB11F550BA' 'rebirthfeeds-settings.js'; & ($t+'\make-gadgets.ps1') -Js $t"
+if errorlevel 1 exit /b 1
+rd /s /q "%TEMP%\r7-0027" >nul 2>&1
+exit /b 0
