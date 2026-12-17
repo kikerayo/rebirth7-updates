@@ -362,6 +362,17 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+                    {
+                        "id":  "R7-0042",
+                        "title":  "Windows 7 Beta accessories (Rebirthed)",
+                        "description":  "Remakes of Paint, Calculator, Sticky Notes and Snipping Tool as they looked in Windows 7 build 7000. They show up in the Start menu while Windows 7 Beta mode (Rebirth Settings) is on. Not Microsoft's originals.",
+                        "url":  "patches/R7-0042.cmd",
+                        "sha256":  "F42A4C0699A26A0CAD0EC5D93A962983375995A59D91D3C04459D4B83F97DF2E",
+                        "size":  1693,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-17"
                     }
                 ]
 }
