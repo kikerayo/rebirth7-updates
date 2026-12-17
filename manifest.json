@@ -252,6 +252,17 @@
                         "category":  "important",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+    {
+                        "id":  "R7-0032",
+                        "title":  "Internet ReExplorer 0.3: ready for every day",
+                        "description":  "Bring your favorites, history and passwords from Helium, Chrome, Edge, Brave, Opera or any Chromium browser (Tools > Import). ReExplorer now remembers and fills in your passwords, encrypted with your Windows account. Strong ad blocking with EasyList and EasyPrivacy. Experimental: load unpacked Chrome extensions.",
+                        "url":  "patches/R7-0032.cmd",
+                        "sha256":  "BD4B51B506BB2E8063C47B32D118C59CFF6058877B51105B7B11BAFD58C1A691",
+                        "size":  1211,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }

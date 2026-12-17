@@ -1,10 +1,10 @@
 {
-    "updated":  "2026-12-16",
+    "updated":  "2026-12-17",
     "bundle":  {
                    "file":  "rups/Rebirth7-all-updates.ruup",
-                   "size":  4886520,
-                   "sha256":  "162A47C92D8C8CDE51966E2D7180B44E266CE5BDB4F6772B70CB3B60963B54D1",
-                   "count":  23
+                   "size":  5191130,
+                   "sha256":  "036D63189B7117A21C108D7B950C0DC075ED37231FB831449E7AD4B568FB3965",
+                   "count":  24
                },
     "items":  [
                   {
@@ -16,7 +16,7 @@
                       "released":  "2026-12-15",
                       "file":  "rups/R7-0008.rup",
                       "size":  2555,
-                      "sha256":  "51F31582C52098C9589EFB73AFDDD78EC69427C6BD358D0A1B133AE0DF24167C",
+                      "sha256":  "D52705C2EAACE562F47730F91F37CC9E704AF9662293A4F7A381EF87B7F17A1C",
                       "title_es":  "Arreglo de la pantalla negra (Explorer Guard)",
                       "description_es":  "Arregla la pantalla negra después de iniciar sesión: Rebirth 7 ahora detecta cuando el Explorador de Windows se queda trabado y lo reinicia solo."
                   },
@@ -29,7 +29,7 @@
                       "released":  "2026-12-15",
                       "file":  "rups/R7-0009.rup",
                       "size":  1041,
-                      "sha256":  "085A3B379D5D3C991E7B7839C2C9451B73CE40DD5F52F0624BA594FD71726B52",
+                      "sha256":  "13F1E84CA06D1076670E1D4A7ED7B3786011B28A1846541CF614077F3A5BAA62",
                       "title_es":  "Quitar Explorer Guard",
                       "description_es":  "Apaga el Explorer Guard del R7-0008. Podía cerrar el Explorador de Windows mientras todavía arrancaba y dejar la pantalla negra. Ahora Rebirth 7 deja que Windows inicie el Explorador una sola vez, como Classic 7."
                   },
@@ -42,7 +42,7 @@
                       "released":  "2026-12-15",
                       "file":  "rups/R7-0010.rup",
                       "size":  67587,
-                      "sha256":  "7D537D977F50443CC402554A0AA5A0D5F8E5B56894993206702580B6A5179311",
+                      "sha256":  "B6A2E68C1D261A3B755DF16D96C5D16D493B502AF67BCB6F156C064BF8990187",
                       "title_es":  "Avisos de Rebirth Update",
                       "description_es":  "Rebirth Update ahora puede mostrar avisos del equipo de Rebirth 7, por ejemplo cuando sale una ISO nueva de Rebirth 7."
                   },
@@ -55,7 +55,7 @@
                       "released":  "2026-12-15",
                       "file":  "rups/R7-0011.rup",
                       "size":  1038,
-                      "sha256":  "A0D1D76311A9FB49B984F4A01411068300BD49AD23FBF8882A8FADDB845BE98A",
+                      "sha256":  "2CCC8BDBD895A9728FE79EA227771BE18053A741521B0F00FB863F151798E731",
                       "title_es":  "Quitar el acceso directo roto de Edge",
                       "description_es":  "Quita el acceso directo de \"Microsoft Edge\" que muestra \"Clase no registrada\" y evita que Edge se configure al iniciar sesión (Edge no forma parte de Rebirth 7)."
                   },
@@ -68,7 +68,7 @@
                       "released":  "2026-12-15",
                       "file":  "rups/R7-0013.rup",
                       "size":  70695,
-                      "sha256":  "7E6A6A88C54DA695FD8EF037A8ABD7F0439E532F191997465984F523442B3B41",
+                      "sha256":  "4F1646C87D05AED245C65D10E44CF2710753A3BFB32A96362754B14C015CE05D",
                       "title_es":  "Paquetes de actualización de Rebirth 7 (.rup)",
                       "description_es":  "Rebirth Update ahora puede instalar paquetes .rup, la versión de Rebirth 7 de los archivos .msu de Windows. Haz doble clic en un .rup para instalarlo, incluso sin internet."
                   },
@@ -81,7 +81,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0014.rup",
                       "size":  72838,
-                      "sha256":  "080B101100EDF1030973080B302EB71B71DD7845976E424FEF33234762D6BC5D",
+                      "sha256":  "DD51FBEA5C1ABCCE4528E69C507DB881E0CFEA89392ECA63E20AD35A3B1D1694",
                       "title_es":  "Paquetes múltiples de Rebirth 7 (.ruup)",
                       "description_es":  "Rebirth Update ahora puede instalar paquetes .ruup: un archivo con hasta 50 actualizaciones dentro, que se instalan en orden. Se salta las que ya tienes."
                   },
@@ -94,7 +94,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0015.rup",
                       "size":  1243514,
-                      "sha256":  "ABFC10A23EF86B1DA73276AC2A06D002395963B36D5E763442ABF3DA85B26C88",
+                      "sha256":  "A4113B87C7EC68B94CD4AB136F7063C8A4D2B1EEADA51E0FE80912D666DB803D",
                       "title_es":  "Panel de emojis Aero (Win + .)",
                       "description_es":  "Win + . (o Win + ;) vuelve a abrir un panel de emojis. El Explorador 7 no maneja ese atajo, así que Rebirth 7 trae su propio panel de emojis estilo Aero."
                   },
@@ -107,7 +107,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0016.rup",
                       "size":  56277,
-                      "sha256":  "B52D396840C8F19C88CCD6CD317C08723BF0AAFCC9E55C20A93B370CC3209EF7",
+                      "sha256":  "574428419F384EF5C057FD20E16C35E7769C29431634D69FA637E1366256DBEC",
                       "title_es":  "Quick Things: panel de emojis y apps de la Tienda",
                       "description_es":  "Quick Things tiene una sección nueva de Extras: activa el panel de emojis Aero (Win + .) y las apps de la Tienda (UWP) con un clic."
                   },
@@ -120,7 +120,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0017.rup",
                       "size":  72737,
-                      "sha256":  "37595291F9F12D73E38C454EDDF258347E760C1336C02BAC6F5E61422CF4365E",
+                      "sha256":  "3CD3865D7FD9496F9E2B15F48EE81E58CBF55532215A00231635DB46F9F68288",
                       "title_es":  "Quick Things 2.0",
                       "description_es":  "Quick Things ahora es una tienda de apps: 36 apps gratis con sus iconos (KatLauncher, Discord, Firefox, VLC, OBS...), 18 ajustes que se pueden deshacer, buscador y la música del Post Setup."
                   },
@@ -133,7 +133,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0018.rup",
                       "size":  247474,
-                      "sha256":  "558E38DB0AC2835BBB1BABAC8D62A96A83D00111DA664C810B63B90467567FD2",
+                      "sha256":  "BDB34B341A9CE793FFBEA7819C27692CEA8DCE3F417D34CE80FD539991F86ED7",
                       "title_es":  "Descargas en Internet ReExplorer",
                       "description_es":  "Internet ReExplorer ahora puede descargar archivos al estilo de Internet Explorer 8: la ventana de Descarga de archivos (Abrir, Guardar o Guardar como) y Ver descargas (Ctrl+J) con progreso."
                   },
@@ -146,7 +146,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0019.rup",
                       "size":  72896,
-                      "sha256":  "D395637FEE93A167D7D34284AD7B49A727D2A8568D9D7BCEFF8F4D160F352B42",
+                      "sha256":  "1B5A72E15357C5FB298158B93E58C61FC66F48E7B287F420524DFF8A2FEA7616",
                       "title_es":  "Quick Things: arreglo de Discord",
                       "description_es":  "Cuando Quick Things instala Discord, ahora se abre con tu usuario en vez de como administrador, así que ya no sale el error \"InconsistentInstallerState\". También crea sus accesos directos en el escritorio y el menú Inicio."
                   },
@@ -159,7 +159,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0020.rup",
                       "size":  77862,
-                      "sha256":  "8907E9C8908C8561C63529BE1340B3F7F18AFEA367CA1BDA0A40EA36A933C680",
+                      "sha256":  "36911E07497D9F8C52444026556786C360BA49D381196AC511E5EC19E934E570",
                       "title_es":  "Quick Things: 63 apps y catálogo en línea",
                       "description_es":  "Quick Things ahora tiene 63 apps (Opera, Zen, GIMP, Shotcut, Zoom, Bitwarden, Java 21 y más). La lista de apps viene de internet, así que las apps nuevas y los enlaces arreglados llegan sin actualizar."
                   },
@@ -172,7 +172,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0021.rup",
                       "size":  88319,
-                      "sha256":  "EDAEBFC0AFE1B14C1126FDF91A1127E8CBCBB88FB8CAE3C509E0C1EE09CEA76D",
+                      "sha256":  "17F5C3488088D5DBB7D64B3DA0B3499E5C05DBBB26BEA7144B8A63E13E16ABF9",
                       "title_es":  "Quick Things: teclados, fondos y temas",
                       "description_es":  "Añade tres páginas a Quick Things: Teclado (añade teclado español, latinoamericano, inglés y 19 más), Fondos (fondos Aero de Rebirth 7, la imagen del día de Bing y búsqueda en Wallhaven) y Temas (un fondo con el color del cristal Aero a juego)."
                   },
@@ -185,7 +185,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0022.rup",
                       "size":  18596,
-                      "sha256":  "E39EF70326858C997EB5D81FE230CF79FE6764C96033F146CEA6433C8A9F6A94",
+                      "sha256":  "44E811D438D28C538E8CA5370635DBBA1831ACAC6D6B8E18935817B68AD264A1",
                       "title_es":  "Configuración de Rebirth 7",
                       "description_es":  "Añade Rebirth 7 Settings al Panel de control y al menú Inicio: un solo lugar para el idioma (inglés, español y alien), el aspecto, las actualizaciones, los teclados, las apps y los créditos. Puede que haya un amiguito escondido en una esquina."
                   },
@@ -198,7 +198,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0023.rup",
                       "size":  1658432,
-                      "sha256":  "053A51D7ABDA9262A4573DEBF191492062D81592D681391A13D635414DA5CDDD",
+                      "sha256":  "5B45401D80DE1D789CA689ED88588F8219069551E9320FDA948144DBE6877CDA",
                       "title_es":  "Idiomas de Rebirth 7 en todos los programas (R7-0023)",
                       "description_es":  "Quick Things, Rebirth Update, Internet ReExplorer y el panel de emojis ahora siguen el idioma que elijas en Rebirth 7 Settings: inglés, español o alien."
                   },
@@ -211,7 +211,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0024.rup",
                       "size":  76482,
-                      "sha256":  "F5600E2459958A4406D26053CF8E9F7C256529D6FC99CD1E1656C60A4F3867BF",
+                      "sha256":  "00FE1F13425D251FF90587814F732A8B8F82A987912E59E09A6B49E4E496EB19",
                       "title_es":  "Rebirth Update vuelve a abrir paquetes .ruup (R7-0024)",
                       "description_es":  "Al R7-0023 le faltó por error el soporte de paquetes .ruup. Este parche lo devuelve, ahora también en tu idioma."
                   },
@@ -224,7 +224,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0025.rup",
                       "size":  99711,
-                      "sha256":  "C8153F6F66C81A2E688B04142A089E63EDED9083BCCE195B0CAF544E42BBCE9E",
+                      "sha256":  "F7B7E60683E831C7E78B7E52CA38BC8114DA41E80475A809D6A84BC0FB423E9A",
                       "title_es":  "Quick Things: actualizaciones de apps",
                       "description_es":  "Quick Things tiene una página de Actualizaciones: busca qué apps tuyas tienen una versión nueva, las pone en Pendientes y las actualiza una a una o todas a la vez."
                   },
@@ -237,7 +237,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0026.rup",
                       "size":  390556,
-                      "sha256":  "F3A8928DF95162461FF169DF13DF8811A617D80BD3323B6004C469C7199210A3",
+                      "sha256":  "DE57F1482939EEF57D67C3C94098FF3B9529078EC8AA74C2F706970BB20CDA82",
                       "title_es":  "Quick Things: 68 apps más + Internet ReExplorer 0.2",
                       "description_es":  "Quick Things instala apps portables (.zip, .7z) y de tipo Tienda (.msix), avisa antes de herramientas que pueden romper cosas y su catálogo sube a 234 apps, con KatGPT incluida. Internet ReExplorer 0.2 trae un dashboard tipo IE8 con clima, InPrivate en gris oscuro, favoritos, historial, bloqueador de anuncios, borrar elementos con animación, 12 buscadores, ventana flotante, límite de recursos, modo oscuro experimental, vista de lectura, capturas y un asistente de IA opcional que está apagado hasta que tú lo enciendas."
                   },
@@ -250,7 +250,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0027.rup",
                       "size":  10655,
-                      "sha256":  "0A40008C04C9FEB1B856803C7B51B990E1E300D926849879F5916919E20AF02E",
+                      "sha256":  "C69F1AB70F6EDA9720B02864DA22940DF8F6A316FB471E3E598E9EA7259CFCF0",
                       "title_es":  "Gadgets renacidos: Clima, Divisas y Titulares de noticias",
                       "description_es":  "Los gadgets de Clima, Divisas y Titulares de noticias de Windows 7 vuelven a funcionar: el Clima usa Open-Meteo, Divisas usa tasas de cambio gratis actualizadas cada día (con el lempira) y Titulares te deja agregar, elegir y quitar feeds. Se crean a partir de los gadgets que ya tienes en tu PC y aparecen como \"(Rebirth)\" en la galería de gadgets."
                   },
@@ -263,7 +263,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0028.rup",
                       "size":  156997,
-                      "sha256":  "FB1D72ECE4DF9466D01FCB796E398AD6DEF817103B72DF4454719FC6D73DDB25",
+                      "sha256":  "55BEA5357CEB0681627D8D4EBC8BE5F18B879001C956B394EA6DA348024E031A",
                       "title_es":  "Detalles de apps en Quick Things + gadgets de Rebirth Update y Quick Things",
                       "description_es":  "Haz clic en cualquier app de Quick Things para ver todo sobre ella: qué es, de dónde se descarga y cómo se instala. Páginas nuevas: Recientes, Populares y Más usadas (lo cuenta Windows en tu PC; no se envía nada). Dos gadgets nuevos: Rebirth Update te avisa cuando hay actualizaciones nuevas, y Quick Things te enseña una app del día."
                   },
@@ -276,7 +276,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0029.rup",
                       "size":  50554,
-                      "sha256":  "942C1537FA351D8D44B32C5F9A7C253FCECA9C242EB2D81A94C4CAC27BAD768A",
+                      "sha256":  "EABB69A0BBC829F89158CF3593575808CF919BBFF114D491BAEBD868061C80A7",
                       "title_es":  "Gadget Mini Panel + gadgets de Rebirth más bonitos",
                       "description_es":  "Nuevo gadget Mini Panel: apaga, reinicia, suspende, bloquea o cierra sesión en un clic, además del Administrador de tareas y el Panel de control (apagar, reiniciar y cerrar sesión piden dos clics). Los gadgets de Rebirth Update y Quick Things se ven más limpios, al estilo de Windows 7, y con el icono arreglado."
                   },
@@ -289,7 +289,7 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0030.rup",
                       "size":  238004,
-                      "sha256":  "69136EC6915E0EB3F7D38C58E240390D848B26FD5EC3B896B40A2C02B85B4EED",
+                      "sha256":  "E019DF90AE51314D11665E4C7556B17B2AA706B96E0839D6C6A5FB0E6A9F0414",
                       "title_es":  "ReDefender + dependencias para juegos en Quick Things",
                       "description_es":  "ReDefender es un antivirus ligero para Rebirth 7: solo analiza cuando tú quieres (rápido, completo, personalizado o con clic derecho \u003e Analizar con ReDefender), con prioridad baja, y nunca corre en segundo plano. Nunca toca Rebirth 7, Classic 7 ni Windhawk. El primer análisis descarga su motor (ClamAV) y las definiciones de virus. Quick Things ya puede instalar todo lo que necesitan los juegos en un clic."
                   },
@@ -302,9 +302,22 @@
                       "released":  "2026-12-16",
                       "file":  "rups/R7-0031.rup",
                       "size":  108236,
-                      "sha256":  "06562066AF28194CF55E2456110CB66953C94122DDED2F26427B9C2C37333925",
+                      "sha256":  "3A8B7965C65D7AAE21DF54CDCAEFC4831500BA9059FF873B472983FEC6D46282",
                       "title_es":  "Quick Things: arreglo de apps confundidas con otras",
                       "description_es":  "Quick Things ya no confunde una app instalada con otra cuyo nombre está dentro (por ejemplo, KatLauncher salía como ATLauncher y ofrecía actualizarla)."
+                  },
+                  {
+                      "id":  "R7-0032",
+                      "title":  "Internet ReExplorer 0.3: ready for every day",
+                      "description":  "Bring your favorites, history and passwords from Helium, Chrome, Edge, Brave, Opera or any Chromium browser (Tools \u003e Import). ReExplorer now remembers and fills in your passwords, encrypted with your Windows account. Strong ad blocking with EasyList and EasyPrivacy. Experimental: load unpacked Chrome extensions.",
+                      "category":  "optional",
+                      "restart":  false,
+                      "released":  "2026-12-16",
+                      "file":  "rups/R7-0032.rup",
+                      "size":  304439,
+                      "sha256":  "EC08BBC54B0B89BDDDF3F3B2A1B89E3D969E26DF182A69B5C5355C1886FB204C",
+                      "title_es":  "Internet ReExplorer 0.3: listo para el día a día",
+                      "description_es":  "Trae tus favoritos, historial y contraseñas de Helium, Chrome, Edge, Brave, Opera o cualquier navegador Chromium (Herramientas \u003e Importar). ReExplorer ahora recuerda y rellena tus contraseñas, cifradas con tu cuenta de Windows. Bloqueo fuerte de anuncios con EasyList y EasyPrivacy. Experimental: carga extensiones de Chrome descomprimidas."
                   }
               ]
 }
