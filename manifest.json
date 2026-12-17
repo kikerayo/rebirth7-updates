@@ -186,6 +186,17 @@
                         "category":  "patch",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+                    {
+                        "id":  "R7-0026",
+                        "title":  "Quick Things: 68 more apps + Internet ReExplorer 0.2",
+                        "description":  "Quick Things can now install portable apps (.zip, .7z) and Store-style apps (.msix), shows a warning before tools that can break things, and its catalog grows to 234 apps, KatGPT included. Internet ReExplorer 0.2 brings an IE8-style dashboard with weather, a dark gray InPrivate, favorites, history, an ad blocker, erasing page elements with an animation, 12 search engines, a floating window, resource limits, an experimental dark mode, reading view, screenshots and an optional AI assistant that is off until you turn it on.",
+                        "url":  "patches/R7-0026.cmd",
+                        "sha256":  "6DBB778122078D63D718BA16D07F0C7362A3F11A0622B0B86DEB154761E16B7E",
+                        "size":  1834,
+                        "category":  "patch",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }

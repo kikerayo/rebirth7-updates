@@ -710,11 +710,11 @@
                      "site":  "slack.com",
                      "kind":  "url",
                      "urls":  [
-                                  "https://slack.com/ssb/download-win64-msi"
+                                  "https://slack.com/ssb/download-win64"
                               ],
                      "detect":  "Slack",
-                     "msi":  true,
-                     "description_es":  "Chat para equipos y comunidades."
+                     "description_es":  "Chat para equipos y comunidades.",
+                     "args":  "-s"
                  },
                  {
                      "category":  "Communication",
@@ -2048,6 +2048,843 @@
                               ],
                      "args":  "/q /norestart",
                      "detect":  ".NET Framework 4.8.1"
+                 },
+                 {
+                     "category":  "Browsers",
+                     "name":  "Tor Browser",
+                     "description":  "Browse privately through the Tor network.",
+                     "site":  "torproject.org",
+                     "kind":  "scrape",
+                     "page":  "https://aus1.torproject.org/torbrowser/update_3/release/downloads.json",
+                     "pattern":  "https://dist\\.torproject\\.org/torbrowser/[\\d.]+/tor-browser-windows-x86_64-portable-[\\d.]+\\.exe",
+                     "detect":  "Tor Browser",
+                     "description_es":  "Navega en privado a través de la red Tor.",
+                     "args":  "/S /D=C:\\Program Files\\Tor Browser"
+                 },
+                 {
+                     "category":  "Browsers",
+                     "name":  "LibreWolf",
+                     "description":  "Firefox with privacy settings turned on.",
+                     "site":  "librewolf.net",
+                     "kind":  "scrape",
+                     "page":  "https://gitlab.com/api/v4/projects/44042130/releases",
+                     "pattern":  "https://gitlab\\.com/api/v4/projects/44042130/packages/generic/librewolf/[\\d.-]+/librewolf-[\\d.-]+-windows-x86_64-setup\\.exe",
+                     "detect":  "LibreWolf",
+                     "description_es":  "Firefox con la privacidad activada."
+                 },
+                 {
+                     "category":  "Browsers",
+                     "name":  "Waterfox",
+                     "description":  "Fast, private browser based on Firefox.",
+                     "site":  "waterfox.net",
+                     "kind":  "scrape",
+                     "page":  "https://www.waterfox.net/download/",
+                     "pattern":  "https://cdn\\.waterfox\\.com/waterfox/releases/[\\d.]+/WINNT_x86_64/Waterfox%20Setup%20[\\d.]+\\.exe",
+                     "detect":  "Waterfox",
+                     "description_es":  "Navegador rápido y privado basado en Firefox."
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "Spotify",
+                     "description":  "Música y podcasts.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.scdn.co/SpotifyFullSetup.exe"
+                              ],
+                     "detect":  "Music and podcasts.",
+                     "description_es":  {
+                                            "site":  "spotify.com"
+                                        }
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "foobar2000",
+                     "description":  "Light, powerful music player.",
+                     "site":  "foobar2000.org",
+                     "kind":  "scrape",
+                     "page":  "https://www.foobar2000.org/download",
+                     "pattern":  "/downloads/foobar2000-x64_v[\\d.]+\\.exe",
+                     "prefix":  "https://www.foobar2000.org",
+                     "detect":  "foobar2000",
+                     "description_es":  "Reproductor de música ligero y potente."
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "Kdenlive",
+                     "description":  "Free video editor.",
+                     "site":  "kdenlive.org",
+                     "kind":  "scrape",
+                     "page":  "https://kdenlive.org/download/",
+                     "pattern":  "https://download\\.kde\\.org/stable/kdenlive/[\\d.]+/windows/kdenlive-[\\d.]+(_standalone)?\\.exe",
+                     "detect":  "Kdenlive",
+                     "description_es":  "Editor de video gratis."
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "Blender",
+                     "description":  "3D modeling, animation and video editing.",
+                     "site":  "blender.org",
+                     "kind":  "scrape",
+                     "page":  "https://download.blender.org/release/",
+                     "pattern":  "(Blender\\d+\\.\\d+)/(?![\\s\\S]*Blender\\d+\\.\\d+/)",
+                     "detect":  "Blender",
+                     "msi":  true,
+                     "description_es":  "Modelado 3D, animación y edición de video.",
+                     "template":  "https://download.blender.org/release/{1}/{0}",
+                     "page2":  "https://download.blender.org/release/{0}/",
+                     "pattern2":  "blender-[\\d.]+-windows-x64\\.msi(?![\\s\\S]*blender-[\\d.]+-windows-x64\\.msi)"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "Paint.NET",
+                     "description":  "Easy, fast photo editor.",
+                     "site":  "getpaint.net",
+                     "kind":  "github",
+                     "repo":  "paintdotnet/release",
+                     "pattern":  "paint\\.net\\.[\\d.]+\\.winmsi\\.x64\\.zip$",
+                     "detect":  "paint.net",
+                     "description_es":  "Editor de fotos fácil y rápido.",
+                     "inner":  "\\.msi$"
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "XnView MP",
+                     "description":  "Visor y conversor de fotos.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.xnview.com/XnViewMP-win-x64.exe"
+                              ],
+                     "detect":  "Photo viewer and converter.",
+                     "description_es":  {
+                                            "site":  "xnview.com"
+                                        }
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "MKVToolNix",
+                     "description":  "Edit MKV video files.",
+                     "site":  "mkvtoolnix.download",
+                     "kind":  "scrape",
+                     "page":  "https://mkvtoolnix.download/latest-release.xml",
+                     "pattern":  "\u003cversion\u003e([\\d.]+)",
+                     "detect":  "MKVToolNix",
+                     "description_es":  "Edita archivos de video MKV.",
+                     "template":  "https://mkvtoolnix.download/windows/releases/{0}/mkvtoolnix-64-bit-{0}-setup.exe"
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "RetroArch",
+                     "description":  "Todas las consolas retro en una app.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://buildbot.libretro.com/stable/1.21.0/windows/x86_64/RetroArch-Win64-setup.exe"
+                              ],
+                     "detect":  "All retro consoles in one app.",
+                     "description_es":  {
+                                            "site":  "retroarch.com"
+                                        }
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "DuckStation",
+                     "description":  "PlayStation 1 emulator.",
+                     "site":  "duckstation.org",
+                     "kind":  "github",
+                     "repo":  "stenzek/duckstation",
+                     "pattern":  "duckstation-windows-x64-release\\.zip$",
+                     "detect":  "DuckStation",
+                     "portable":  "duckstation-qt-x64-ReleaseLTCG.exe",
+                     "description_es":  "Emulador de PlayStation 1."
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "Cemu",
+                     "description":  "Wii U emulator.",
+                     "site":  "cemu.info",
+                     "kind":  "github",
+                     "repo":  "cemu-project/Cemu",
+                     "pattern":  "cemu-[\\d.]+-windows-x64\\.zip$",
+                     "detect":  "Cemu",
+                     "portable":  "Cemu.exe",
+                     "description_es":  "Emulador de Wii U."
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "melonDS",
+                     "description":  "Nintendo DS emulator.",
+                     "site":  "melonds.kuribo64.net",
+                     "kind":  "github",
+                     "repo":  "melonDS-emu/melonDS",
+                     "pattern":  "melonDS-[\\d.]+-windows-x86_64\\.zip$",
+                     "detect":  "melonDS",
+                     "portable":  "melonDS.exe",
+                     "description_es":  "Emulador de Nintendo DS."
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "mGBA",
+                     "description":  "Game Boy Advance emulator.",
+                     "site":  "mgba.io",
+                     "kind":  "github",
+                     "repo":  "mgba-emu/mgba",
+                     "pattern":  "mGBA-[\\d.]+-win64-installer\\.exe$",
+                     "detect":  "mGBA",
+                     "description_es":  "Emulador de Game Boy Advance."
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "Xenia",
+                     "description":  "Xbox 360 emulator.",
+                     "site":  "xenia.jp",
+                     "kind":  "github",
+                     "repo":  "xenia-canary/xenia-canary-releases",
+                     "pattern":  "xenia_canary_windows_?\\.zip$",
+                     "detect":  "Xenia",
+                     "portable":  "xenia_canary.exe",
+                     "description_es":  "Emulador de Xbox 360."
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "GOG Galaxy",
+                     "description":  "Tienda GOG y launcher de todos tus juegos.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://webinstallers.gog-statics.com/download/GOG_Galaxy_2.0.exe"
+                              ],
+                     "detect":  "GOG store and launcher for all your games.",
+                     "description_es":  {
+                                            "site":  "gog.com"
+                                        }
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "Battle.net",
+                     "description":  "Launcher de juegos de Blizzard.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://downloader.battle.net/download/getInstaller?os=win\u0026installer=Battle.net-Setup.exe"
+                              ],
+                     "detect":  "Blizzard games launcher.",
+                     "description_es":  {
+                                            "site":  "battle.net"
+                                        }
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "itch",
+                     "description":  "Tienda y launcher de juegos indie.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://itch.io/app/download?platform=windows"
+                              ],
+                     "detect":  "Indie games store and launcher.",
+                     "description_es":  {
+                                            "site":  "itch.io"
+                                        }
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Viber",
+                     "description":  "Llamadas y mensajes gratis.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.cdn.viber.com/desktop/windows/ViberSetup.exe"
+                              ],
+                     "detect":  "Free calls and messages.",
+                     "description_es":  {
+                                            "site":  "viber.com"
+                                        }
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "TeamSpeak",
+                     "description":  "Voice chat for gamers.",
+                     "site":  "teamspeak.com",
+                     "kind":  "scrape",
+                     "page":  "https://teamspeak.com/en/downloads/",
+                     "pattern":  "https://files\\.teamspeak-services\\.com/releases/client/[\\d.]+/TeamSpeak3-Client-win64-[\\d.]+\\.exe",
+                     "detect":  "TeamSpeak",
+                     "description_es":  "Chat de voz para gamers."
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Revolt",
+                     "description":  "Open chat app, like Discord.",
+                     "site":  "revolt.chat",
+                     "kind":  "github",
+                     "repo":  "revoltchat/desktop",
+                     "pattern":  "Revolt-Setup-[\\d.]+\\.exe$",
+                     "detect":  "Revolt",
+                     "description_es":  "App de chat abierta, como Discord."
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Webex",
+                     "description":  "Reuniones por video de Cisco.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://binaries.webex.com/WebexTeamsDesktop-Windows-Gold/Webex.msi"
+                              ],
+                     "detect":  "Video meetings from Cisco.",
+                     "description_es":  {
+                                            "site":  "webex.com",
+                                            "msi":  true
+                                        }
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Notion",
+                     "description":  "Notas, documentos y tareas en un solo lugar.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://www.notion.so/desktop/windows/download"
+                              ],
+                     "detect":  "Notes, docs and tasks in one place.",
+                     "description_es":  {
+                                            "site":  "notion.so"
+                                        }
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Simplenote",
+                     "description":  "Simple notes that sync.",
+                     "site":  "simplenote.com",
+                     "kind":  "github",
+                     "repo":  "Automattic/simplenote-electron",
+                     "pattern":  "Simplenote-win-[\\d.]+-x64\\.exe$",
+                     "detect":  "Simplenote",
+                     "description_es":  "Notas simples que se sincronizan."
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Foxit PDF Reader",
+                     "description":  "Lector de PDF rápido.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://www.foxit.com/downloads/latest.html?product=Foxit-Reader\u0026platform=Windows\u0026package_type=exe\u0026language=English"
+                              ],
+                     "detect":  "Fast PDF reader.",
+                     "description_es":  {
+                                            "site":  "foxit.com"
+                                        }
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "PDF24 Creator",
+                     "description":  "Todo para PDF: unir, comprimir, convertir.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.pdf24.org/pdf24-creator.msi"
+                              ],
+                     "detect":  "Everything for PDFs: join, compress, convert.",
+                     "description_es":  {
+                                            "site":  "pdf24.org",
+                                            "msi":  true
+                                        }
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "LyX",
+                     "description":  "Write documents with LaTeX, easily.",
+                     "site":  "lyx.org",
+                     "kind":  "scrape",
+                     "page":  "https://www.lyx.org/Download",
+                     "pattern":  "https://[^\"\u0027\\s]+/LyX-\\d+-Installer-\\d+-x64\\.exe",
+                     "detect":  "LyX",
+                     "description_es":  "Escribe documentos con LaTeX, fácil."
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Revo Uninstaller",
+                     "description":  "Quita apps y sus restos.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.revouninstaller.com/download/revosetup.exe"
+                              ],
+                     "detect":  "Removes apps and their leftovers.",
+                     "description_es":  {
+                                            "site":  "revouninstaller.com"
+                                        }
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "CPU-Z",
+                     "description":  "Shows your processor, RAM and motherboard.",
+                     "site":  "cpuid.com",
+                     "kind":  "scrape",
+                     "page":  "https://www.cpuid.com/softwares/cpu-z.html",
+                     "pattern":  "/downloads/cpu-z/(cpu-z_[\\d.]+-en\\.exe)",
+                     "detect":  "CPU-Z",
+                     "description_es":  "Muestra tu procesador, RAM y placa base.",
+                     "template":  "https://download.cpuid.com/cpu-z/{0}"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "HWMonitor",
+                     "description":  "Temperatures, voltages and fans.",
+                     "site":  "cpuid.com",
+                     "kind":  "scrape",
+                     "page":  "https://www.cpuid.com/softwares/hwmonitor.html",
+                     "pattern":  "/downloads/hwmonitor/(hwmonitor_[\\d.]+\\.exe)",
+                     "detect":  "HWMonitor",
+                     "description_es":  "Temperaturas, voltajes y ventiladores.",
+                     "template":  "https://download.cpuid.com/hwmonitor/{0}"
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Rufus",
+                     "description":  "Makes bootable USB drives.",
+                     "site":  "rufus.ie",
+                     "kind":  "github",
+                     "repo":  "pbatard/rufus",
+                     "pattern":  "rufus-[\\d.]+\\.exe$",
+                     "detect":  "Rufus",
+                     "portable":  "rufus.exe",
+                     "warning":  "This tool can erase whole drives and USB sticks.",
+                     "warning_es":  "Esta herramienta puede borrar discos y USB enteros.",
+                     "description_es":  "Crea USB de arranque."
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Ventoy",
+                     "description":  "Boot many ISOs from one USB drive.",
+                     "site":  "ventoy.net",
+                     "kind":  "github",
+                     "repo":  "ventoy/Ventoy",
+                     "pattern":  "ventoy-[\\d.]+-windows\\.zip$",
+                     "detect":  "Ventoy",
+                     "portable":  "Ventoy2Disk.exe",
+                     "warning":  "This tool can erase whole drives and USB sticks.",
+                     "warning_es":  "Esta herramienta puede borrar discos y USB enteros.",
+                     "description_es":  "Arranca muchas ISO desde un solo USB."
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Recuva",
+                     "description":  "Recupera archivos que borraste.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.ccleaner.com/rcsetup.exe"
+                              ],
+                     "detect":  "Gets back files you deleted.",
+                     "description_es":  {
+                                            "site":  "ccleaner.com/recuva"
+                                        }
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Process Explorer",
+                     "description":  "Un Administrador de tareas mucho más potente.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.sysinternals.com/files/ProcessExplorer.zip"
+                              ],
+                     "detect":  "A much more powerful Task Manager.",
+                     "description_es":  {
+                                            "portable":  "procexp64.exe",
+                                            "site":  "sysinternals.com",
+                                            "warn":  "This tool changes deep parts of Windows.",
+                                            "warnes":  "Esta herramienta cambia partes profundas de Windows."
+                                        }
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Autoruns",
+                     "description":  "Todo lo que arranca con Windows.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.sysinternals.com/files/Autoruns.zip"
+                              ],
+                     "detect":  "Everything that starts with Windows.",
+                     "description_es":  {
+                                            "portable":  "Autoruns64.exe",
+                                            "site":  "sysinternals.com",
+                                            "warn":  "Turning off the wrong startup item can leave Windows with a black screen.",
+                                            "warnes":  "Desactivar algo equivocado del inicio puede dejar Windows en pantalla negra."
+                                        }
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "NanaZip",
+                     "description":  "Modern 7-Zip.",
+                     "site":  "github.com/M2Team/NanaZip",
+                     "kind":  "github",
+                     "repo":  "M2Team/NanaZip",
+                     "pattern":  "NanaZip_[\\d.]+\\.msixbundle$",
+                     "detect":  "NanaZip",
+                     "description_es":  "7-Zip moderno."
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Files",
+                     "description":  "Explorador de archivos moderno con pestañas.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://files.community/appinstallers/Files.stable.appinstaller"
+                              ],
+                     "detect":  "Files_",
+                     "description_es":  {
+                                            "site":  "files.community"
+                                        }
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Speccy",
+                     "description":  "Resumen rápido de tu PC.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.ccleaner.com/spsetup.exe"
+                              ],
+                     "detect":  "Quick summary of your PC.",
+                     "description_es":  {
+                                            "site":  "ccleaner.com/speccy"
+                                        }
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "BleachBit",
+                     "description":  "Cleans junk files.",
+                     "site":  "bleachbit.org",
+                     "kind":  "scrape",
+                     "page":  "https://www.bleachbit.org/download/windows",
+                     "pattern":  "BleachBit-[\\d.]+-setup\\.exe",
+                     "prefix":  "https://download.bleachbit.org/",
+                     "detect":  "BleachBit",
+                     "warning":  "It deletes files for good: check what you tick.",
+                     "warning_es":  "Borra archivos para siempre: revisa lo que marcas.",
+                     "description_es":  "Limpia archivos basura."
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "TeraCopy",
+                     "description":  "Copia archivos más rápido y seguro.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://www.codesector.com/files/teracopy.exe"
+                              ],
+                     "detect":  "Copies files faster and safer.",
+                     "description_es":  {
+                                            "site":  "codesector.com"
+                                        }
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Android Studio",
+                     "description":  "Make Android apps.",
+                     "site":  "developer.android.com",
+                     "kind":  "scrape",
+                     "page":  "https://developer.android.com/studio",
+                     "pattern":  "https://edgedl\\.me\\.gvt1\\.com/android/studio/install/[\\d.]+/android-studio-[\\w-]+-windows\\.exe",
+                     "detect":  "Android Studio",
+                     "description_es":  "Crea apps de Android."
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Godot",
+                     "description":  "Free game engine.",
+                     "site":  "godotengine.org",
+                     "kind":  "github",
+                     "repo":  "godotengine/godot",
+                     "pattern":  "Godot_v[\\d.]+-stable_win64\\.exe\\.zip$",
+                     "detect":  "Godot",
+                     "portable":  "Godot_v*_win64.exe",
+                     "description_es":  "Motor de juegos gratis."
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "HeidiSQL",
+                     "description":  "Manage MySQL, MariaDB and more.",
+                     "site":  "heidisql.com",
+                     "kind":  "github",
+                     "pattern":  "HeidiSQL_[\\d.]+_Setup\\.exe$",
+                     "detect":  "HeidiSQL",
+                     "description_es":  "Administra MySQL, MariaDB y más.",
+                     "repo":  "HeidiSQL/HeidiSQL"
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Windows Terminal",
+                     "description":  "Modern terminal with tabs.",
+                     "site":  "github.com/microsoft/terminal",
+                     "kind":  "github",
+                     "repo":  "microsoft/terminal",
+                     "pattern":  "Microsoft\\.WindowsTerminal_[\\d.]+_8wekyb3d8bbwe\\.msixbundle$",
+                     "detect":  "Microsoft.WindowsTerminal",
+                     "description_es":  "Terminal moderna con pestañas."
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Sublime Text",
+                     "description":  "Fast code editor.",
+                     "site":  "sublimetext.com",
+                     "kind":  "scrape",
+                     "page":  "https://www.sublimetext.com/download_thanks?target=win-x64",
+                     "pattern":  "https://download\\.sublimetext\\.com/sublime_text_build_\\d+_x64_setup\\.exe",
+                     "detect":  "Sublime Text",
+                     "description_es":  "Editor de código rápido."
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Lazygit",
+                     "description":  "Git in a simple terminal interface.",
+                     "site":  "github.com/jesseduffield/lazygit",
+                     "kind":  "github",
+                     "repo":  "jesseduffield/lazygit",
+                     "pattern":  "(?i)lazygit_[\\d.]+_windows_x86_64\\.zip$",
+                     "detect":  "Lazygit",
+                     "portable":  "lazygit.exe",
+                     "description_es":  "Git en una interfaz de terminal sencilla."
+                 },
+                 {
+                     "category":  "Runtimes",
+                     "name":  "OpenAL",
+                     "description":  "Sonido para juegos antiguos.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://www.openal.org/downloads/oalinst.zip"
+                              ],
+                     "detect":  "Sound for older games.",
+                     "description_es":  {
+                                            "site":  "openal.org"
+                                        },
+                     "args":  "/s",
+                     "inner":  "oalinst\\.exe"
+                 },
+                 {
+                     "category":  "Runtimes",
+                     "name":  "XNA Framework 4.0",
+                     "description":  "Lo piden algunos juegos indie antiguos (como Terraria).",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.microsoft.com/download/A/C/2/AC2C903B-E6E8-42C2-9FD7-BEBAC362A930/xnafx40_redist.msi"
+                              ],
+                     "detect":  "Needed by some older indie games (like Terraria).",
+                     "description_es":  {
+                                            "site":  "microsoft.com",
+                                            "msi":  true
+                                        }
+                 },
+                 {
+                     "category":  "Runtimes",
+                     "name":  "Java 11 (Temurin)",
+                     "description":  "Java 11 for older apps and games.",
+                     "site":  "adoptium.net",
+                     "kind":  "github",
+                     "repo":  "adoptium/temurin11-binaries",
+                     "pattern":  "OpenJDK11U-jre_x64_windows_hotspot_[\\d._]+\\.msi$",
+                     "detect":  "Temurin JRE with Hotspot 11",
+                     "msi":  true,
+                     "description_es":  "Java 11 para apps y juegos antiguos."
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "MusicBrainz Picard",
+                     "description":  "Fixes the names and covers of your music.",
+                     "site":  "picard.musicbrainz.org",
+                     "kind":  "github",
+                     "repo":  "metabrainz/picard",
+                     "pattern":  "picard-setup-[\\d.]+\\.exe$",
+                     "detect":  "MusicBrainz Picard",
+                     "description_es":  "Arregla los nombres y portadas de tu música."
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Stellarium",
+                     "description":  "A planetarium on your PC.",
+                     "site":  "stellarium.org",
+                     "kind":  "github",
+                     "repo":  "Stellarium/stellarium",
+                     "pattern":  "stellarium-[\\d.]+-qt6-win64\\.exe$",
+                     "detect":  "Stellarium",
+                     "description_es":  "Un planetario en tu PC."
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Thonny",
+                     "description":  "Python editor for beginners.",
+                     "site":  "thonny.org",
+                     "kind":  "github",
+                     "repo":  "thonny/thonny",
+                     "pattern":  "thonny-[\\d.]+-x64\\.exe$",
+                     "detect":  "Thonny",
+                     "description_es":  "Editor de Python para principiantes."
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "Notepad3",
+                     "description":  "A better Notepad.",
+                     "site":  "rizonesoft.com",
+                     "kind":  "github",
+                     "repo":  "rizonesoft/Notepad3",
+                     "pattern":  "Notepad3_[\\d.]+_x64_Setup\\.exe$",
+                     "detect":  "Notepad3",
+                     "description_es":  "Un Bloc de notas mejor."
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "SuperTuxKart",
+                     "description":  "Free kart racing game.",
+                     "site":  "supertuxkart.net",
+                     "kind":  "github",
+                     "repo":  "supertuxkart/stk-code",
+                     "pattern":  "SuperTuxKart-[\\d.]+-installer-x86_64\\.exe$",
+                     "detect":  "SuperTuxKart",
+                     "description_es":  "Juego de carreras de karts gratis."
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "KiCad",
+                     "description":  "Design electronic circuit boards.",
+                     "site":  "kicad.org",
+                     "kind":  "github",
+                     "repo":  "KiCad/kicad-source-mirror",
+                     "pattern":  "kicad-[\\d.]+-x86_64\\.exe$",
+                     "detect":  "KiCad",
+                     "description_es":  "Diseña placas de circuitos."
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "LibreCAD",
+                     "description":  "2D drawing for plans, like AutoCAD.",
+                     "site":  "librecad.org",
+                     "kind":  "github",
+                     "repo":  "LibreCAD/LibreCAD",
+                     "pattern":  "LibreCAD-v[\\d.]+-win64-msvc\\.exe$",
+                     "detect":  "LibreCAD",
+                     "description_es":  "Dibujo 2D de planos, como AutoCAD."
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "SMPlayer",
+                     "description":  "Video player that remembers where you left off.",
+                     "site":  "smplayer.info",
+                     "kind":  "github",
+                     "repo":  "smplayer-dev/smplayer",
+                     "pattern":  "smplayer-[\\d.]+-x64-unsigned\\.exe$",
+                     "detect":  "SMPlayer",
+                     "description_es":  "Reproductor que recuerda dónde te quedaste."
+                 },
+                 {
+                     "category":  "Media",
+                     "name":  "LosslessCut",
+                     "description":  "Cut videos instantly, without losing quality.",
+                     "site":  "github.com/mifi/lossless-cut",
+                     "kind":  "github",
+                     "repo":  "mifi/lossless-cut",
+                     "pattern":  "LosslessCut-win-x64\\.7z$",
+                     "detect":  "LosslessCut",
+                     "portable":  "LosslessCut.exe",
+                     "description_es":  "Corta videos al instante, sin perder calidad."
+                 },
+                 {
+                     "category":  "Communication",
+                     "name":  "Chatterino",
+                     "description":  "Twitch chat, much better.",
+                     "site":  "chatterino.com",
+                     "kind":  "github",
+                     "repo":  "Chatterino/chatterino2",
+                     "pattern":  "Chatterino\\.Installer\\.exe$",
+                     "detect":  "Chatterino",
+                     "description_es":  "El chat de Twitch, mucho mejor."
+                 },
+                 {
+                     "category":  "Games",
+                     "name":  "Luanti",
+                     "description":  "Free block-building game, like Minecraft.",
+                     "site":  "luanti.org",
+                     "kind":  "github",
+                     "repo":  "luanti-org/luanti",
+                     "pattern":  "luanti-[\\d.]+-win64\\.zip$",
+                     "detect":  "Luanti",
+                     "portable":  "luanti.exe",
+                     "description_es":  "Juego de construir con bloques gratis, como Minecraft."
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "HTTPie",
+                     "description":  "Test web APIs easily.",
+                     "site":  "httpie.io",
+                     "kind":  "github",
+                     "repo":  "httpie/desktop",
+                     "pattern":  "HTTPie-Setup-[\\d.]+\\.exe$",
+                     "detect":  "HTTPie",
+                     "description_es":  "Prueba APIs web fácilmente."
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "Tabby",
+                     "description":  "Modern terminal with SSH built in.",
+                     "site":  "tabby.sh",
+                     "kind":  "github",
+                     "repo":  "Eugeny/tabby",
+                     "pattern":  "tabby-[\\d.]+-setup-x64\\.exe$",
+                     "detect":  "Tabby",
+                     "description_es":  "Terminal moderna con SSH incluido."
+                 },
+                 {
+                     "category":  "Development",
+                     "name":  "WezTerm",
+                     "description":  "Fast terminal for programmers.",
+                     "site":  "wezterm.org",
+                     "kind":  "github",
+                     "repo":  "wez/wezterm",
+                     "pattern":  "WezTerm-[\\w-]+-setup\\.exe$",
+                     "detect":  "WezTerm",
+                     "description_es":  "Terminal rápida para programadores."
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Kopia",
+                     "description":  "Encrypted backups of your files.",
+                     "site":  "kopia.io",
+                     "kind":  "github",
+                     "repo":  "kopia/kopia",
+                     "pattern":  "KopiaUI-Setup-[\\d.]+\\.exe$",
+                     "detect":  "KopiaUI",
+                     "description_es":  "Copias de seguridad cifradas de tus archivos."
+                 },
+                 {
+                     "category":  "Utilities",
+                     "name":  "Lightshot",
+                     "description":  "Captura una parte de la pantalla y compártela.",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://app.prntscr.com/build/setup-lightshot.exe"
+                              ],
+                     "detect":  "Screenshot a part of the screen and share it.",
+                     "description_es":  {
+                                            "site":  "app.prntscr.com"
+                                        }
+                 },
+                 {
+                     "category":  "Runtimes",
+                     "name":  "Visual C++ 2005-2013",
+                     "description":  "Versiones antiguas de Visual C++ que piden los juegos viejos (2005, 2010, 2013).",
+                     "kind":  "url",
+                     "urls":  [
+                                  "https://download.microsoft.com/download/8/B/4/8B42259F-5D70-43F4-AC2E-4B208FD8D66A/vcredist_x86.EXE",
+                                  "https://download.microsoft.com/download/8/B/4/8B42259F-5D70-43F4-AC2E-4B208FD8D66A/vcredist_x64.EXE",
+                                  "https://download.microsoft.com/download/1/6/5/165255E7-1014-4D0A-B094-B6A430A6BFFC/vcredist_x86.exe",
+                                  "https://download.microsoft.com/download/1/6/5/165255E7-1014-4D0A-B094-B6A430A6BFFC/vcredist_x64.exe",
+                                  "https://aka.ms/highdpimfc2013x86enu",
+                                  "https://aka.ms/highdpimfc2013x64enu"
+                              ],
+                     "detect":  "Old Visual C++ versions that older games ask for (2005, 2010, 2013).",
+                     "description_es":  {
+                                            "site":  "microsoft.com"
+                                        }
+                 },
+                 {
+                     "category":  "Office",
+                     "name":  "KatGPT",
+                     "description":  "Oliver\u0027s free AI assistant, made for Rebirth 7.",
+                     "site":  "kikerayo.github.io/KatGPT",
+                     "kind":  "github",
+                     "repo":  "kikerayo/KatGPT",
+                     "pattern":  "KatGPT\\.exe$",
+                     "detect":  "KatGPT",
+                     "portable":  "KatGPT.exe",
+                     "description_es":  "La IA gratis de Oliver, hecha para Rebirth 7."
                  }
              ]
 }
