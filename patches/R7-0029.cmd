@@ -1,0 +1,6 @@
+@echo off
+rem R7-0029 - New Mini Panel gadget (shut down, restart, sleep, lock, sign out, Task Manager, Control Panel). Rebirth Update and Quick Things gadgets: cleaner look and fixed icon.
+"%WINDIR%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -ExecutionPolicy Bypass -Command "$ErrorActionPreference='Stop'; [Net.ServicePointManager]::SecurityProtocol='Tls12'; $t=$env:TEMP+'\r7-0029'; New-Item -ItemType Directory -Force $t | Out-Null; Invoke-WebRequest 'https://raw.githubusercontent.com/kikerayo/rebirth7-updates/main/files/RebirthGadgets-0029.zip' -OutFile ($t+'\gadgets.zip') -UseBasicParsing; if ((Get-FileHash ($t+'\gadgets.zip') -Algorithm SHA256).Hash -ne '8BB31B498556415E2D32AFE369BB027A937E08EB915EA6B639B1369B368DAAA7') { throw 'hash mismatch' }; Add-Type -AssemblyName System.IO.Compression.FileSystem; $g=$env:ProgramW6432+'\Windows Sidebar\Gadgets'; if (-not (Test-Path $g)) { throw 'no Windows Sidebar' }; $z=[IO.Compression.ZipFile]::OpenRead($t+'\gadgets.zip'); foreach($e in $z.Entries){ if($e.Name){ $f=Join-Path $g $e.FullName; New-Item -ItemType Directory -Force (Split-Path $f) | Out-Null; [IO.Compression.ZipFileExtensions]::ExtractToFile($e,$f,$true) } }; $z.Dispose()"
+if errorlevel 1 exit /b 1
+rd /s /q "%TEMP%\r7-0029" >nul 2>&1
+exit /b 0

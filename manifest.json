@@ -214,9 +214,20 @@
                         "title":  "Quick Things app details + Rebirth Update and Quick Things gadgets",
                         "description":  "Click any app in Quick Things to see everything about it: what it is, where it comes from and how it installs. New pages: Recent, Popular and Most used (counted by Windows on your PC; nothing is sent). Two new gadgets: Rebirth Update tells you when there are new updates, and Quick Things shows an app of the day.",
                         "url":  "patches/R7-0028.cmd",
-                        "sha256":  "5424002E6D3CF3FDE51A162DE83F2C88FF94C037713FC034029849E15A9B804B",
+                        "sha256":  "C193BD2A1B7F25337B752D3164C4E4620CE5C08D3A2B8AF3B3882ABB8A1D9763",
                         "size":  1768,
                         "category":  "important",
+                        "restart":  false,
+                        "released":  "2026-12-16"
+                    },
+    {
+                        "id":  "R7-0029",
+                        "title":  "Mini Panel gadget + nicer Rebirth gadgets",
+                        "description":  "New Mini Panel gadget: shut down, restart, sleep, lock or sign out in one click, plus Task Manager and Control Panel (shut down, restart and sign out ask you to click twice). The Rebirth Update and Quick Things gadgets get a cleaner Windows 7 look and a fixed icon.",
+                        "url":  "patches/R7-0029.cmd",
+                        "sha256":  "4F76906410F363831E23944C0A41C8C90C5F0C8C517861CA13358877D9812EBC",
+                        "size":  1283,
+                        "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-16"
                     }
