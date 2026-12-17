@@ -241,6 +241,17 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-16"
+                    },
+    {
+                        "id":  "R7-0031",
+                        "title":  "Quick Things: fix for apps mistaken for others",
+                        "description":  "Quick Things no longer mistakes an installed app for another one whose name is inside it (for example, KatLauncher was shown as ATLauncher and offered an update).",
+                        "url":  "patches/R7-0031.cmd",
+                        "sha256":  "7B45D01515C61DF2B5383EB8C6CC622F9452BF86CBB7E09924DFA54BE6612C49",
+                        "size":  1101,
+                        "category":  "important",
+                        "restart":  false,
+                        "released":  "2026-12-16"
                     }
                 ]
 }
