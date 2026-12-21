@@ -395,6 +395,17 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-21"
+                    },
+                    {
+                        "id":  "R7-0045",
+                        "title":  "Rebirth Live voice and Games, Welcome Center",
+                        "description":  "Windows Live Messenger Rebirthed: voice calls and Rebirth Live Games (Tic-tac-toe, Connect Four, Checkers). Beta Calculator, Sticky Notes and Paint redone to match real build 7000 screenshots. New: Welcome Center (Rebirthed) in the Start menu. Remakes, not Microsoft\u0027s originals. Nothing starts with Windows.",
+                        "url":  "patches/R7-0045.cmd",
+                        "sha256":  "99E5301CDC2C7AAD28C10B946918772532420A608CA247F9249B8FA910495280",
+                        "size":  2050,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-21"
                     }
                 ]
 }
