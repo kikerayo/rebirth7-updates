@@ -373,6 +373,17 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-17"
+                    },
+                    {
+                        "id":  "R7-0043",
+                        "title":  "Rebirth Store, Shields and more",
+                        "description":  "Quick Things is now also called Rebirth Store: desktop pet (Shinami Saisei or Nanami), About Windows (rwinver), Windows version per app, and 495 more gadgets. Rebirth Settings: Our promise page. ReDefender: new Shields tab with Anti Remote Control, Anti Copy Paste and a ransomware guard (optional, nothing starts with Windows).",
+                        "url":  "patches/R7-0043.cmd",
+                        "sha256":  "EB2DB587676377D28DDF75FADB994635CBAF80D2A75886FE24618C081DBF6949",
+                        "size":  3016,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-21"
                     }
                 ]
 }

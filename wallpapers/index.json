@@ -51,19 +51,30 @@
                        }
                    ],
     "themes":  [
-        {
-            "name":  "Nanami Madobe",
-            "description":  "Nanami Madobe, the Windows 7 mascot from Japan, with her black cat. Picture from Wallhaven.",
-            "wallpaper":  "https://w.wallhaven.cc/full/73/wallhaven-73ee1e.png",
-            "thumb":  "https://th.wallhaven.cc/lg/73/73ee1e.jpg",
-            "color":  "6B2A7FD4",
-            "credit":  "Wallhaven",
-            "names":  {
-                          "es":  "Nanami Madobe"
-                      },
-            "description_es":  "Nanami Madobe, la mascota de Windows 7 en Japón, con su gatito negro. Imagen de Wallhaven."
-        },
-
+                   {
+                       "name":  "Rebirth 7",
+                       "description":  "Oliver\u0027s own Rebirth 7 wallpaper.",
+                       "wallpaper":  "https://raw.githubusercontent.com/kikerayo/rebirth7-updates/main/wallpapers/rebirth-7.jpg",
+                       "thumb":  "https://raw.githubusercontent.com/kikerayo/rebirth7-updates/main/wallpapers/rebirth-7-thumb.jpg",
+                       "color":  "6B8A4FC8",
+                       "credit":  "Rebirth 7",
+                       "names":  {
+                                     "es":  "Rebirth 7"
+                                 },
+                       "description_es":  "El fondo de Rebirth 7 de Oliver."
+                   },
+                   {
+                       "name":  "Nanami Madobe",
+                       "description":  "Nanami Madobe, the Windows 7 mascot from Japan, with her black cat. Picture from Wallhaven.",
+                       "wallpaper":  "https://w.wallhaven.cc/full/73/wallhaven-73ee1e.png",
+                       "thumb":  "https://th.wallhaven.cc/lg/73/73ee1e.jpg",
+                       "color":  "6B2A7FD4",
+                       "credit":  "Wallhaven",
+                       "names":  {
+                                     "es":  "Nanami Madobe"
+                                 },
+                       "description_es":  "Nanami Madobe, la mascota de Windows 7 en Japón, con su gatito negro. Imagen de Wallhaven."
+                   },
                    {
                        "name":  "Rebirth Aurora",
                        "description":  "Blue light over a deep sky.",
@@ -225,6 +236,18 @@
                                      "es":  "Lago en las montañas"
                                  },
                        "description_es":  "Foto: Michal Klajban (CC BY-SA 4.0)"
+                   },
+                   {
+                       "name":  "Empanadas",
+                       "description":  "Photo: Horacio Cambeiro (CC BY-SA 4.0)",
+                       "wallpaper":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Empanadas_argentinas_horneadas.jpg/3840px-Empanadas_argentinas_horneadas.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+                       "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Empanadas_argentinas_horneadas.jpg/500px-Empanadas_argentinas_horneadas.jpg?utm_source=commons.wikimedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+                       "color":  "6BC07A2A",
+                       "credit":  "Horacio Cambeiro, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Empanadas_argentinas_horneadas.jpg",
+                       "names":  {
+                                     "es":  "Empanadas"
+                                 },
+                       "description_es":  "Foto: Horacio Cambeiro (CC BY-SA 4.0)"
                    }
                ]
 }
