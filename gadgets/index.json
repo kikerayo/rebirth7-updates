@@ -30,7 +30,7 @@
                        {
                            "id":  "music-tv",
                            "name":  "Music \u0026 TV",
-                           "name_es":  "Música y TV"
+                           "name_es":  "MÃºsica y TV"
                        },
                        {
                            "id":  "fun-games",
@@ -50,10 +50,19 @@
                        {
                            "name":  "Search",
                            "id":  "search",
-                           "name_es":  "Búsqueda"
+                           "name_es":  "BÃºsqueda"
                        }
                    ],
     "gadgets":  [
+                    {
+                        "name":  "Rebirth Live",
+                        "description":  "Official Rebirth 7 gadget: see if the Rebirth Live (Windows Live Messenger) server is online, open Messenger Rebirthed, talk to the Rebirth Bot or create an account.",
+                        "category":  "internet-e-mail",
+                        "page":  "https://kikerayo.github.io/rebirth7/live.html",
+                        "download":  "https://raw.githubusercontent.com/kikerayo/rebirth7-updates/main/gadgets/rebirth/RebirthLive.gadget",
+                        "thumb":  "https://raw.githubusercontent.com/kikerayo/rebirth7-updates/main/gadgets/rebirth/RebirthLive.png",
+                        "sha256":  "128C84B38DC96744D9005BB55F20DB8CA132C037CDD8D46FC01E645E3151E42D"
+                    },
                     {
                         "name":  "Undisputed VS 2 Clock",
                         "description":  "There is a big chance that you are searching for a gadget that you know will be highly beneficial for ...",
@@ -901,8 +910,8 @@
                         "sha256":  "72938F5543BAA1139EF2B19FB6EDDE1E6C450C5ECC2F1BD19B4160164DEB06FB"
                     },
                     {
-                        "name":  "GkY’s Battery Meter",
-                        "description":  "GkY\u0027s Battery Meter Author: Gökay Akdoru Version: 1.0 GkY\u0027s Battery Gadget",
+                        "name":  "GkYâ€™s Battery Meter",
+                        "description":  "GkY\u0027s Battery Meter Author: GÃ¶kay Akdoru Version: 1.0 GkY\u0027s Battery Gadget",
                         "category":  "pc-system",
                         "page":  "https://gadgetsrevived.com/889/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/gkys-battery-meter-444/gkysbattery.gadget",
@@ -1028,7 +1037,7 @@
                     },
                     {
                         "name":  "Gismeteo.Ru",
-                        "description":  "Gismeteo.Ru Author: Gismeteo.Ru Version: 1.0.1.1 Прогноз погоды от погодного сервера GISMETEO.RU",
+                        "description":  "Gismeteo.Ru Author: Gismeteo.Ru Version: 1.0.1.1 ÐŸÑ€Ð¾Ð³Ð½Ð¾Ð· Ð¿Ð¾Ð³Ð¾Ð´Ñ‹ Ð¾Ñ‚ Ð¿Ð¾Ð³Ð¾Ð´Ð½Ð¾Ð³Ð¾ ÑÐµÑ€Ð²ÐµÑ€Ð° GISMETEO.RU",
                         "category":  "weather",
                         "page":  "https://gadgetsrevived.com/2983/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/gismeteo.ru-96/gismeteo.gadget",
@@ -1063,7 +1072,7 @@
                         "sha256":  "2DD0B876B6D9B0B26C78A8AD9D7066F629CDA5AC495301836C897BE8B4CC3083"
                     },
                     {
-                        "name":  "Calculadora – Portfolio.es",
+                        "name":  "Calculadora â€“ Portfolio.es",
                         "description":  "Calculadora - Portfolio.es Author: Portfolio.es Version: 1.0 Una calculadora sencilla pensada para ser util...",
                         "category":  "tools-utillities",
                         "page":  "https://gadgetsrevived.com/919/",
@@ -1081,8 +1090,8 @@
                         "sha256":  "7B4A37DBF8A616D315D26FC2776C186B343202D0D7901297C5E5D10586AE4674"
                     },
                     {
-                        "name":  "Калькулятор",
-                        "description":  "Калькулятор Author: Mihalich Version: 1.5.0.0 Калькулятор на вашей боковой панели.",
+                        "name":  "ÐšÐ°Ð»ÑŒÐºÑƒÐ»ÑÑ‚Ð¾Ñ€",
+                        "description":  "ÐšÐ°Ð»ÑŒÐºÑƒÐ»ÑÑ‚Ð¾Ñ€ Author: Mihalich Version: 1.5.0.0 ÐšÐ°Ð»ÑŒÐºÑƒÐ»ÑÑ‚Ð¾Ñ€ Ð½Ð° Ð²Ð°ÑˆÐµÐ¹ Ð±Ð¾ÐºÐ¾Ð²Ð¾Ð¹ Ð¿Ð°Ð½ÐµÐ»Ð¸.",
                         "category":  "tools-utillities",
                         "page":  "https://gadgetsrevived.com/928/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/-798/calculator3.gadget",
@@ -1099,7 +1108,7 @@
                         "sha256":  "6922F642004FCF9442347A30C357DA40B1BF0F66C9A595CAF7BDB9EB16411427"
                     },
                     {
-                        "name":  "Moin’s Glossy Calculator",
+                        "name":  "Moinâ€™s Glossy Calculator",
                         "description":  "Moin\u0027s Glossy Calculator Author: Shaik Moinuddin Version: 2.2 A Basic Functioning Calculator in a cool new ...",
                         "category":  "tools-utillities",
                         "page":  "https://gadgetsrevived.com/940/",
@@ -1181,7 +1190,7 @@
                     },
                     {
                         "name":  "iCalendar",
-                        "description":  "iCalendar Author: Oscar Basterretche Version: 2.0 Muestra los días del calendario.",
+                        "description":  "iCalendar Author: Oscar Basterretche Version: 2.0 Muestra los dÃ­as del calendario.",
                         "category":  "calendar",
                         "page":  "https://gadgetsrevived.com/988/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/icalendar-953/icalendar.gadget",
@@ -1207,8 +1216,8 @@
                         "sha256":  "C0B7C34AC05B348317EB70D0F4B640015D4D18ADF523529D758675AA854DC73F"
                     },
                     {
-                        "name":  "Новогодняя ёлка ZZOOM.ORG",
-                        "description":  "Новогодняя ёлка ZZOOM.ORG Author: ZZOOM.ORG Version: 1.0.0.0 Сделай свой рабочий стол по-настоящему Новогод...",
+                        "name":  "ÐÐ¾Ð²Ð¾Ð³Ð¾Ð´Ð½ÑÑ Ñ‘Ð»ÐºÐ° ZZOOM.ORG",
+                        "description":  "ÐÐ¾Ð²Ð¾Ð³Ð¾Ð´Ð½ÑÑ Ñ‘Ð»ÐºÐ° ZZOOM.ORG Author: ZZOOM.ORG Version: 1.0.0.0 Ð¡Ð´ÐµÐ»Ð°Ð¹ ÑÐ²Ð¾Ð¹ Ñ€Ð°Ð±Ð¾Ñ‡Ð¸Ð¹ ÑÑ‚Ð¾Ð» Ð¿Ð¾-Ð½Ð°ÑÑ‚Ð¾ÑÑ‰ÐµÐ¼Ñƒ ÐÐ¾Ð²Ð¾Ð³Ð¾Ð´...",
                         "category":  "fun-games",
                         "page":  "https://gadgetsrevived.com/1033/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/--zzoom.org-913/christmas-tree-1.gadget",
@@ -1261,7 +1270,7 @@
                         "sha256":  "8F8F0FE420683732BB964835764085C386456F5E161CF3262C8D3CF6E6851CB4"
                     },
                     {
-                        "name":  "RoDin’s Clocks-1",
+                        "name":  "RoDinâ€™s Clocks-1",
                         "description":  "RoDin\u0027s Clocks-1 Author: RoDin Version: 1.0.0 8 skins",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1474/",
@@ -1289,7 +1298,7 @@
                     },
                     {
                         "name":  "DateTime7",
-                        "description":  "DateTime7 Author: Fran Rodríguez Version: 1.2 Date and time on your desktop",
+                        "description":  "DateTime7 Author: Fran RodrÃ­guez Version: 1.2 Date and time on your desktop",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1219/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/datetime7-76/datetime7.gadget",
@@ -1306,8 +1315,8 @@
                         "sha256":  "F395FDF88E8E680B9879E7FDECF7DB0E3A3F4A5E475CC882756C76B45A9F7F4D"
                     },
                     {
-                        "name":  "Часы-огонь",
-                        "description":  "Часы-огонь Author: Max DELETE Version: 1.0.0.0 Отображает время.",
+                        "name":  "Ð§Ð°ÑÑ‹-Ð¾Ð³Ð¾Ð½ÑŒ",
+                        "description":  "Ð§Ð°ÑÑ‹-Ð¾Ð³Ð¾Ð½ÑŒ Author: Max DELETE Version: 1.0.0.0 ÐžÑ‚Ð¾Ð±Ñ€Ð°Ð¶Ð°ÐµÑ‚ Ð²Ñ€ÐµÐ¼Ñ.",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1411/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/--787/nixie-clock.gadget",
@@ -1325,7 +1334,7 @@
                     },
                     {
                         "name":  "Space Clock (Blue)",
-                        "description":  "Space Clock (Blue) Author: SG Version: 1.0.0.0 Гаджеты для windows 7 на www.sevengadgets.ru",
+                        "description":  "Space Clock (Blue) Author: SG Version: 1.0.0.0 Ð“Ð°Ð´Ð¶ÐµÑ‚Ñ‹ Ð´Ð»Ñ windows 7 Ð½Ð° www.sevengadgets.ru",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1555/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/space-clock--blue--890/spaceclock-blue.gadget",
@@ -1334,7 +1343,7 @@
                     },
                     {
                         "name":  "XClock",
-                        "description":  "XClock Author: Victor Mashnin Version: 1.0 Часы РОССИЯ.",
+                        "description":  "XClock Author: Victor Mashnin Version: 1.0 Ð§Ð°ÑÑ‹ Ð ÐžÐ¡Ð¡Ð˜Ð¯.",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1651/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/xclock-484/x-clock.gadget",
@@ -1370,7 +1379,7 @@
                     },
                     {
                         "name":  "Mondaine Clocks",
-                        "description":  "Mondaine Clocks Author: RoDin Version: 2.3 Русификация специально для Nextwindows",
+                        "description":  "Mondaine Clocks Author: RoDin Version: 2.3 Ð ÑƒÑÐ¸Ñ„Ð¸ÐºÐ°Ñ†Ð¸Ñ ÑÐ¿ÐµÑ†Ð¸Ð°Ð»ÑŒÐ½Ð¾ Ð´Ð»Ñ Nextwindows",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1396/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/mondaine-clocks-879/mondaineclocks.gadget",
@@ -1441,8 +1450,8 @@
                         "sha256":  "6650276EF703F7451ED3F7A74F544ADFEDBC363722412EFC721CEEAA224CBC2D"
                     },
                     {
-                        "name":  "Veyzo’s Clock",
-                        "description":  "Veyzo\u0027s Clock Author: Veyzo Version: 1.0.0.0 Horloge Numérique",
+                        "name":  "Veyzoâ€™s Clock",
+                        "description":  "Veyzo\u0027s Clock Author: Veyzo Version: 1.0.0.0 Horloge NumÃ©rique",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1621/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/veyzos-clock-2/veyzosclock.gadget",
@@ -1558,7 +1567,7 @@
                         "sha256":  "00FAC351928FFFA23865C4435D2D645744887BDAC65ED3A63B76C24BE5C97A9E"
                     },
                     {
-                        "name":  "“Ghostbuster: The Video Game” Clock",
+                        "name":  "â€œGhostbuster: The Video Gameâ€ Clock",
                         "description":  "\"Ghostbuster: The Video Game\" Clock Author: Edwin Van Damme Version: 3.0.0.0 You can see the clock in your ...",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1312/",
@@ -1640,7 +1649,7 @@
                     },
                     {
                         "name":  "TimeInfo v3.1.0",
-                        "description":  "TimeInfo v3.1.0 Author: Jürgen E Haug Version: 3.1.0 Time related gadget",
+                        "description":  "TimeInfo v3.1.0 Author: JÃ¼rgen E Haug Version: 3.1.0 Time related gadget",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1597/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/timeinfo-v3.1.0-306/timeinfo.gadget",
@@ -1649,7 +1658,7 @@
                     },
                     {
                         "name":  "Cartier Clock",
-                        "description":  "Cartier Clock Author: Bistriy Andrey Version: 1.0.0.0 Отображение времени на всемирно известных часах Cartier.",
+                        "description":  "Cartier Clock Author: Bistriy Andrey Version: 1.0.0.0 ÐžÑ‚Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ðµ Ð²Ñ€ÐµÐ¼ÐµÐ½Ð¸ Ð½Ð° Ð²ÑÐµÐ¼Ð¸Ñ€Ð½Ð¾ Ð¸Ð·Ð²ÐµÑÑ‚Ð½Ñ‹Ñ… Ñ‡Ð°ÑÐ°Ñ… Cartier.",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1150/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/cartier-clock-196/cartierclock.gadget",
@@ -1657,8 +1666,8 @@
                         "sha256":  "41C4A33EA909CB05A565F812EF7173C8877DD670A6A5083A7F82D8D2D9F57393"
                     },
                     {
-                        "name":  "Часы цифровые",
-                        "description":  "Часы цифровые Author: Max DELETE Version: 1.0.0.2 Показывают время, а также большой выбор различных \"шкурок\"",
+                        "name":  "Ð§Ð°ÑÑ‹ Ñ†Ð¸Ñ„Ñ€Ð¾Ð²Ñ‹Ðµ",
+                        "description":  "Ð§Ð°ÑÑ‹ Ñ†Ð¸Ñ„Ñ€Ð¾Ð²Ñ‹Ðµ Author: Max DELETE Version: 1.0.0.2 ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°ÑŽÑ‚ Ð²Ñ€ÐµÐ¼Ñ, Ð° Ñ‚Ð°ÐºÐ¶Ðµ Ð±Ð¾Ð»ÑŒÑˆÐ¾Ð¹ Ð²Ñ‹Ð±Ð¾Ñ€ Ñ€Ð°Ð·Ð»Ð¸Ñ‡Ð½Ñ‹Ñ… \"ÑˆÐºÑƒÑ€Ð¾Ðº\"",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1246/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/--434/digitalclock.gadget",
@@ -1702,8 +1711,8 @@
                         "sha256":  "F8D5D828C4B7A9C7E9EA855DA0B116684484140E8B214311D1653CE6E0B85F8A"
                     },
                     {
-                        "name":  "Часы-будильник",
-                        "description":  "Часы-будильник Author: Max DELETE Version: 1.1 Цифровые часы с настройкой размытости и возможностью ставить...",
+                        "name":  "Ð§Ð°ÑÑ‹-Ð±ÑƒÐ´Ð¸Ð»ÑŒÐ½Ð¸Ðº",
+                        "description":  "Ð§Ð°ÑÑ‹-Ð±ÑƒÐ´Ð¸Ð»ÑŒÐ½Ð¸Ðº Author: Max DELETE Version: 1.1 Ð¦Ð¸Ñ„Ñ€Ð¾Ð²Ñ‹Ðµ Ñ‡Ð°ÑÑ‹ Ñ Ð½Ð°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¾Ð¹ Ñ€Ð°Ð·Ð¼Ñ‹Ñ‚Ð¾ÑÑ‚Ð¸ Ð¸ Ð²Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾ÑÑ‚ÑŒÑŽ ÑÑ‚Ð°Ð²Ð¸Ñ‚ÑŒ...",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1087/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/--402/alarmclock4.gadget",
@@ -1784,7 +1793,7 @@
                     },
                     {
                         "name":  "Space Clock (Yellow)",
-                        "description":  "Space Clock (Yellow) Author: SG Version: 1.0.0.0 Гаджеты для windows 7 на www.sevengadgets.ru",
+                        "description":  "Space Clock (Yellow) Author: SG Version: 1.0.0.0 Ð“Ð°Ð´Ð¶ÐµÑ‚Ñ‹ Ð´Ð»Ñ windows 7 Ð½Ð° www.sevengadgets.ru",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1564/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/space-clock--yellow--385/spaceclock-yellow.gadget",
@@ -1801,8 +1810,8 @@
                         "sha256":  "37A5041CC1570D302D8DC6B370A7F9E4AF598284C45DF97A62E8258AB19B1376"
                     },
                     {
-                        "name":  "苹果时钟蓝色经典版",
-                        "description":  "苹果时钟蓝色经典版 Author: 百宝箱 Version: 1.0.0.0 There is no description was specified for this gadget.",
+                        "name":  "è‹¹æžœæ—¶é’Ÿè“è‰²ç»å…¸ç‰ˆ",
+                        "description":  "è‹¹æžœæ—¶é’Ÿè“è‰²ç»å…¸ç‰ˆ Author: ç™¾å®ç®± Version: 1.0.0.0 There is no description was specified for this gadget.",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1099/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/-333/app.gadget",
@@ -1856,7 +1865,7 @@
                     },
                     {
                         "name":  "Dharma Clock",
-                        "description":  "Dharma Clock Author: Hardigan Version: 1.0 Часы в стиле счётчика со станции \"Лебедь\"(The Swan) из сериала О...",
+                        "description":  "Dharma Clock Author: Hardigan Version: 1.0 Ð§Ð°ÑÑ‹ Ð² ÑÑ‚Ð¸Ð»Ðµ ÑÑ‡Ñ‘Ñ‚Ñ‡Ð¸ÐºÐ° ÑÐ¾ ÑÑ‚Ð°Ð½Ñ†Ð¸Ð¸ \"Ð›ÐµÐ±ÐµÐ´ÑŒ\"(The Swan) Ð¸Ð· ÑÐµÑ€Ð¸Ð°Ð»Ð° Ðž...",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1228/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/dharma-clock-371/dharmaclock.gadget",
@@ -1918,7 +1927,7 @@
                         "sha256":  "7F688CDD9B28ED87C661E0015BDC1D2261A09FDA53F295D08DBA9B7C195D3A80"
                     },
                     {
-                        "name":  "Wes’ Green Clock",
+                        "name":  "Wesâ€™ Green Clock",
                         "description":  "Wes\u0027 Green Clock Author: wesley Version: 1.0 Wes green clock by wes.",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1321/",
@@ -1928,7 +1937,7 @@
                     },
                     {
                         "name":  "La Baloche Clock",
-                        "description":  "La Baloche Clock Author: Baloche Version: 1.0.0.0 Horloge Numérique",
+                        "description":  "La Baloche Clock Author: Baloche Version: 1.0.0.0 Horloge NumÃ©rique",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1417/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/la-baloche-clock-363/numeric-clock.gadget",
@@ -1972,7 +1981,7 @@
                         "sha256":  "EE5A3B3BA8C33784090F92ECC84187CC2BE4750E841056C4634DD8C5631E7167"
                     },
                     {
-                        "name":  "Transparent – clocket8",
+                        "name":  "Transparent â€“ clocket8",
                         "description":  "Transparent - clocket8 Author: s.blank Version: 1.0 transparent clock with different dials and hands",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1612/",
@@ -1981,7 +1990,7 @@
                         "sha256":  "15D50A17271D2E4AFD3B0F919A5C50126E1F03654BCE5213789BB0D974CDA968"
                     },
                     {
-                        "name":  "Chronograph – clocket4",
+                        "name":  "Chronograph â€“ clocket4",
                         "description":  "Chronograph - clocket4 Author: s.blank Version: 0.99 Stoppt Minuten, Sekunden und Zehntelsekunden. Stops mi...",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1165/",
@@ -2008,7 +2017,7 @@
                         "sha256":  "336F223A3B02E40FDE3BC056A068B2D217A8A31EF97E4B4D64E323A2E90DFAEE"
                     },
                     {
-                        "name":  "Presto’s Clock",
+                        "name":  "Prestoâ€™s Clock",
                         "description":  "Presto\u0027s Clock Author: Preston Hunt Version: 1.39 Elegantly displays date and time with optional time zone ...",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1453/",
@@ -2018,7 +2027,7 @@
                     },
                     {
                         "name":  "World Clock (Night)",
-                        "description":  "World Clock (Night) Author: Jérémy Kohler Version: 1.0.0.0 Watch the clock and choose your favorite area or...",
+                        "description":  "World Clock (Night) Author: JÃ©rÃ©my Kohler Version: 1.0.0.0 Watch the clock and choose your favorite area or...",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1648/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/world-clock--night--628/worldclock.gadget",
@@ -2072,7 +2081,7 @@
                     },
                     {
                         "name":  "Montre Breitling",
-                        "description":  "Montre Breitling Author: Yann Pasque Version: 1.0.2 Часы Montre Breitling",
+                        "description":  "Montre Breitling Author: Yann Pasque Version: 1.0.2 Ð§Ð°ÑÑ‹ Montre Breitling",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1138/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/montre-breitling-651/breitling.gadget",
@@ -2125,8 +2134,8 @@
                         "sha256":  "D2EC367F1AF9ED694D1BB2E7EFD5298CE0C6E00E4701198F6A45A497F64FCC87"
                     },
                     {
-                        "name":  "Часы Live",
-                        "description":  "Часы Live Author: Max DELETE Version: 1.0.0.0 Отображает текущее время.",
+                        "name":  "Ð§Ð°ÑÑ‹ Live",
+                        "description":  "Ð§Ð°ÑÑ‹ Live Author: Max DELETE Version: 1.0.0.0 ÐžÑ‚Ð¾Ð±Ñ€Ð°Ð¶Ð°ÐµÑ‚ Ñ‚ÐµÐºÑƒÑ‰ÐµÐµ Ð²Ñ€ÐµÐ¼Ñ.",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1351/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/-live-524/liveclock2.gadget",
@@ -2143,7 +2152,7 @@
                         "sha256":  "3974BF42C4E24695646C1945CC574F52C7DEA35AF12F0F88AADC72A0D593631B"
                     },
                     {
-                        "name":  "Wes’ Black Skagen",
+                        "name":  "Wesâ€™ Black Skagen",
                         "description":  "Wes\u0027 Black Skagen Author: wesley Version: 1.0 Wes green clock by wes.",
                         "category":  "clock",
                         "page":  "https://gadgetsrevived.com/1543/",
@@ -2234,7 +2243,7 @@
                     },
                     {
                         "name":  "Sphere Timer",
-                        "description":  "Sphere Timer Author: Rogério Tomio Hirooka Version: 1.0.0.0 Absolute Time Control. Always at your side.",
+                        "description":  "Sphere Timer Author: RogÃ©rio Tomio Hirooka Version: 1.0.0.0 Absolute Time Control. Always at your side.",
                         "category":  "tools-utillities",
                         "page":  "https://gadgetsrevived.com/1666/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/sphere-timer-643/300-spheretimer-english.gadget",
@@ -2243,7 +2252,7 @@
                     },
                     {
                         "name":  "Simple Countdown",
-                        "description":  "Simple Countdown Author: Christian Gürtler Version: 3.0 Einfacher Countdown (JavaScript-Unterstützung durch...",
+                        "description":  "Simple Countdown Author: Christian GÃ¼rtler Version: 3.0 Einfacher Countdown (JavaScript-UnterstÃ¼tzung durch...",
                         "category":  "tools-utillities",
                         "page":  "https://gadgetsrevived.com/1699/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/simple-countdown-543/simplecountdown.gadget",
@@ -2332,8 +2341,8 @@
                         "sha256":  "C76B3E189DE28706006351752C41BB1962400A69BE0B25D8B7CA31E15851FA42"
                     },
                     {
-                        "name":  "Биоритмы",
-                        "description":  "Биоритмы Author: Культин Н.Б. Version: 1.0.0.0 Отображает биоритмы - уровень физической, эмоциональной и ин...",
+                        "name":  "Ð‘Ð¸Ð¾Ñ€Ð¸Ñ‚Ð¼Ñ‹",
+                        "description":  "Ð‘Ð¸Ð¾Ñ€Ð¸Ñ‚Ð¼Ñ‹ Author: ÐšÑƒÐ»ÑŒÑ‚Ð¸Ð½ Ð.Ð‘. Version: 1.0.0.0 ÐžÑ‚Ð¾Ð±Ñ€Ð°Ð¶Ð°ÐµÑ‚ Ð±Ð¸Ð¾Ñ€Ð¸Ñ‚Ð¼Ñ‹ - ÑƒÑ€Ð¾Ð²ÐµÐ½ÑŒ Ñ„Ð¸Ð·Ð¸Ñ‡ÐµÑÐºÐ¾Ð¹, ÑÐ¼Ð¾Ñ†Ð¸Ð¾Ð½Ð°Ð»ÑŒÐ½Ð¾Ð¹ Ð¸ Ð¸Ð½...",
                         "category":  "fun-games",
                         "page":  "https://gadgetsrevived.com/136/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/-398/bioritmi.gadget",
@@ -2369,7 +2378,7 @@
                     },
                     {
                         "name":  "Torpedo",
-                        "description":  "Torpedo Author: Tamás Szakály Version: 1.0 Play the game \"Torpedo\" on your Vista Sidebar!",
+                        "description":  "Torpedo Author: TamÃ¡s SzakÃ¡ly Version: 1.0 Play the game \"Torpedo\" on your Vista Sidebar!",
                         "category":  "fun-games",
                         "page":  "https://gadgetsrevived.com/520/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/torpedo-619/torpedogame.gadget",
@@ -2458,7 +2467,7 @@
                         "sha256":  "B310727FB87A79CA85FD9841021F2FAC0E9C2EE3E15112AB7A96EA7062D49D47"
                     },
                     {
-                        "name":  "Akaimasq’s Infamous Vana’diel Clock",
+                        "name":  "Akaimasqâ€™s Infamous Vanaâ€™diel Clock",
                         "description":  "Akaimasq\u0027s Infamous Vana\u0027diel Clock Author: Jonathan Pace Version: 0.2 Contains useful info and clock for F...",
                         "category":  "fun-games",
                         "page":  "https://gadgetsrevived.com/103/",
@@ -2593,8 +2602,8 @@
                         "sha256":  "78EDCDFE4F1047C611A4F51D7C4404469E2F3FB6B56B64BADBE360DB5BA80ECF"
                     },
                     {
-                        "name":  "Biorytm (русский перевод www.nextwindows.ru)",
-                        "description":  "Biorytm (русский перевод www.nextwindows.ru) Author: Datapolis Version: 1.0.0.0 Узнай биоритмы своего орган...",
+                        "name":  "Biorytm (Ñ€ÑƒÑÑÐºÐ¸Ð¹ Ð¿ÐµÑ€ÐµÐ²Ð¾Ð´ www.nextwindows.ru)",
+                        "description":  "Biorytm (Ñ€ÑƒÑÑÐºÐ¸Ð¹ Ð¿ÐµÑ€ÐµÐ²Ð¾Ð´ www.nextwindows.ru) Author: Datapolis Version: 1.0.0.0 Ð£Ð·Ð½Ð°Ð¹ Ð±Ð¸Ð¾Ñ€Ð¸Ñ‚Ð¼Ñ‹ ÑÐ²Ð¾ÐµÐ³Ð¾ Ð¾Ñ€Ð³Ð°Ð½...",
                         "category":  "fun-games",
                         "page":  "https://gadgetsrevived.com/142/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/biorytm----www.nextwindows.ru--153/biorytm.gadget",
@@ -2773,8 +2782,8 @@
                         "sha256":  "D6F4F9A2C944CD8A6E4907F08D2B8D6B142A8A0AA6FC93A5CD9FAB9F9B07D534"
                     },
                     {
-                        "name":  "Биоритм",
-                        "description":  "Биоритм Author: Max DELETE Version: 1.0 Показывает Ваш текущий жизненный биоритм.",
+                        "name":  "Ð‘Ð¸Ð¾Ñ€Ð¸Ñ‚Ð¼",
+                        "description":  "Ð‘Ð¸Ð¾Ñ€Ð¸Ñ‚Ð¼ Author: Max DELETE Version: 1.0 ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°ÐµÑ‚ Ð’Ð°Ñˆ Ñ‚ÐµÐºÑƒÑ‰Ð¸Ð¹ Ð¶Ð¸Ð·Ð½ÐµÐ½Ð½Ñ‹Ð¹ Ð±Ð¸Ð¾Ñ€Ð¸Ñ‚Ð¼.",
                         "category":  "fun-games",
                         "page":  "https://gadgetsrevived.com/139/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/-153/bioritmo.gadget",
@@ -2810,7 +2819,7 @@
                     },
                     {
                         "name":  "Coin Flipper",
-                        "description":  "Coin Flipper Author: Dubravko Gaćina Version: 1.0.0.0 Flip a coin to get an answer to your pressing question!",
+                        "description":  "Coin Flipper Author: Dubravko GaÄ‡ina Version: 1.0.0.0 Flip a coin to get an answer to your pressing question!",
                         "category":  "fun-games",
                         "page":  "https://gadgetsrevived.com/214/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/coin-flipper-147/coinflipper.gadget",
@@ -2917,7 +2926,7 @@
                         "sha256":  "1A4F587331A9F8CE050EE27FD089923DCC6D98A227CA89E49A9392ACA88C4246"
                     },
                     {
-                        "name":  "Slaine’s Wow Realm Status",
+                        "name":  "Slaineâ€™s Wow Realm Status",
                         "description":  "Slaine\u0027s Wow Realm Status Author: Simon \u0027Slaine\u0027 Phillips Version: 1.0 World of Warcraft Realm Status Gadget",
                         "category":  "fun-games",
                         "page":  "https://gadgetsrevived.com/478/",
@@ -3170,7 +3179,7 @@
                     },
                     {
                         "name":  "MailSender",
-                        "description":  "MailSender Author: Juan Pablo Ibañez Version: 1.0 The easy way to send mails.",
+                        "description":  "MailSender Author: Juan Pablo IbaÃ±ez Version: 1.0 The easy way to send mails.",
                         "category":  "internet-e-mail",
                         "page":  "https://gadgetsrevived.com/598/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/mailsender-211/mailsender-english-only.gadget",
@@ -3196,7 +3205,7 @@
                         "sha256":  "8B4807FE46534E177B43E0F131D18C782FADCD01748624D74C2795AE5AB0E26C"
                     },
                     {
-                        "name":  "Placebo Imp’s Player",
+                        "name":  "Placebo Impâ€™s Player",
                         "description":  "Placebo Imp\u0027s Player Author: Imp Version: 3.0.4 Plays media library of Your Windows Media Player. Displays ...",
                         "category":  "music-tv",
                         "page":  "https://gadgetsrevived.com/1786/",
@@ -3214,7 +3223,7 @@
                         "sha256":  "3C6CB80A245FDDFA5B3DFA98F5D4520C8226658331AF3671B3C10AA63C1649C9"
                     },
                     {
-                        "name":  "Imp’s Player",
+                        "name":  "Impâ€™s Player",
                         "description":  "Imp\u0027s Player Author: Imp Version: 3.0.3 Plays media library of Your Windows Media Player. Displays albumart...",
                         "category":  "music-tv",
                         "page":  "https://gadgetsrevived.com/1756/",
@@ -3278,7 +3287,7 @@
                     },
                     {
                         "name":  "WLAN-Status",
-                        "description":  "WLAN-Status Author: ONE-STEP-MEDIA Version: 1.0 Показывает состояние беспроводной связи, SSID и детали.",
+                        "description":  "WLAN-Status Author: ONE-STEP-MEDIA Version: 1.0 ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°ÐµÑ‚ ÑÐ¾ÑÑ‚Ð¾ÑÐ½Ð¸Ðµ Ð±ÐµÑÐ¿Ñ€Ð¾Ð²Ð¾Ð´Ð½Ð¾Ð¹ ÑÐ²ÑÐ·Ð¸, SSID Ð¸ Ð´ÐµÑ‚Ð°Ð»Ð¸.",
                         "category":  "pc-system",
                         "page":  "https://gadgetsrevived.com/1891/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/wlan-status--713/wlan-status-1.0.gadget",
@@ -3295,8 +3304,8 @@
                         "sha256":  "9C6C98FDF931F27708E7B535345AFE30752D35542C6BEA1E181D0AD4D0F323EC"
                     },
                     {
-                        "name":  "WI-FI статус",
-                        "description":  "WI-FI статус Author: Max DELETE Version: 2.0 Следит за работой беспроводного соединения, отображает статус,...",
+                        "name":  "WI-FI ÑÑ‚Ð°Ñ‚ÑƒÑ",
+                        "description":  "WI-FI ÑÑ‚Ð°Ñ‚ÑƒÑ Author: Max DELETE Version: 2.0 Ð¡Ð»ÐµÐ´Ð¸Ñ‚ Ð·Ð° Ñ€Ð°Ð±Ð¾Ñ‚Ð¾Ð¹ Ð±ÐµÑÐ¿Ñ€Ð¾Ð²Ð¾Ð´Ð½Ð¾Ð³Ð¾ ÑÐ¾ÐµÐ´Ð¸Ð½ÐµÐ½Ð¸Ñ, Ð¾Ñ‚Ð¾Ð±Ñ€Ð°Ð¶Ð°ÐµÑ‚ ÑÑ‚Ð°Ñ‚ÑƒÑ,...",
                         "category":  "pc-system",
                         "page":  "https://gadgetsrevived.com/1894/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/wi-fi--213/wn.gadget",
@@ -3395,7 +3404,7 @@
                     },
                     {
                         "name":  "Hava Durumu",
-                        "description":  "Hava Durumu Author: Halil Ibrahim Kuscu Version: 1.0.0 Hava tahmin raporların elinizin altında",
+                        "description":  "Hava Durumu Author: Halil Ibrahim Kuscu Version: 1.0.0 Hava tahmin raporlarÄ±n elinizin altÄ±nda",
                         "category":  "news-rss",
                         "page":  "https://gadgetsrevived.com/712/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/hava-durumu-794/havadurumu.gadget",
@@ -3494,7 +3503,7 @@
                     },
                     {
                         "name":  "Geekzone Blogs Gadget",
-                        "description":  "Geekzone Blogs Gadget Author: Chakkaradeep Version: 1.0 Geekzone® covers Information Technology topics, inc...",
+                        "description":  "Geekzone Blogs Gadget Author: Chakkaradeep Version: 1.0 GeekzoneÂ® covers Information Technology topics, inc...",
                         "category":  "news-rss",
                         "page":  "https://gadgetsrevived.com/703/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/geekzone-blogs-gadget-748/geekzone-blogs.gadget",
@@ -3916,12 +3925,12 @@
                         "sha256":  "79E496D33ECBA77BC3D362763F1BA0B97D0099C06C26B7294E5A5BEE23B451FF"
                     },
                     {
-                        "name":  "Slovak radio – Slovenský Rozhlas",
-                        "description":  "Slovak radio - Slovenský Rozhlas Author: Rudolf Kukucik Version: 1.1 Slovak radio player - Prehrávač Sloven...",
+                        "name":  "Slovak radio â€“ SlovenskÃ½ Rozhlas",
+                        "description":  "Slovak radio - SlovenskÃ½ Rozhlas Author: Rudolf Kukucik Version: 1.1 Slovak radio player - PrehrÃ¡vaÄ Sloven...",
                         "category":  "music-tv",
                         "page":  "https://gadgetsrevived.com/2050/",
-                        "download":  "https://gadgetsrevived.com/wp-content/uploads/slovak-radio---slovenský-rozhlas-570/slovakradio.gadget",
-                        "thumb":  "https://gadgetsrevived.com/wp-content/uploads/slovak-radio---slovenský-rozhlas-570/slovakradio.png",
+                        "download":  "https://gadgetsrevived.com/wp-content/uploads/slovak-radio---slovenskÃ½-rozhlas-570/slovakradio.gadget",
+                        "thumb":  "https://gadgetsrevived.com/wp-content/uploads/slovak-radio---slovenskÃ½-rozhlas-570/slovakradio.png",
                         "sha256":  "07530B4F79055F1C2F7F3811FB5F5F9306F18BF298E6A4357D51A04AFCAEF318"
                     },
                     {
@@ -4015,7 +4024,7 @@
                         "sha256":  "9D52676AD1B657BBF81D58F4F1F7234E7A03546C34B15A3E96AC23842EC07A86"
                     },
                     {
-                        "name":  "Christian Hit’s",
+                        "name":  "Christian Hitâ€™s",
                         "description":  "Christian Hit\u0027s Author: A Christian Brother Version: 1.0 Christian Hit\u0027s Radio references gleened from chri...",
                         "category":  "music-tv",
                         "page":  "https://gadgetsrevived.com/1930/",
@@ -4051,7 +4060,7 @@
                         "sha256":  "A8F708B0A83B39F434B404C5AF62D5F2CB76CA5FC4F0A21794CDC0EDE2299513"
                     },
                     {
-                        "name":  "3-in-1 Radio – By Aji.P",
+                        "name":  "3-in-1 Radio â€“ By Aji.P",
                         "description":  "3-in-1 Radio - By Aji.P Author: aji.p Version: 1.2 Online Radio ! Email: aji.kylm@gmail.com",
                         "category":  "music-tv",
                         "page":  "https://gadgetsrevived.com/1900/",
@@ -4222,8 +4231,8 @@
                         "sha256":  "9EDDC27C8E4C4E78B4BA58D551AEF12511027D7EE5EFB7F8C1407585CA9056BF"
                     },
                     {
-                        "name":  "Google Росси́я",
-                        "description":  "Google Росси́я Author: ESL Version: 1.1 Поиск в Google Росси́я",
+                        "name":  "Google Ð Ð¾ÑÑÐ¸ÌÑ",
+                        "description":  "Google Ð Ð¾ÑÑÐ¸ÌÑ Author: ESL Version: 1.1 ÐŸÐ¾Ð¸ÑÐº Ð² Google Ð Ð¾ÑÑÐ¸ÌÑ",
                         "category":  "search",
                         "page":  "https://gadgetsrevived.com/2206/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/google--28/google-russia.gadget",
@@ -4277,7 +4286,7 @@
                     },
                     {
                         "name":  "All Search",
-                        "description":  "All Search Author: Radosław Bagieński Version: 1.1 Google, Yahoo, Bing, Wikipedia, YouTube and Amazon.com.",
+                        "description":  "All Search Author: RadosÅ‚aw BagieÅ„ski Version: 1.1 Google, Yahoo, Bing, Wikipedia, YouTube and Amazon.com.",
                         "category":  "search",
                         "page":  "https://gadgetsrevived.com/2197/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/all-search-330/allsearch.gadget",
@@ -4438,8 +4447,8 @@
                         "sha256":  "92D8C4AA8F08B50BFE81F9DD88092D081F6670638EBAD67F175077035F0D52F2"
                     },
                     {
-                        "name":  "CPU-VR Монитор-тест ЦПУ и ОП",
-                        "description":  "CPU-VR Монитор-тест ЦПУ и ОП Author: Yoshihiko Nishihata Version: 1.1.0.0 Показ загрузки процессора и памят...",
+                        "name":  "CPU-VR ÐœÐ¾Ð½Ð¸Ñ‚Ð¾Ñ€-Ñ‚ÐµÑÑ‚ Ð¦ÐŸÐ£ Ð¸ ÐžÐŸ",
+                        "description":  "CPU-VR ÐœÐ¾Ð½Ð¸Ñ‚Ð¾Ñ€-Ñ‚ÐµÑÑ‚ Ð¦ÐŸÐ£ Ð¸ ÐžÐŸ Author: Yoshihiko Nishihata Version: 1.1.0.0 ÐŸÐ¾ÐºÐ°Ð· Ð·Ð°Ð³Ñ€ÑƒÐ·ÐºÐ¸ Ð¿Ñ€Ð¾Ñ†ÐµÑÑÐ¾Ñ€Ð° Ð¸ Ð¿Ð°Ð¼ÑÑ‚...",
                         "category":  "pc-system",
                         "page":  "https://gadgetsrevived.com/2407/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/cpu-vr------950/cpu-vr-1.1-rus.gadget",
@@ -4465,8 +4474,8 @@
                         "sha256":  "24EE05E2244D876CDD54BF418ED326D0BB8B63890DA86AACB59DA192CEEE1CD4"
                     },
                     {
-                        "name":  "Монитор дисков",
-                        "description":  "Монитор дисков Author: Igor M. Bushin Version: 3.0 Показывает активность физических или логических дисков.",
+                        "name":  "ÐœÐ¾Ð½Ð¸Ñ‚Ð¾Ñ€ Ð´Ð¸ÑÐºÐ¾Ð²",
+                        "description":  "ÐœÐ¾Ð½Ð¸Ñ‚Ð¾Ñ€ Ð´Ð¸ÑÐºÐ¾Ð² Author: Igor M. Bushin Version: 3.0 ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°ÐµÑ‚ Ð°ÐºÑ‚Ð¸Ð²Ð½Ð¾ÑÑ‚ÑŒ Ñ„Ð¸Ð·Ð¸Ñ‡ÐµÑÐºÐ¸Ñ… Ð¸Ð»Ð¸ Ð»Ð¾Ð³Ð¸Ñ‡ÐµÑÐºÐ¸Ñ… Ð´Ð¸ÑÐºÐ¾Ð².",
                         "category":  "pc-system",
                         "page":  "https://gadgetsrevived.com/2452/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/--383/drivesmonitor-rus.gadget",
@@ -4510,7 +4519,7 @@
                         "sha256":  "8C20EE2B4CEC0D18CDEE4FA28F03747DE85DE89284E90E87D9BD748756C913FC"
                     },
                     {
-                        "name":  "Sushi’s DriveInfo",
+                        "name":  "Sushiâ€™s DriveInfo",
                         "description":  "Sushi\u0027s DriveInfo Author: Sushi.at Version: 1.0 This gadget allows you to monitor one or more of your PC\u0027s ...",
                         "category":  "pc-system",
                         "page":  "https://gadgetsrevived.com/2605/",
@@ -4564,7 +4573,7 @@
                         "sha256":  "55EAC6B14056455960F03766B1BAECA3700F837530512A27F40FAFF0BA567812"
                     },
                     {
-                        "name":  "Imp’s CPU Meter",
+                        "name":  "Impâ€™s CPU Meter",
                         "description":  "Imp\u0027s CPU Meter Author: Imp Version: 1.0 See the current computer CPU and system memory (RAM). Reskin By Imp",
                         "category":  "pc-system",
                         "page":  "https://gadgetsrevived.com/2383/",
@@ -4601,7 +4610,7 @@
                     },
                     {
                         "name":  "DiveInformant",
-                        "description":  "DiveInformant Author: Viktor W. Version: 2.5 Отображает информацию о дисках в системе. Русский перевод - ww...",
+                        "description":  "DiveInformant Author: Viktor W. Version: 2.5 ÐžÑ‚Ð¾Ð±Ñ€Ð°Ð¶Ð°ÐµÑ‚ Ð¸Ð½Ñ„Ð¾Ñ€Ð¼Ð°Ñ†Ð¸ÑŽ Ð¾ Ð´Ð¸ÑÐºÐ°Ñ… Ð² ÑÐ¸ÑÑ‚ÐµÐ¼Ðµ. Ð ÑƒÑÑÐºÐ¸Ð¹ Ð¿ÐµÑ€ÐµÐ²Ð¾Ð´ - ww...",
                         "category":  "pc-system",
                         "page":  "https://gadgetsrevived.com/2440/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/diveinformant-195/driveinformant.gadget",
@@ -4708,7 +4717,7 @@
                         "sha256":  "D5C33B47668F4BC0DE29D58E7D551BB1552C14C4AD0B039942CA332237657747"
                     },
                     {
-                        "name":  "Imp’s Drive Info",
+                        "name":  "Impâ€™s Drive Info",
                         "description":  "Imp\u0027s Drive Info Author: Imp Version: 1.7.2 This gadget allows you to monitor one or more of your PC\u0027s driv...",
                         "category":  "pc-system",
                         "page":  "https://gadgetsrevived.com/2428/",
@@ -4789,7 +4798,7 @@
                         "sha256":  "33F9437571BE4163CB2C3273010CB067009B5B51D2D2147C3B2E38E7AE8ADF47"
                     },
                     {
-                        "name":  "Computer Activity – Black Edition",
+                        "name":  "Computer Activity â€“ Black Edition",
                         "description":  "Computer Activity - Black Edition Author: Fahad Abidur Rahman Version: 1.2 Monitors and shows cpu usage (si...",
                         "category":  "pc-system",
                         "page":  "https://gadgetsrevived.com/2329/",
@@ -4924,7 +4933,7 @@
                         "sha256":  "6B7CE8C60D3ED224D2D3299AE4EB49A84C9F6C893DA81D9D6272DAB3AE832088"
                     },
                     {
-                        "name":  "System Monitor – ShutDownControl",
+                        "name":  "System Monitor â€“ ShutDownControl",
                         "description":  "System Monitor - ShutDownControl Author: Christian Zech Version: 1.55 Mit dem System Monitor - ShutDownCont...",
                         "category":  "pc-system",
                         "page":  "https://gadgetsrevived.com/2743/",
@@ -4988,7 +4997,7 @@
                     },
                     {
                         "name":  "Turn off PC",
-                        "description":  "Turn off PC Author: Carlos A. Prialé Condori Version: 1.1 Turn off, Restart or Lock your computer at the ti...",
+                        "description":  "Turn off PC Author: Carlos A. PrialÃ© Condori Version: 1.1 Turn off, Restart or Lock your computer at the ti...",
                         "category":  "pc-system",
                         "page":  "https://gadgetsrevived.com/2782/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/turn-off-pc-552/turn-off-pc.gadget",
@@ -5023,8 +5032,8 @@
                         "sha256":  "AF75DFA89D7D335DAE500F72F3342C6AF984FA258C38E67872B5EE24AC0531AF"
                     },
                     {
-                        "name":  "Выключение (в редакции nextwindows.ru)",
-                        "description":  "Выключение (в редакции nextwindows.ru) Author: Max DELETE Version: 1.0.0 Гаджет с самыми необходимыми кнопк...",
+                        "name":  "Ð’Ñ‹ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ (Ð² Ñ€ÐµÐ´Ð°ÐºÑ†Ð¸Ð¸ nextwindows.ru)",
+                        "description":  "Ð’Ñ‹ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¸Ðµ (Ð² Ñ€ÐµÐ´Ð°ÐºÑ†Ð¸Ð¸ nextwindows.ru) Author: Max DELETE Version: 1.0.0 Ð“Ð°Ð´Ð¶ÐµÑ‚ Ñ ÑÐ°Ð¼Ñ‹Ð¼Ð¸ Ð½ÐµÐ¾Ð±Ñ…Ð¾Ð´Ð¸Ð¼Ñ‹Ð¼Ð¸ ÐºÐ½Ð¾Ð¿Ðº...",
                         "category":  "pc-system",
                         "page":  "https://gadgetsrevived.com/2767/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/----nextwindows.ru--69/spegnimento.gadget",
@@ -5041,7 +5050,7 @@
                         "sha256":  "8B4DE810C1C9DE47E9E30E735603AE03311C090AAEEEC8653B65DDB165EF1DEE"
                     },
                     {
-                        "name":  "$(‘clip’).slim",
+                        "name":  "$(â€˜clipâ€™).slim",
                         "description":  "$(\u0027clip\u0027).slim Author: myst!fied Version: .1.04 Simple clipboard gadget",
                         "category":  "tools-utillities",
                         "page":  "https://gadgetsrevived.com/2824/",
@@ -5051,7 +5060,7 @@
                     },
                     {
                         "name":  "NotesX",
-                        "description":  "NotesX Author: Fran Rodríguez Version: 1.0 Notas para tu escritorio",
+                        "description":  "NotesX Author: Fran RodrÃ­guez Version: 1.0 Notas para tu escritorio",
                         "category":  "tools-utillities",
                         "page":  "https://gadgetsrevived.com/2920/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/notesx-5/notesx-by-franchu.gadget",
@@ -5069,7 +5078,7 @@
                     },
                     {
                         "name":  "Shortcut7",
-                        "description":  "Shortcut7 Author: Fran Rodríguez Version: 1.0 Shortcuts to your favorite things",
+                        "description":  "Shortcut7 Author: Fran RodrÃ­guez Version: 1.0 Shortcuts to your favorite things",
                         "category":  "tools-utillities",
                         "page":  "https://gadgetsrevived.com/2953/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/shortcut7-37/shortcut7.gadget",
@@ -5177,7 +5186,7 @@
                     },
                     {
                         "name":  "iLauncher7",
-                        "description":  "iLauncher7 Author: Fran Rodríguez Version: 1.0 Launcher for your favorite things",
+                        "description":  "iLauncher7 Author: Fran RodrÃ­guez Version: 1.0 Launcher for your favorite things",
                         "category":  "tools-utillities",
                         "page":  "https://gadgetsrevived.com/2869/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/ilauncher7-214/ilauncher7.gadget",
@@ -5303,7 +5312,7 @@
                     },
                     {
                         "name":  "Function Finder mini",
-                        "description":  "Function Finder mini Author: Ryan Stemkoski, Pavel Kuzub Version: 1.5 PHP Function Finder – Provides quick ...",
+                        "description":  "Function Finder mini Author: Ryan Stemkoski, Pavel Kuzub Version: 1.5 PHP Function Finder â€“ Provides quick ...",
                         "category":  "tools-utillities",
                         "page":  "https://gadgetsrevived.com/2941/",
                         "download":  "https://gadgetsrevived.com/wp-content/uploads/function-finder-mini-400/phpfunctionfindermini.gadget",
