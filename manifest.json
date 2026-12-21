@@ -220,7 +220,7 @@
                         "restart":  false,
                         "released":  "2026-12-16"
                     },
-    {
+                    {
                         "id":  "R7-0029",
                         "title":  "Mini Panel gadget + nicer Rebirth gadgets",
                         "description":  "New Mini Panel gadget: shut down, restart, sleep, lock or sign out in one click, plus Task Manager and Control Panel (shut down, restart and sign out ask you to click twice). The Rebirth Update and Quick Things gadgets get a cleaner Windows 7 look and a fixed icon.",
@@ -231,10 +231,10 @@
                         "restart":  false,
                         "released":  "2026-12-16"
                     },
-    {
+                    {
                         "id":  "R7-0030",
                         "title":  "ReDefender + game dependencies in Quick Things",
-                        "description":  "ReDefender is a light antivirus for Rebirth 7: it only scans when you ask (quick, full, custom or right-click > Scan with ReDefender), at low priority, and never runs in the background. It never touches Rebirth 7, Classic 7 or Windhawk. The first scan downloads its engine (ClamAV) and virus definitions. Quick Things can now install everything games need in one click.",
+                        "description":  "ReDefender is a light antivirus for Rebirth 7: it only scans when you ask (quick, full, custom or right-click \u003e Scan with ReDefender), at low priority, and never runs in the background. It never touches Rebirth 7, Classic 7 or Windhawk. The first scan downloads its engine (ClamAV) and virus definitions. Quick Things can now install everything games need in one click.",
                         "url":  "patches/R7-0030.cmd",
                         "sha256":  "339B83482E5FB98E24F2BFB882AB2353DF6AA71766036C8B818355874FC6170B",
                         "size":  2831,
@@ -242,7 +242,7 @@
                         "restart":  false,
                         "released":  "2026-12-16"
                     },
-    {
+                    {
                         "id":  "R7-0031",
                         "title":  "Quick Things: fix for apps mistaken for others",
                         "description":  "Quick Things no longer mistakes an installed app for another one whose name is inside it (for example, KatLauncher was shown as ATLauncher and offered an update).",
@@ -253,10 +253,10 @@
                         "restart":  false,
                         "released":  "2026-12-16"
                     },
-    {
+                    {
                         "id":  "R7-0032",
                         "title":  "Internet ReExplorer 0.3: ready for every day",
-                        "description":  "Bring your favorites, history and passwords from Helium, Chrome, Edge, Brave, Opera or any Chromium browser (Tools > Import). ReExplorer now remembers and fills in your passwords, encrypted with your Windows account. Strong ad blocking with EasyList and EasyPrivacy. Experimental: load unpacked Chrome extensions.",
+                        "description":  "Bring your favorites, history and passwords from Helium, Chrome, Edge, Brave, Opera or any Chromium browser (Tools \u003e Import). ReExplorer now remembers and fills in your passwords, encrypted with your Windows account. Strong ad blocking with EasyList and EasyPrivacy. Experimental: load unpacked Chrome extensions.",
                         "url":  "patches/R7-0032.cmd",
                         "sha256":  "BD4B51B506BB2E8063C47B32D118C59CFF6058877B51105B7B11BAFD58C1A691",
                         "size":  1211,
@@ -264,7 +264,7 @@
                         "restart":  false,
                         "released":  "2026-12-16"
                     },
-    {
+                    {
                         "id":  "R7-0033",
                         "title":  "New icon for Rebirth update files",
                         "description":  "Rebirth update packages (.rup) and bundles (.ruup) get their own icon: a purple Windows 7-style box.",
@@ -275,10 +275,10 @@
                         "restart":  false,
                         "released":  "2026-12-16"
                     },
-    {
+                    {
                         "id":  "R7-0034",
                         "title":  "ReExplorer pop-ups + no more frozen firewall alert",
-                        "description":  "Internet ReExplorer opens real pop-up windows when you click (sign in with Google or Microsoft, payments, chats); pop-ups a page opens by itself stay blocked. The Windows Firewall alert that froze on Rebirth 7 no longer appears: new programs stay blocked for incoming connections, and you allow them in Control Panel > Windows Firewall > Allow a program.",
+                        "description":  "Internet ReExplorer opens real pop-up windows when you click (sign in with Google or Microsoft, payments, chats); pop-ups a page opens by itself stay blocked. The Windows Firewall alert that froze on Rebirth 7 no longer appears: new programs stay blocked for incoming connections, and you allow them in Control Panel \u003e Windows Firewall \u003e Allow a program.",
                         "url":  "patches/R7-0034.cmd",
                         "sha256":  "A1F5BFC73F4B7304DA8C12CBCB6DD1896F3F6812A35F72C2CE7894D0BCB2F59C",
                         "size":  1551,
@@ -286,7 +286,7 @@
                         "restart":  false,
                         "released":  "2026-12-16"
                     },
-    {
+                    {
                         "id":  "R7-0035",
                         "title":  "Rebirth Update fixes + firewall alert back on",
                         "description":  "Rebirth Update no longer crashes when you press OK in the update history, and it shows Checking for updates instead of an empty window when opened to install. The Windows Firewall allow-access alert is turned back on (R7-0034 had turned it off).",
@@ -297,10 +297,10 @@
                         "restart":  false,
                         "released":  "2026-12-16"
                     },
-    {
+                    {
                         "id":  "R7-0036",
                         "title":  "ReExplorer: full-screen videos + dark interface",
-                        "description":  "Internet ReExplorer: YouTube and other videos now fill the whole screen when you press their full-screen button (Esc leaves). New dark interface for the toolbars in Tools > Dark interface.",
+                        "description":  "Internet ReExplorer: YouTube and other videos now fill the whole screen when you press their full-screen button (Esc leaves). New dark interface for the toolbars in Tools \u003e Dark interface.",
                         "url":  "patches/R7-0036.cmd",
                         "sha256":  "6BBA7C15A3135EAE884B8E174826776C817246956327F10C92284DCF6F60C4A4",
                         "size":  1155,
@@ -308,7 +308,7 @@
                         "restart":  false,
                         "released":  "2026-12-16"
                     },
-    {
+                    {
                         "id":  "R7-0037",
                         "title":  "Quick Things: Store apps",
                         "description":  "New Store apps page in Quick Things: Microsoft Store apps (UWP/MSIX, like Claude) open from there or from desktop shortcuts it makes, because the Windows 7 Explorer in Rebirth 7 cannot open them.",
@@ -319,7 +319,7 @@
                         "restart":  false,
                         "released":  "2026-12-16"
                     },
-    {
+                    {
                         "id":  "R7-0038",
                         "title":  "Quick Things: title bars, screen savers and gadgets",
                         "description":  "Title Bar Changer (Windows 7 Basic or Classic title bar for one open program, with a red warning), Rebirthed screen savers (remakes of 3D Text, Mystify, Ribbons, Bubbles, 3D Pipes, Starfield and Aurora that work without 3D acceleration) and a catalog of 94 checked community gadgets.",
@@ -330,10 +330,10 @@
                         "restart":  false,
                         "released":  "2026-12-16"
                     },
-    {
+                    {
                         "id":  "R7-0039",
                         "title":  "Rebirth Settings: Windows 7 Beta mode",
-                        "description":  "New option in Rebirth Settings > Look and feel: Windows 7 Beta mode puts the betta fish wallpaper with the Beta watermark (Windows 7, For testing purposes only. Build 7000). It is just a wallpaper, and turning it off brings yours back.",
+                        "description":  "New option in Rebirth Settings \u003e Look and feel: Windows 7 Beta mode puts the betta fish wallpaper with the Beta watermark (Windows 7, For testing purposes only. Build 7000). It is just a wallpaper, and turning it off brings yours back.",
                         "url":  "patches/R7-0039.cmd",
                         "sha256":  "BCD9AD715270EEBEABC562E38033E1AE4B08087055E5353C550C161A9F00563D",
                         "size":  1450,
@@ -341,7 +341,7 @@
                         "restart":  false,
                         "released":  "2026-12-16"
                     },
-    {
+                    {
                         "id":  "R7-0040",
                         "title":  "Quick Things: big previews",
                         "description":  "Click a thumbnail in Quick Things (wallpapers, themes, gadgets, Store apps) to see it big. Click again or press Esc to close.",
@@ -352,7 +352,7 @@
                         "restart":  false,
                         "released":  "2026-12-16"
                     },
-    {
+                    {
                         "id":  "R7-0041",
                         "title":  "Quick Things: Gadgets page fix",
                         "description":  "Fixes the Gadgets page in Quick Things: the rows were narrow and the Install button covered the gadget.",
@@ -366,7 +366,7 @@
                     {
                         "id":  "R7-0042",
                         "title":  "Windows 7 Beta accessories (Rebirthed)",
-                        "description":  "Remakes of Paint, Calculator, Sticky Notes and Snipping Tool as they looked in Windows 7 build 7000. They show up in the Start menu while Windows 7 Beta mode (Rebirth Settings) is on. Not Microsoft's originals.",
+                        "description":  "Remakes of Paint, Calculator, Sticky Notes and Snipping Tool as they looked in Windows 7 build 7000. They show up in the Start menu while Windows 7 Beta mode (Rebirth Settings) is on. Not Microsoft\u0027s originals.",
                         "url":  "patches/R7-0042.cmd",
                         "sha256":  "F42A4C0699A26A0CAD0EC5D93A962983375995A59D91D3C04459D4B83F97DF2E",
                         "size":  1693,
@@ -381,6 +381,17 @@
                         "url":  "patches/R7-0043.cmd",
                         "sha256":  "EB2DB587676377D28DDF75FADB994635CBAF80D2A75886FE24618C081DBF6949",
                         "size":  3016,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-21"
+                    },
+                    {
+                        "id":  "R7-0044",
+                        "title":  "Windows Live Messenger Rebirthed",
+                        "description":  "Windows Live Messenger Rebirthed: patches your own Messenger 2009 so it signs in to the Rebirth Live server (create a Rebirth Live ID, chat with friends and with the KatGPT bot). Undo patch puts everything back. Nothing starts with Windows. Quick Things: Optimixer. Rebirth Settings: dark mode and Aero wallpaper maker.",
+                        "url":  "patches/R7-0044.cmd",
+                        "sha256":  "63FE6D848E9234ED63B20913523D553975E7A5447AE0D682F4631BEE0F797F0D",
+                        "size":  1890,
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-21"
