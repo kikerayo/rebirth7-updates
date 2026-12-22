@@ -428,6 +428,17 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-22"
+                    },
+                    {
+                        "id":  "R7-0048",
+                        "title":  "Windows 7 online services",
+                        "description":  "Brings back services that Microsoft closed. Everything is in Quick Things and off until you turn it on. Windows Media Player: album art and album and CD information work again (with MusicBrainz and the Cover Art Archive), plus a store made for Rebirth 7 with free Creative Commons music from the Internet Archive. When an album lacks information, the player sends its song details to Rebirth 7\u0027s server, which saves nothing. Games Explorer: add your Steam games, or any other, with box art and details from Steam. Get more themes online: the link opens the themes of Quick Things. Windows version per app: now a program can also believe it\u0027s on Windows 8.1, 10 or 11 (only the version number changes). All except Games Explorer need Windhawk and put code inside programs: don\u0027t use them with online games.",
+                        "url":  "patches/R7-0048.cmd",
+                        "sha256":  "E8C816C711743EF866EDBF0E755A765312DDAEFB8B44E98B49F3A5B7F0673194",
+                        "size":  1270,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-22"
                     }
                 ]
 }
