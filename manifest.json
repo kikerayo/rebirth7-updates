@@ -417,6 +417,17 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-22"
+                    },
+                    {
+                        "id":  "R7-0047",
+                        "title":  "Accuracy Changes",
+                        "description":  "Adds small Windows 7 details made by the community with Windhawk: Flip 3D, taskbar on every monitor, Windows 7 balloon notifications, film strip on video thumbnails, Unblock button and Aero progress bars. Needs Windhawk. Then it asks if your PC is ok: if you don\u0027t answer, everything it added is undone. Riskier mods are optional and off. These mods load code into Windows: save your work first. The authors are named in the window.",
+                        "url":  "patches/R7-0047.cmd",
+                        "sha256":  "3AE7FD77BA1A69000230E97E1AACC4D6865B1891B683B41408F2EC952BE71591",
+                        "size":  1127,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-22"
                     }
                 ]
 }
