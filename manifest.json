@@ -439,6 +439,17 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-22"
+                    },
+                    {
+                        "id":  "R7-0049",
+                        "title":  "Windows Live Messenger connects by itself",
+                        "description":  "Messenger now turns on the Rebirth Live bridge by itself, whichever shortcut you open it from. Before, the normal shortcut said you could not sign in. The bridge stops when you close Messenger, and nothing starts with Windows. If you do not use Messenger, nothing changes.",
+                        "url":  "patches/R7-0049.cmd",
+                        "sha256":  "776284F15FDE494929B3605B89E9BF23FD66F1BDF584C4F30320C2E6A779B9FD",
+                        "size":  1481,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-22"
                     }
                 ]
 }
