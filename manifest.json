@@ -406,6 +406,17 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-21"
+                    },
+                    {
+                        "id":  "R7-0046",
+                        "title":  "Rebirth 7 Feedback, Quick Fixes and AI opinion in ReDefender",
+                        "description":  "Rebirth 7 Feedback: send bugs and ideas without an account, see the answer, delete what you sent, and share your PC model only if you want. Quick Things has a new Quick Fixes page: firewall page (with undo), sound, printer, internet and icons. ReDefender can ask KatGPT\u0027s AI about a file you choose: it is off until you turn it on, you see everything before it is sent, and programs are never uploaded (for scripts, the start of their text is included). Nothing starts with Windows and nothing is sent by itself.",
+                        "url":  "patches/R7-0046.cmd",
+                        "sha256":  "7C46FB18E1BF148BA59B0215F383770816BD5347FD29A93DE4E65672EF2FC8AF",
+                        "size":  2247,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-22"
                     }
                 ]
 }
