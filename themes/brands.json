@@ -1,0 +1,1193 @@
+{
+ "version": 1,
+ "brands": [
+  {
+   "id": "acer",
+   "name": "Acer",
+   "match": "^acer",
+   "themes": [
+    {
+     "id": "acer",
+     "name": "Acer",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "Acer Aspire X3400",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Acer02.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Acer%2FAspire%2FAcer%20Aspire%20X3400%20%28Windows%207%29%2FAcer02.jpg",
+       "sha256": "14724be6f2ca7e433e3dada384644c40ec46f6b954dc80d1f785f3922d895f3b",
+       "size": 599757
+      },
+      {
+       "name": "Acer03.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Acer%2FAspire%2FAcer%20Aspire%20X3400%20%28Windows%207%29%2FAcer03.jpg",
+       "sha256": "27d31289f4c4d30bc438c973511f18b413abd2480cd0a6d4e3571d564611af8a",
+       "size": 850964
+      },
+      {
+       "name": "Acer04.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Acer%2FAspire%2FAcer%20Aspire%20X3400%20%28Windows%207%29%2FAcer04.jpg",
+       "sha256": "6d10d1ad95370985f9188d136d355eb8759a2acf8eb59ea03326b9f5e69cd35f",
+       "size": 593135
+      },
+      {
+       "name": "Acer05.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Acer%2FAspire%2FAcer%20Aspire%20X3400%20%28Windows%207%29%2FAcer05.jpg",
+       "sha256": "abd39a7ea72c432f792efe5ea78154821a9a60f2d8f6e78062cc6412c1c22be9",
+       "size": 721806
+      },
+      {
+       "name": "Acer06.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Acer%2FAspire%2FAcer%20Aspire%20X3400%20%28Windows%207%29%2FAcer06.jpg",
+       "sha256": "f3a313498a30016d0083cfac83ee1dbeafded2728fb8e9bb7e0370151423e56e",
+       "size": 615375
+      },
+      {
+       "name": "acer01.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Acer%2FAspire%2FAcer%20Aspire%20X3400%20%28Windows%207%29%2Facer01.jpg",
+       "sha256": "3d9d4c4991060a1dbb2ce7d8874b62172ef945612c4f363f5e7443f25b3e4d4a",
+       "size": 720154
+      }
+     ]
+    },
+    {
+     "id": "acer-one",
+     "name": "Acer Aspire",
+     "color": "6B74B8FC",
+     "auto": false,
+     "from": "Acer Aspire 5742",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Acer02.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Acer%2FAspire%2FAcer%20Aspire%205742%20%28Windows%207%29%2FAcer02.jpg",
+       "sha256": "86928c35759449c887a9c7d534e259d943f1c9b4db78da164a4d7a5c8e7803b2",
+       "size": 628457
+      },
+      {
+       "name": "Acer03.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Acer%2FAspire%2FAcer%20Aspire%205742%20%28Windows%207%29%2FAcer03.jpg",
+       "sha256": "2f8572aa072195841056ccf3fd5201efde6d72837fd742f2dd204c02581c96fe",
+       "size": 545961
+      },
+      {
+       "name": "acer01.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Acer%2FAspire%2FAcer%20Aspire%205742%20%28Windows%207%29%2Facer01.jpg",
+       "sha256": "5fc24d2b32b1e1f7b018750edd2400d70ac8a844457dace48f4e450b8c2c4662",
+       "size": 543097
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alienware",
+   "name": "Alienware",
+   "match": "^alienware",
+   "themes": [
+    {
+     "id": "alienware",
+     "name": "Alienware",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "Alienware 2009",
+     "page": "https://archive.org/details/aw-co-5",
+     "files": [
+      {
+       "name": "AW-CO1.jpg",
+       "url": "https://archive.org/download/aw-co-5/AW-CO1.jpg",
+       "sha256": "18e1fd2fa2d70a72b4e801e04187af4ed509b060b8bfd5952f9b47c3f6ce7a9f",
+       "size": 201876
+      },
+      {
+       "name": "AW-CO2.jpg",
+       "url": "https://archive.org/download/aw-co-5/AW-CO2.jpg",
+       "sha256": "f3392ae17e7a9e3f40a63765476c4b4d563c4676593ba51b6e146493589b66e9",
+       "size": 287732
+      },
+      {
+       "name": "AW-CO3.jpg",
+       "url": "https://archive.org/download/aw-co-5/AW-CO3.jpg",
+       "sha256": "d8ba4d4562aca77adf748c69b363fa654a80b2f089622a9931dab84f18a14c74",
+       "size": 361078
+      },
+      {
+       "name": "AW-CO4.jpg",
+       "url": "https://archive.org/download/aw-co-5/AW-CO4.jpg",
+       "sha256": "bfd4a0af40ce2d1e128ea7f5e575b1baf7b4420fd0c27db575af8cef16dabd40",
+       "size": 662518
+      },
+      {
+       "name": "AW-CO5.jpg",
+       "url": "https://archive.org/download/aw-co-5/AW-CO5.jpg",
+       "sha256": "bb626b6f6f400c3d8c618319b7172f72dc92a8167c5e5609ce5aad6ac4b4127b",
+       "size": 2205571
+      },
+      {
+       "name": "AW-CO6.jpg",
+       "url": "https://archive.org/download/aw-co-5/AW-CO6.jpg",
+       "sha256": "e912765b585d4c2174b52fe674e53df6de31c2d3d90b8160b0545548085393a3",
+       "size": 211347
+      },
+      {
+       "name": "AW-CO7.jpg",
+       "url": "https://archive.org/download/aw-co-5/AW-CO7.jpg",
+       "sha256": "9c0a6711c3085b23d8a893a4e90b62166afc1951831c22f9c129ae702c0ac164",
+       "size": 229903
+      },
+      {
+       "name": "AW-CO8.jpg",
+       "url": "https://archive.org/download/aw-co-5/AW-CO8.jpg",
+       "sha256": "1011ae9efc6070f255629f087c8fe3a9f7b27d94b2f210f67af2792f2865bd24",
+       "size": 197074
+      },
+      {
+       "name": "AW-CO9.jpg",
+       "url": "https://archive.org/download/aw-co-5/AW-CO9.jpg",
+       "sha256": "ad2999ef002104c82e0c59dc7840f325ee794dacc08b7ae63a49e27dbcce832d",
+       "size": 195768
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "asus",
+   "name": "ASUS",
+   "match": "^asus",
+   "themes": [
+    {
+     "id": "asus",
+     "name": "ASUS",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "ASUS N53SV",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "ASUS.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/ASUS%2FN%20series%2FASUS%20N53SV%20%28Windows%207%29%2FASUS.jpg",
+       "sha256": "5d9213a7598b4191a09a3fae41f63547dfa30ec0a5739d9adf43fce6ff98c1af",
+       "size": 425962
+      },
+      {
+       "name": "ASUS3.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/ASUS%2FN%20series%2FASUS%20N53SV%20%28Windows%207%29%2FASUS3.JPG",
+       "sha256": "ced3177b282686cde02559d2bdd9134998fa08b3d781909519574eebd38abdca",
+       "size": 774095
+      }
+     ]
+    },
+    {
+     "id": "asus-rog",
+     "name": "ASUS ROG",
+     "color": "6B74B8FC",
+     "auto": "ROG|Republic|^G[0-9]{2}|STRIX",
+     "from": "ASUS G74Sx",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "ASUS.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/ASUS%2FG%20Series%2FASUS%20G74Sx%20%28Windows%207%29%2FASUS.jpg",
+       "sha256": "9a3711821129dd4897dfda5c2b979e03882d8910ae761431bab443453b91b846",
+       "size": 925231
+      },
+      {
+       "name": "ASUS2.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/ASUS%2FG%20Series%2FASUS%20G74Sx%20%28Windows%207%29%2FASUS2.jpg",
+       "sha256": "bbc90815153cd0629dfbbebf70231a33550e5ba57d208073369632ac81288123",
+       "size": 563130
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "compaq",
+   "name": "Compaq",
+   "match": "^compaq",
+   "themes": [
+    {
+     "id": "compaq",
+     "name": "Compaq Presario",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "Compaq Presario CQ62, CQ40",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Red_Prism.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Compaq%2FPresario%2FCompaq%20Presario%20CQ62%20%28Windows%207%29%2FRed_Prism.jpg",
+       "sha256": "999eb355cfb183ae422a57ad0180097d77e0f85147c121ae57d20500be6d4a3a",
+       "size": 222105
+      },
+      {
+       "name": "PR_Dots_1600x900.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Compaq%2FPresario%2FCompaq%20Presario%20CQ40%20%28Windows%207%29%2FPR_Dots_1600x900.jpg",
+       "sha256": "1a784b86810bf9f31b2c57836a2888bd3d9a6c3ae3fcfaac10ab0b2a9131ac82",
+       "size": 590039
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dell",
+   "name": "Dell",
+   "match": "^dell",
+   "themes": [
+    {
+     "id": "dell",
+     "name": "Dell",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "Dell OptiPlex 790",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Win7 Blue 1920x1200.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Dell%2FOptiPlex%2FDell%20OptiPlex%20790%20%28Windows%207%29%2FWin7%20Blue%201920x1200.jpg",
+       "sha256": "b116cafbdc063072c2866ec984a8602a8e432ff11c5551d3553c7121f58230e9",
+       "size": 221791
+      },
+      {
+       "name": "Win7 Brown 1920x1200.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Dell%2FOptiPlex%2FDell%20OptiPlex%20790%20%28Windows%207%29%2FWin7%20Brown%201920x1200.jpg",
+       "sha256": "3f4ccc98a62bb8cd1b49266fdde9dd0390908ebd53f63be231471e04613d1a6b",
+       "size": 350490
+      },
+      {
+       "name": "Win7 Chrome 1920x1200.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Dell%2FOptiPlex%2FDell%20OptiPlex%20790%20%28Windows%207%29%2FWin7%20Chrome%201920x1200.jpg",
+       "sha256": "55958aa4a6aa104737fe628b1e83106f13197636ec85493b104504e1826c617c",
+       "size": 598722
+      },
+      {
+       "name": "Win7 Green 1920x1200.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Dell%2FOptiPlex%2FDell%20OptiPlex%20790%20%28Windows%207%29%2FWin7%20Green%201920x1200.jpg",
+       "sha256": "368ac527a644960ed2b15b104f7373e6f2b101449fac4b3be0a2a6ef5b7518cf",
+       "size": 374028
+      },
+      {
+       "name": "Win7 LtBlue 1920x1200.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Dell%2FOptiPlex%2FDell%20OptiPlex%20790%20%28Windows%207%29%2FWin7%20LtBlue%201920x1200.jpg",
+       "sha256": "eb05a20e14fc1ed94c79faf86fe197e143adc4fdbd90db160feab8a35102c333",
+       "size": 349815
+      },
+      {
+       "name": "Win7 Orange 1920x1200.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Dell%2FOptiPlex%2FDell%20OptiPlex%20790%20%28Windows%207%29%2FWin7%20Orange%201920x1200.jpg",
+       "sha256": "67ed59f8bbcca850b41812e00dedf71d8e01399f5f0f8b948f0d09cf5da45941",
+       "size": 365166
+      },
+      {
+       "name": "Win7 Pink 1920x1200.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Dell%2FOptiPlex%2FDell%20OptiPlex%20790%20%28Windows%207%29%2FWin7%20Pink%201920x1200.jpg",
+       "sha256": "ccd2d220d3007a1ee2b4f3aa9f93d32170be7bae622dce03825e4f4348a4ca20",
+       "size": 301217
+      },
+      {
+       "name": "Win7 Purple 1920x1200.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Dell%2FOptiPlex%2FDell%20OptiPlex%20790%20%28Windows%207%29%2FWin7%20Purple%201920x1200.jpg",
+       "sha256": "d95b65423642b0d9c52d99269ef026540a9c7aa7a392505293fbe7bf85003918",
+       "size": 286489
+      },
+      {
+       "name": "Win7 Red 1920x1200.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Dell%2FOptiPlex%2FDell%20OptiPlex%20790%20%28Windows%207%29%2FWin7%20Red%201920x1200.jpg",
+       "sha256": "1cb6c00cefe1bb41e6577535c303adf8672962c83067a0f910cf48e4401c955c",
+       "size": 265044
+      },
+      {
+       "name": "Win7 Yellow 1920x1200.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Dell%2FOptiPlex%2FDell%20OptiPlex%20790%20%28Windows%207%29%2FWin7%20Yellow%201920x1200.jpg",
+       "sha256": "4fc998bafe814f3e3e802f9bf1213ddef2ebb55e515fffa66518be92cfa16c37",
+       "size": 360866
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emachines",
+   "name": "eMachines",
+   "match": "^emachines",
+   "themes": [
+    {
+     "id": "emachines",
+     "name": "eMachines",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "eMachines E730",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "eMachines01.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/eMachines%2FeMachines%20but%20acer%2FeMachines%20E730%20%28Windows%207%29%2FeMachines01.jpg",
+       "sha256": "4f2c2ef78203fc59776692be0d7b7679d22f5d714e02056108b415fc601fc830",
+       "size": 512349
+      },
+      {
+       "name": "eMachines02.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/eMachines%2FeMachines%20but%20acer%2FeMachines%20E730%20%28Windows%207%29%2FeMachines02.jpg",
+       "sha256": "75736ddeb5783acad53f31c17194aa4cc030a647a9ea65776f47837aafbfaf3b",
+       "size": 493067
+      },
+      {
+       "name": "eMachines03.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/eMachines%2FeMachines%20but%20acer%2FeMachines%20E730%20%28Windows%207%29%2FeMachines03.jpg",
+       "sha256": "5b14b7fe1aa512961da9db9cf224edfbbe1c14b198596ed76e7134b698072bb1",
+       "size": 700707
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gateway",
+   "name": "Gateway",
+   "match": "^gateway",
+   "themes": [
+    {
+     "id": "gateway",
+     "name": "Gateway",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "Gateway One ZX4800",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Gateway01.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Gateway%2FGateway%20but%20acer%2FGateway%20One%20ZX4800%20%28Windows%207%29%2FGateway01.jpg",
+       "sha256": "4e284ff69ef73e83b13ddf9ceba53b6ee879d3510a4afc97d452a11aad30387b",
+       "size": 546000
+      },
+      {
+       "name": "Gateway02.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Gateway%2FGateway%20but%20acer%2FGateway%20One%20ZX4800%20%28Windows%207%29%2FGateway02.jpg",
+       "sha256": "1f93514fe0c5bb48bd7b43ba5a368efbc32500d788384b8193e3e4693307c14e",
+       "size": 120514
+      },
+      {
+       "name": "Gateway03.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Gateway%2FGateway%20but%20acer%2FGateway%20One%20ZX4800%20%28Windows%207%29%2FGateway03.jpg",
+       "sha256": "4be3a050844fad6c998c2d7f7924d588c7a98b684420045c010f355ff761db83",
+       "size": 243778
+      },
+      {
+       "name": "Gateway04.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Gateway%2FGateway%20but%20acer%2FGateway%20One%20ZX4800%20%28Windows%207%29%2FGateway04.jpg",
+       "sha256": "fdd8c823d09de853f5277fa8e28064b37c60c0bcae4effff902dd3d841051e62",
+       "size": 241721
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gigabyte",
+   "name": "Gigabyte",
+   "match": "^gigabyte",
+   "themes": [
+    {
+     "id": "gigabyte",
+     "name": "Gigabyte",
+     "color": "54FCFCFC",
+     "auto": true,
+     "from": "Gigabyte",
+     "page": "https://archive.org/details/gigabytetheme",
+     "files": [
+      {
+       "name": "WALLPAPER.jpg",
+       "url": "https://archive.org/download/gigabytetheme/gigabytetheme.rar/WALLPAPER.jpg",
+       "sha256": "699f7e6efb1588b50fcf5daa215a23bdef1dbe9cf85edaf9b6994b23eac9fcda",
+       "size": 247593
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hp",
+   "name": "HP",
+   "match": "^(hp\\b|hewlett)",
+   "themes": [
+    {
+     "id": "hp",
+     "name": "HP",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "HP Pavilion P6243W",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "HP_1.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FPavilion%2FHP%20Pavilion%20P6243W%20%28Windows%207%29%2FHP_1.jpg",
+       "sha256": "792804ac814a3a864b0d2462225c61352813fca833408af44d78f2fc0e91239f",
+       "size": 116802
+      },
+      {
+       "name": "HP_2.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FPavilion%2FHP%20Pavilion%20P6243W%20%28Windows%207%29%2FHP_2.jpg",
+       "sha256": "91a8d70a8a70e90f0ad5d0ae41bf6b699a5620ae09c03ba34bdfe6cfd511c3ba",
+       "size": 463841
+      },
+      {
+       "name": "HP_3.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FPavilion%2FHP%20Pavilion%20P6243W%20%28Windows%207%29%2FHP_3.jpg",
+       "sha256": "70b13c7a81399c16b61b268641a0d9aa18da457d3393808157f46d431cafdf54",
+       "size": 162093
+      }
+     ]
+    },
+    {
+     "id": "hp-pavilion",
+     "name": "HP Pavilion",
+     "color": "6B74B8FC",
+     "auto": "Pavilion",
+     "from": "HP Pavilion DV6",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Arrival.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FPavilion%2FHP%20Pavilion%20DV6-6B54ER%20%28Windows%207%29%2FArrival.jpg",
+       "sha256": "88b1ec87444d5a7270291f84ad68a49639264f19bc6ffe8b4b570cf901a97b86",
+       "size": 467622
+      },
+      {
+       "name": "Calluna.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FPavilion%2FHP%20Pavilion%20DV6-6B54ER%20%28Windows%207%29%2FCalluna.jpg",
+       "sha256": "ed25503a00573f2b45fbad8a75a1661dc3b3c5d9e167a456ccb650d70a401d5b",
+       "size": 443200
+      },
+      {
+       "name": "Carnival.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FPavilion%2FHP%20Pavilion%20DV6-6B54ER%20%28Windows%207%29%2FCarnival.jpg",
+       "sha256": "1b9ab811f3e1fd0c941dc19ba944f7ae03188fe8f79bcbd9dc49750c3c57650d",
+       "size": 976584
+      },
+      {
+       "name": "First_Breath.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FPavilion%2FHP%20Pavilion%20DV6-6B54ER%20%28Windows%207%29%2FFirst_Breath.jpg",
+       "sha256": "ce4574f07c3c83ee886b0e49704e45bebf6e80b9f052890fc87d33b3309f7131",
+       "size": 500392
+      },
+      {
+       "name": "Holi.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FPavilion%2FHP%20Pavilion%20DV6-6B54ER%20%28Windows%207%29%2FHoli.jpg",
+       "sha256": "6cc1b37125dd8610904e116709d867da5814a3c3e73518efad0188f6d6397555",
+       "size": 800290
+      },
+      {
+       "name": "Hope.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FPavilion%2FHP%20Pavilion%20DV6-6B54ER%20%28Windows%207%29%2FHope.jpg",
+       "sha256": "b9b71dc0eaac918d67927a442822abfdb5504208f74a39d7585b0895e9ff1b9c",
+       "size": 652676
+      },
+      {
+       "name": "Monarch.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FPavilion%2FHP%20Pavilion%20DV6-6B54ER%20%28Windows%207%29%2FMonarch.jpg",
+       "sha256": "f3b1b55192502aa92dbdae14ad3c3da22220c5d488418f6fb8d3732c94aa79fa",
+       "size": 542416
+      },
+      {
+       "name": "Paeonia.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FPavilion%2FHP%20Pavilion%20DV6-6B54ER%20%28Windows%207%29%2FPaeonia.jpg",
+       "sha256": "a6fd00d4d2a161869a0aeebd153d04b9593bb0f1f590245c25ccc7df4e9859d3",
+       "size": 809711
+      },
+      {
+       "name": "Renewal.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FPavilion%2FHP%20Pavilion%20DV6-6B54ER%20%28Windows%207%29%2FRenewal.jpg",
+       "sha256": "84310e7cc9f418695456bece3e40d6aa8b64d74af1dfd550fc74c7a814c6e28e",
+       "size": 764295
+      },
+      {
+       "name": "Simplicity.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FPavilion%2FHP%20Pavilion%20DV6-6B54ER%20%28Windows%207%29%2FSimplicity.jpg",
+       "sha256": "1a58c0df595bb2cffcece5adea1681776887832c0c402c94c70f9711ebb3667d",
+       "size": 708270
+      },
+      {
+       "name": "Songkran.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FPavilion%2FHP%20Pavilion%20DV6-6B54ER%20%28Windows%207%29%2FSongkran.jpg",
+       "sha256": "4dafb6cf5ba99b5b549d9ada396bbc2210fb80dcc883f8dd2fb9ea85decf5426",
+       "size": 629014
+      },
+      {
+       "name": "Syringa.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FPavilion%2FHP%20Pavilion%20DV6-6B54ER%20%28Windows%207%29%2FSyringa.jpg",
+       "sha256": "4ab53d972aeb3bc0eae2f78fb1508433bce3c8a7f2c03b491c5817c3d1c7980c",
+       "size": 953176
+      }
+     ]
+    },
+    {
+     "id": "hp-elitebook",
+     "name": "HP EliteBook",
+     "color": "6B74B8FC",
+     "auto": "EliteBook|ProBook|EliteDesk|ProDesk|ZBook",
+     "from": "HP EliteBook 8460p",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Hewlett_1920x1080.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FEliteBook%2FHP%20EliteBook%208460p%20%28Windows%207%29%2F1920x1080%2FHewlett_1920x1080.jpg",
+       "sha256": "1837768ab28eed654a45b53c34ef520c181d2c0f3ef0ce402c83f29b706d85b9",
+       "size": 854754
+      },
+      {
+       "name": "Second_1920x1080.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FEliteBook%2FHP%20EliteBook%208460p%20%28Windows%207%29%2F1920x1080%2FSecond_1920x1080.jpg",
+       "sha256": "df76bbc27984288b516a45f1261386b83695957bf5f29991ccb55d1010c2dddc",
+       "size": 1075597
+      },
+      {
+       "name": "Third_1920x1080.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Hewlett-Packard%20%28HP%29%2FEliteBook%2FHP%20EliteBook%208460p%20%28Windows%207%29%2F1920x1080%2FThird_1920x1080.jpg",
+       "sha256": "b86c9d5201acfe415ee7b45880a0a2ccef7cd5118bca932be131c7297cf0b1fe",
+       "size": 836643
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lenovo",
+   "name": "Lenovo",
+   "match": "^lenovo",
+   "themes": [
+    {
+     "id": "lenovo-1",
+     "name": "Lenovo 1",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "Lenovo B560",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Lenovo_11.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_1%2FLenovo_11.jpg",
+       "sha256": "423654774828e877461e59287a13da628013a861cf13833cdfa6662e8d1ad3ed",
+       "size": 443808
+      },
+      {
+       "name": "Lenovo_12.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_1%2FLenovo_12.jpg",
+       "sha256": "7a3cd80e04ca8d037f59bff93c8414d759bd1b0dbeb5598558c3c0e83e1a607e",
+       "size": 277018
+      },
+      {
+       "name": "Lenovo_13.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_1%2FLenovo_13.jpg",
+       "sha256": "c85ff531c274ca27e1d86ce2fe471dd440b79093b1b253f689e253d6d454f23c",
+       "size": 319030
+      },
+      {
+       "name": "Lenovo_14.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_1%2FLenovo_14.jpg",
+       "sha256": "51622b994c7742b98166a560ae5b5b2ab3bc338f5cfc80994c75a200431aaf52",
+       "size": 273260
+      },
+      {
+       "name": "Lenovo_15.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_1%2FLenovo_15.jpg",
+       "sha256": "1cb0621704b0fa88f25bc5d7cf3c30af68b1c10e4c618281ada7e952fc305220",
+       "size": 306957
+      },
+      {
+       "name": "Lenovo_16.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_1%2FLenovo_16.jpg",
+       "sha256": "6d5e302a55217d99def29cfbe0457b1b854b5b890da4989b893312d4adfc88ae",
+       "size": 290953
+      }
+     ]
+    },
+    {
+     "id": "lenovo-2",
+     "name": "Lenovo 2",
+     "color": "6B74B8FC",
+     "auto": false,
+     "from": "Lenovo B560",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Lenovo_21.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_2%2FLenovo_21.jpg",
+       "sha256": "2e483d0bf4a35042935918a4826bcb4cb2585529e0bb9ea517f5ca269c1c092f",
+       "size": 780019
+      },
+      {
+       "name": "Lenovo_22.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_2%2FLenovo_22.jpg",
+       "sha256": "13d1ead02a83396d98d6cca8ce6dcb70508c3c24f0336da5e3dba0cf893f3f3a",
+       "size": 931674
+      },
+      {
+       "name": "Lenovo_23.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_2%2FLenovo_23.jpg",
+       "sha256": "f2c0508b5d9814cda5bfaa25b7db1997daff5c1f777aa0c1880db5ba693542f5",
+       "size": 835072
+      },
+      {
+       "name": "Lenovo_24.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_2%2FLenovo_24.jpg",
+       "sha256": "ce3e669bc069ac97cf82911f8753dca98795132611b24ba435e99498eca7dd7d",
+       "size": 886316
+      }
+     ]
+    },
+    {
+     "id": "lenovo-3",
+     "name": "Lenovo 3",
+     "color": "6B74B8FC",
+     "auto": false,
+     "from": "Lenovo B560",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Lenovo_31.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_3%2FLenovo_31.jpg",
+       "sha256": "6401ab4f058702bcdc381c811c0e43279fbc3551091ca5a92bb3e4c37b48c766",
+       "size": 280817
+      },
+      {
+       "name": "Lenovo_32.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_3%2FLenovo_32.jpg",
+       "sha256": "98dfdc283d33eef8d3e72544ae0e3ec2d320d22940364ddcfc0947a0a17dae1b",
+       "size": 313418
+      },
+      {
+       "name": "Lenovo_33.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_3%2FLenovo_33.jpg",
+       "sha256": "5731e4f54f7d0d4e5d04e90717573c4df86936d0ae4ad1db9e017a0047ca08f3",
+       "size": 284689
+      },
+      {
+       "name": "Lenovo_34.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_3%2FLenovo_34.jpg",
+       "sha256": "a03a8dccb9638426ba565c5ea047c11c62f83474d879e730964df06743e34ff4",
+       "size": 299338
+      }
+     ]
+    },
+    {
+     "id": "lenovo-4",
+     "name": "Lenovo 4",
+     "color": "6B74B8FC",
+     "auto": false,
+     "from": "Lenovo B560",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Lenovo_41.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_4%2FLenovo_41.jpg",
+       "sha256": "09e172f0d9c9d28be7392701e0ab8060a6ce2b36d375754fa80663995a433aef",
+       "size": 2928858
+      },
+      {
+       "name": "Lenovo_42.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_4%2FLenovo_42.jpg",
+       "sha256": "98733fa3495e8c9320c155a50c77d7672c456836a998249570e872141dc31f40",
+       "size": 3018738
+      },
+      {
+       "name": "Lenovo_43.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_4%2FLenovo_43.jpg",
+       "sha256": "2ddc231198032c1b83e049818abddfb193f0a9a5a1273467d6dde58433f062d3",
+       "size": 2955311
+      },
+      {
+       "name": "Lenovo_44.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FB%20series%2FLenovo%20B560%20%28Windows%207%29%2FLenovo_4%2FLenovo_44.jpg",
+       "sha256": "e765ac7fb7ef92b6f5e3490c4c2606a63bbe14252f0ddf79e24b9935414d098b",
+       "size": 2919762
+      }
+     ]
+    },
+    {
+     "id": "thinkpad",
+     "name": "ThinkPad",
+     "color": "6B74B8FC",
+     "auto": "Think(Pad|Centre|Station|Book)",
+     "from": "ThinkPad T420",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Think_Black.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FThinkPad%2FLenovo%20ThinkPad%20T420%20%28Windows%207%29%2FThink_Black.jpg",
+       "sha256": "15404569c470bf596f490ee8ed25a6426c8194115cb0ac6fc723768e7e4bcf25",
+       "size": 38291
+      },
+      {
+       "name": "Think_Blue.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FThinkPad%2FLenovo%20ThinkPad%20T420%20%28Windows%207%29%2FThink_Blue.jpg",
+       "sha256": "f8758da183b8628a374aea48682e0c70fcf4e78aa697aa6d275ba46c81637973",
+       "size": 49391
+      },
+      {
+       "name": "Think_White.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Lenovo%2FThinkPad%2FLenovo%20ThinkPad%20T420%20%28Windows%207%29%2FThink_White.jpg",
+       "sha256": "4379b6cbe9391b88b5bd0f070e1204fd53cff96f6ff5204e22cbc67dceef578c",
+       "size": 39042
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lg",
+   "name": "LG",
+   "match": "^lg\\b",
+   "themes": [
+    {
+     "id": "lg",
+     "name": "LG",
+     "color": "54FCFCFC",
+     "auto": true,
+     "from": "LG",
+     "page": "https://archive.org/details/LG-OEM",
+     "files": [
+      {
+       "name": "WALLPAPER.jpg",
+       "url": "https://archive.org/download/LG-OEM/LG%20OEM.zip/LG%20OEM%2FWALLPAPER.jpg",
+       "sha256": "4947af12983448d8e53e1d522c5db1b5040c27fc1a437886691626bfa2251aae",
+       "size": 238309
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "msi",
+   "name": "MSI",
+   "match": "^(msi\\b|micro-star)",
+   "themes": [
+    {
+     "id": "msi",
+     "name": "MSI",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "MSI",
+     "page": "https://archive.org/details/win7wallpaper_202603",
+     "files": [
+      {
+       "name": "win7wallpaper.jpg",
+       "url": "https://archive.org/download/win7wallpaper_202603/win7wallpaper.jpg",
+       "sha256": "287cecb25a0335f47197696c877d61714c93a360b944589f10451e6aee71eced",
+       "size": 868066
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "packardbell",
+   "name": "Packard Bell",
+   "match": "^packard ?bell",
+   "themes": [
+    {
+     "id": "packardbell",
+     "name": "Packard Bell",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "Packard Bell iMedia S3720",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "PackardBell01.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Packard%20Bell%2FiMedia%2FPackard%20Bell%20iMedia%20S3720%20%28Windows%207%29%2FPackardBell01.jpg",
+       "sha256": "3b1f8340f738b4727bc0456c7bb33a394217a7ea2851af4b8c8eee916d0cfecf",
+       "size": 618313
+      },
+      {
+       "name": "PackardBell02.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Packard%20Bell%2FiMedia%2FPackard%20Bell%20iMedia%20S3720%20%28Windows%207%29%2FPackardBell02.jpg",
+       "sha256": "fb7fc888ee3734245bed007eb50b7b3557e4f385a5d0f7d6a585c46ac2654bfe",
+       "size": 1668380
+      },
+      {
+       "name": "PackardBell03.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Packard%20Bell%2FiMedia%2FPackard%20Bell%20iMedia%20S3720%20%28Windows%207%29%2FPackardBell03.jpg",
+       "sha256": "729e1078db6110ce5657e911d9b039d593dfd0a0d96eff23d3e254ccfc3a5c16",
+       "size": 685383
+      },
+      {
+       "name": "PackardBell04.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Packard%20Bell%2FiMedia%2FPackard%20Bell%20iMedia%20S3720%20%28Windows%207%29%2FPackardBell04.jpg",
+       "sha256": "63a481074defdfcfa7c974a40f082a2ecb84de58b729c0121596ddaddee161ea",
+       "size": 956080
+      },
+      {
+       "name": "PackardBell05.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Packard%20Bell%2FiMedia%2FPackard%20Bell%20iMedia%20S3720%20%28Windows%207%29%2FPackardBell05.jpg",
+       "sha256": "34610bb156aab3afdaf79e8dc990418a916211c1019e63ef1400d4577c7cee23",
+       "size": 1424919
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "samsung",
+   "name": "Samsung",
+   "match": "^samsung",
+   "themes": [
+    {
+     "id": "samsung",
+     "name": "Samsung",
+     "color": "1A75B8FA",
+     "auto": true,
+     "from": "Samsung RV720, 300E5C",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Samsung Astro Orbit I.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Samsung%2FR%20series%2FSamsung%20RV720%20%28Windows%207%29%2FSamsung%20Astro%20Orbit%20I.jpg",
+       "sha256": "c1fcd8f756a40ee40eb9f4ce068ceae0925240b7312279d5785f9e2af61d01d1",
+       "size": 532341
+      },
+      {
+       "name": "Perfect Balance.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Samsung%2FSeries%203%2FSamsung%20300E5C%20%28Windows%207%29%2FPerfect%20Balance.jpg",
+       "sha256": "9e8ae8fadff7cd1f77db8a7db4449799c65c59396879b16256857b14d4f99344",
+       "size": 716991
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sony",
+   "name": "Sony VAIO",
+   "match": "^(sony|vaio)",
+   "themes": [
+    {
+     "id": "vaio-2009",
+     "name": "VAIO 2009",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "Sony VAIO VPC-Z12",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "VAIO 09 img1 Wallpaper 1920x1080.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Sony%20VAIO%2FVPC%2FSony%20VAIO%20VPC-Z12Z9E%20%28Windows%207%29%2Fimg1%2FVAIO%2009%20img1%20Wallpaper%201920x1080.jpg",
+       "sha256": "b4aee1dbb49954d3c32275b2bacf8013f0ac44062dc49c5616a327b5b8205013",
+       "size": 732568
+      },
+      {
+       "name": "VAIO 09 img2 Wallpaper 1920x1080.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Sony%20VAIO%2FVPC%2FSony%20VAIO%20VPC-Z12Z9E%20%28Windows%207%29%2Fimg2%2FVAIO%2009%20img2%20Wallpaper%201920x1080.jpg",
+       "sha256": "a36f7c8161f98a3a9dd2d4ca6b921f961c5cb61a43ae3fdf470278c344401a5e",
+       "size": 363464
+      },
+      {
+       "name": "VAIO 09 img3 Wallpaper 1920x1080.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Sony%20VAIO%2FVPC%2FSony%20VAIO%20VPC-Z12Z9E%20%28Windows%207%29%2Fimg3%2FVAIO%2009%20img3%20Wallpaper%201920x1080.jpg",
+       "sha256": "a19ff25c4159660c544c303e052722e736e8cca81573901b124970aefdc422aa",
+       "size": 311807
+      },
+      {
+       "name": "VAIO 09 img4 Wallpaper 1920x1080.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Sony%20VAIO%2FVPC%2FSony%20VAIO%20VPC-Z12Z9E%20%28Windows%207%29%2Fimg4%2FVAIO%2009%20img4%20Wallpaper%201920x1080.jpg",
+       "sha256": "30676a192902ec8b40383255a64e0acff3679bf10ed2eb60712426170aa2796a",
+       "size": 327043
+      },
+      {
+       "name": "VAIO 09 img5 Wallpaper 1920x1080.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Sony%20VAIO%2FVPC%2FSony%20VAIO%20VPC-Z12Z9E%20%28Windows%207%29%2Fimg5%2FVAIO%2009%20img5%20Wallpaper%201920x1080.jpg",
+       "sha256": "08db8ca137643c075a2d7795e8a98a10552dc1cdffc938df71645d6d730d8bc6",
+       "size": 677877
+      }
+     ]
+    },
+    {
+     "id": "vaio-2011",
+     "name": "VAIO 2011",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "Sony VAIO SVS13",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "VAIO 11 img1 Wallpaper 1920x1080.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Sony%20VAIO%2FSVS%2FSony%20VAIO%20SVS13-A1C5E%20%28Windows%207%29%2Fimg1%2FVAIO%2011%20img1%20Wallpaper%201920x1080.jpg",
+       "sha256": "1e7602117e94734becf7b1522964f7b358f9d2499e100bccc996ad14d7ceb2ed",
+       "size": 874165
+      },
+      {
+       "name": "VAIO 11 img2 Wallpaper 1920x1080.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Sony%20VAIO%2FSVS%2FSony%20VAIO%20SVS13-A1C5E%20%28Windows%207%29%2Fimg2%2FVAIO%2011%20img2%20Wallpaper%201920x1080.jpg",
+       "sha256": "4c0010ef8983f919ec36d878a21f57a6b18eb54b43c74ff97f632e4a24a6edbc",
+       "size": 935386
+      },
+      {
+       "name": "VAIO 11 img3 Wallpaper 1920x1080.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Sony%20VAIO%2FSVS%2FSony%20VAIO%20SVS13-A1C5E%20%28Windows%207%29%2Fimg3%2FVAIO%2011%20img3%20Wallpaper%201920x1080.jpg",
+       "sha256": "a5217d42c2436cafadd630877e981e51cf5750d699676692666d2f93a8bb74c7",
+       "size": 995963
+      },
+      {
+       "name": "VAIO 11 img4 Wallpaper 1920x1080.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Sony%20VAIO%2FSVS%2FSony%20VAIO%20SVS13-A1C5E%20%28Windows%207%29%2Fimg4%2FVAIO%2011%20img4%20Wallpaper%201920x1080.jpg",
+       "sha256": "487ea425a0fc14ba7dc48bf5ab19cc93c5e803f43d76ca451ee2cc9ea5b9aab8",
+       "size": 722342
+      },
+      {
+       "name": "VAIO 11 img5 Wallpaper 1920x1080.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Sony%20VAIO%2FSVS%2FSony%20VAIO%20SVS13-A1C5E%20%28Windows%207%29%2Fimg5%2FVAIO%2011%20img5%20Wallpaper%201920x1080.jpg",
+       "sha256": "440e12eeb1cf34615bca798d338139a34fab9ce52ca937ee3b545b67756a8f09",
+       "size": 937167
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toshiba",
+   "name": "Toshiba",
+   "match": "^(toshiba|dynabook)",
+   "themes": [
+    {
+     "id": "toshiba-blackwhite",
+     "name": "Toshiba Black and White",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "Toshiba Satellite L755",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Black 1.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20L755%20%28Windows%207%29%2Fblackwhite%2FBlack%201.jpg",
+       "sha256": "8c78a40826e49827aa1c4676c6ab4862862fababcef29d63b14f1f127b8f3ef9",
+       "size": 251120
+      },
+      {
+       "name": "Black 2.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20L755%20%28Windows%207%29%2Fblackwhite%2FBlack%202.jpg",
+       "sha256": "201471c13ec0675bd3a2a0265a1e32f9091b79274e19a9ffdbf711bc5817206d",
+       "size": 251848
+      },
+      {
+       "name": "Black 3.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20L755%20%28Windows%207%29%2Fblackwhite%2FBlack%203.jpg",
+       "sha256": "e57a3e3be4adf2a2a75dea5085d9c3699e439fd154dca40eb74df21aa67575ee",
+       "size": 237881
+      },
+      {
+       "name": "White 1.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20L755%20%28Windows%207%29%2Fblackwhite%2FWhite%201.jpg",
+       "sha256": "5b4bd6075e10a43bb4e2048c02a8beed69527c15a5bd13562f31094f04f07d07",
+       "size": 252850
+      },
+      {
+       "name": "White 2.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20L755%20%28Windows%207%29%2Fblackwhite%2FWhite%202.jpg",
+       "sha256": "9edd0f9e27be491976f87df7246bdfcbe469809faf97583688d164ee768dd275",
+       "size": 253723
+      }
+     ]
+    },
+    {
+     "id": "toshiba-green",
+     "name": "Toshiba Green",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "Toshiba Satellite L755",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Daisy.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20L755%20%28Windows%207%29%2Fgreen%2FDaisy.jpg",
+       "sha256": "980bbb3f550f3811a3dad96516cfc544e9f563fe7d26d4d05d9ae6d9c9276d4d",
+       "size": 334606
+      },
+      {
+       "name": "Leaf Sand.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20L755%20%28Windows%207%29%2Fgreen%2FLeaf%20Sand.jpg",
+       "sha256": "1e0ba960a335444ec0bcd0bb4793c3f62fa2e9be6c1821c54a2a31876c74f745",
+       "size": 392229
+      },
+      {
+       "name": "Tree.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20L755%20%28Windows%207%29%2Fgreen%2FTree.jpg",
+       "sha256": "ce0cf73fd4a39159922c3a02974e8af50ffc943e9949b22851acb5b6a1014cf7",
+       "size": 299463
+      }
+     ]
+    },
+    {
+     "id": "toshiba-grey",
+     "name": "Toshiba Grey",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "Toshiba Satellite L755",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Red Chevrons Left.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20L755%20%28Windows%207%29%2Fgrey%2FRed%20Chevrons%20Left.jpg",
+       "sha256": "22425aba20e23f7ba3ea4b965f2fb8c8706532a5bbc4b6493071632d3124f67f",
+       "size": 702687
+      },
+      {
+       "name": "Red Chevrons Middle.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20L755%20%28Windows%207%29%2Fgrey%2FRed%20Chevrons%20Middle.jpg",
+       "sha256": "4644c180576d996af59174c633c0227ee4ee51ae41c11b162ee0f7242cf198e6",
+       "size": 701245
+      },
+      {
+       "name": "Red Chevrons Right.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20L755%20%28Windows%207%29%2Fgrey%2FRed%20Chevrons%20Right.jpg",
+       "sha256": "d5d35914fa8ae7e520f3c09fffc490d1ad94c5882453b4e7ac1a4ecc31e4e7c0",
+       "size": 693780
+      }
+     ]
+    },
+    {
+     "id": "toshiba-red",
+     "name": "Toshiba Red",
+     "color": "6B74B8FC",
+     "auto": true,
+     "from": "Toshiba Satellite L755",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Butterfly.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20L755%20%28Windows%207%29%2Fred%2FButterfly.jpg",
+       "sha256": "840e17aea6802670f798b2f1801e6b3e2bc67a41d99c40820ce0d232e995ca5c",
+       "size": 330591
+      },
+      {
+       "name": "Fish.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20L755%20%28Windows%207%29%2Fred%2FFish.jpg",
+       "sha256": "c4849b60328af95186b1e7f80fbcaee5d4c485167e7cab3801d8ddf946ce69e1",
+       "size": 375616
+      },
+      {
+       "name": "Red Chevrons Left.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20L755%20%28Windows%207%29%2Fred%2FRed%20Chevrons%20Left.jpg",
+       "sha256": "22425aba20e23f7ba3ea4b965f2fb8c8706532a5bbc4b6493071632d3124f67f",
+       "size": 702687
+      }
+     ]
+    },
+    {
+     "id": "toshiba-innovation",
+     "name": "Toshiba Innovation",
+     "color": "6B74B8FC",
+     "auto": false,
+     "from": "Toshiba Satellite C655D",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Aqua.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20C655D-S5043%20%28Windows%207%29%2FInnovation%2FAqua.jpg",
+       "sha256": "2e47b9681984957eb30363a4912546078ca4893e51d5b9b0c9692f685f9ee570",
+       "size": 900414
+      },
+      {
+       "name": "Blue.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20C655D-S5043%20%28Windows%207%29%2FInnovation%2FBlue.jpg",
+       "sha256": "7bc2fb4061974a0fc25883fe1df95ebf9b825834c21759ae7708a51fa6adf6c2",
+       "size": 847914
+      },
+      {
+       "name": "Red.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20C655D-S5043%20%28Windows%207%29%2FInnovation%2FRed.jpg",
+       "sha256": "8ac5794fe8bb7417505aae5864c964ee737524348399537d12caef53cbf136d9",
+       "size": 850253
+      },
+      {
+       "name": "Silver.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20C655D-S5043%20%28Windows%207%29%2FInnovation%2FSilver.jpg",
+       "sha256": "157bc28ad0645bcf07e3e44503be9628a9b7dbb50e8e88c56b7c08b7a7c4543b",
+       "size": 557318
+      }
+     ]
+    },
+    {
+     "id": "toshiba-play",
+     "name": "Toshiba At Play",
+     "color": "6B74B8FC",
+     "auto": false,
+     "from": "Toshiba Satellite C655D",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Toshiba_wallpaper_golfball.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20C655D-S5043%20%28Windows%207%29%2FAt%20Play%2FToshiba_wallpaper_golfball.jpg",
+       "sha256": "60b7610355236d0f9e085fc1e68a0d27cba21315e871a8615e69b4a4030484d3",
+       "size": 362031
+      },
+      {
+       "name": "Toshiba_wallpaper_sailboats.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20C655D-S5043%20%28Windows%207%29%2FAt%20Play%2FToshiba_wallpaper_sailboats.jpg",
+       "sha256": "3494e9ccf4e4824b7fc6008b2627ce2973e56432308019a1896aaf87fc939bf7",
+       "size": 1043054
+      },
+      {
+       "name": "Toshiba_wallpaper_tennis.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20C655D-S5043%20%28Windows%207%29%2FAt%20Play%2FToshiba_wallpaper_tennis.jpg",
+       "sha256": "28fe8b3c5924d9bf3367b5bed38de2d5daa13e2a9cdac6df1c39fc003a21e84a",
+       "size": 918366
+      }
+     ]
+    },
+    {
+     "id": "toshiba-forward",
+     "name": "Toshiba Forward Thinking",
+     "color": "6B74B8FC",
+     "auto": false,
+     "from": "Toshiba Satellite C655D",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Toshiba_wallpaper_leaf.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20C655D-S5043%20%28Windows%207%29%2FForward%20thinking%2FToshiba_wallpaper_leaf.jpg",
+       "sha256": "4c9053ef8e0a2f22cd6fbd6c0604ccfc7d9be74dad4281d746a675fc5eb07937",
+       "size": 1385623
+      },
+      {
+       "name": "Toshiba_wallpaper_sunflower.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20C655D-S5043%20%28Windows%207%29%2FForward%20thinking%2FToshiba_wallpaper_sunflower.jpg",
+       "sha256": "76ba8f8cf8b1736e030316e56297e31f33f5d66238b8aa07e358f6f80146c938",
+       "size": 1094069
+      },
+      {
+       "name": "Toshiba_wallpaper_waterleaf.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20C655D-S5043%20%28Windows%207%29%2FForward%20thinking%2FToshiba_wallpaper_waterleaf.jpg",
+       "sha256": "57eddf69fb05008b0bae93ff8d258853734b114c63a355dfae6283e941fe87cf",
+       "size": 355673
+      }
+     ]
+    },
+    {
+     "id": "toshiba-outdoor",
+     "name": "Toshiba Outdoor",
+     "color": "6B74B8FC",
+     "auto": false,
+     "from": "Toshiba Satellite C655D",
+     "page": "https://archive.org/details/amdfanboi-oem-wallpapers",
+     "files": [
+      {
+       "name": "Toshiba_screensaver_ducks.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20C655D-S5043%20%28Windows%207%29%2FOutdoor%2FToshiba_screensaver_ducks.jpg",
+       "sha256": "fb46063264ccc29e06411fa74e936275eaf30bd176b3dafe7f4d48318611e8ba",
+       "size": 1009753
+      },
+      {
+       "name": "Toshiba_wallpaper_fish.jpg",
+       "url": "https://archive.org/download/amdfanboi-oem-wallpapers/OEM%20Wallpapers.zip/Toshiba%2FSatellite%2FToshiba%20Satellite%20C655D-S5043%20%28Windows%207%29%2FOutdoor%2FToshiba_wallpaper_fish.jpg",
+       "sha256": "6e68615230488101693275726b31c846eb7583db1ecc2fde3df18b591cab1f7e",
+       "size": 697570
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

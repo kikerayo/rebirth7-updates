@@ -450,6 +450,28 @@
                         "category":  "optional",
                         "restart":  false,
                         "released":  "2026-12-22"
+                    },
+                    {
+                        "id":  "R7-0050",
+                        "title":  "Automatic updates and themes of PC makers",
+                        "description":  "Rebirth Update can now install new Rebirth 7 updates by itself, once a day. It asks you the first time you open it, and you can change it in Change settings. It never restarts the PC. If your PC is a Dell, HP, Lenovo, Acer, ASUS, Toshiba, Sony VAIO, Samsung, MSI or another of the 16 brands, the theme of your brand appears in Personalization, with the wallpapers its Windows 7 PCs came with. All the others are in Quick Things \u003e Themes, where you can also remove them. The pictures are downloaded from the Internet Archive. New themes and fixes for your brand arrive in Rebirth Update; you can turn that off in Quick Things. Your current theme does not change.",
+                        "url":  "patches/R7-0050.cmd",
+                        "sha256":  "A20D2728DF12091DD13B9FEBBD342399D1945CC11C70CD06DB46055B2B72D27B",
+                        "size":  1801,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-22"
+                    },
+                    {
+                        "id":  "R7-0051",
+                        "title":  "Ultra Accuracy Update",
+                        "description":  "The logo on the System page can be seen again. Default Programs in Control Panel now also works with programs installed only for you, such as Helium. Everything is done by itself: it fixes the copy of the Windhawk mod by repensky that is already on your PC. If Explorer closes while it is being fixed, the original comes back. Save your work first.",
+                        "url":  "patches/R7-0051.cmd",
+                        "sha256":  "7E0314A9F508745EFF082F18658748318F0B5DAE24DF55FA9BFE1EDDBE132463",
+                        "size":  1429,
+                        "category":  "optional",
+                        "restart":  false,
+                        "released":  "2026-12-22"
                     }
                 ]
 }
